@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_og_unit_machine_bolt" model="wtow.unit">
+        <field name="crew_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+        ]"/>
+        <field name="name">Goblin Bolt Throwa</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_machine_bolt"/>
+        <field name="profile_crew_id" ref="wtow_data_og.wtow_faction_og_profile_machine_crew"/>
+        <field name="sequence">60</field>
+    </record>
+        <record id="wtow_faction_og_unit_machine_bolt_opt_0" model="wtow.unit.option">
+            <field name="command_profile_id" ref="wtow_data_og.wtow_faction_og_profile_machine_bully"/>
+            <field name="cost">10</field>
+            <field name="option_key">cha_add</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_machine_bolt"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_machine_doom_diver" model="wtow.unit">
+        <field name="crew_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+        ]"/>
+        <field name="name">Doom Diver Catapult</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_machine_doom_diver"/>
+        <field name="profile_crew_id" ref="wtow_data_og.wtow_faction_og_profile_machine_crew"/>
+        <field name="sequence">61</field>
+    </record>
+        <record id="wtow_faction_og_unit_machine_doom_diver_opt_0" model="wtow.unit.option">
+            <field name="command_profile_id" ref="wtow_data_og.wtow_faction_og_profile_machine_bully"/>
+            <field name="cost">10</field>
+            <field name="option_key">cha_add</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_machine_doom_diver"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_machine_lobber" model="wtow.unit">
+        <field name="crew_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+        ]"/>
+        <field name="name">Goblin Rock Lobber</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_machine_lobber"/>
+        <field name="profile_crew_id" ref="wtow_data_og.wtow_faction_og_profile_machine_crew"/>
+        <field name="sequence">62</field>
+    </record>
+        <record id="wtow_faction_og_unit_machine_lobber_opt_0" model="wtow.unit.option">
+            <field name="command_profile_id" ref="wtow_data_og.wtow_faction_og_profile_machine_bully"/>
+            <field name="cost">10</field>
+            <field name="option_key">cha_add</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_machine_lobber"/>
+        </record>
+</data></odoo>

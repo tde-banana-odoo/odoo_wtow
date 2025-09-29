@@ -1,0 +1,203 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="wtow_unit_view_form" model="ir.ui.view">
+        <field name="name">wtow.unit.view.form</field>
+        <field name="model">wtow.unit</field>
+        <field name="arch" type="xml">
+            <form string="Unit">
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1>
+                            <field name="name" placeholder="Asset Group"/>
+                        </h1>
+                        <field name="faction_id" invisible="context.get('default_faction_id')"/>
+                    </div>
+                    <group string="Profiles">
+                        <field name="profile_ids"
+                            nolabel="1" colspan="4"
+                            context="{'default_faction_id': faction_id}">
+                            <list>
+                                <field name="display_name"/>
+                                <field name="magic_level" optional="hide"/>
+                                <field name="skill_char"/>
+                                <field name="rule_ids" widget="many2many_tags" optional="show"/>
+                                <field name="cost"/>
+                            </list>
+                        </field>
+                    </group>
+                    <group>
+                        <group string="Description">
+                            <label for="rule_ids"/>
+                            <div class="oe_inline">
+                                <field name="rule_ids" widget="many2many_tags"/>
+                            </div>
+                            <label for="equipment_ids"/>
+                            <div>
+                                <div class="d-flex" invisible="not equipment_ids">
+                                    <field class="oe_inline me-2" name="profile_main_id"
+                                        readonly="1" invisible="not profile_multi"/>
+                                    <field name="equipment_ids" widget="many2many_tags"
+                                        class="oe_inline"/>
+                                </div>
+                                <div class="d-flex" invisible="not profile_mixed_id">
+                                    <field class="oe_inline me-2" name="profile_mixed_id"
+                                        readonly="1"/>
+                                    <field name="mixed_equipment_ids" widget="many2many_tags"
+                                        class="oe_inline"/>
+                                </div>
+                                <div class="d-flex" invisible="not profile_crew_id">
+                                    <field class="oe_inline me-2" name="profile_crew_id"
+                                        readonly="1"/>
+                                    <field name="crew_equipment_ids" widget="many2many_tags"
+                                        class="oe_inline"/>
+                                </div>
+                                <div class="d-flex" invisible="not profile_mount_id">
+                                    <field class="oe_inline me-2" name="profile_mount_id"
+                                        readonly="1"/>
+                                    <field name="mount_equipment_ids" widget="many2many_tags"
+                                        class="oe_inline"/>
+                                </div>
+                            </div>
+                            <field name="armor"/>
+                        </group>
+                        <group string="Unit">
+                            <label for="unit_category_id"/>
+                            <div class="oe_inline">
+                                <field name="unit_category_id" class="oe_inline me-2"/>
+                                <span class="oe_inline" invisible="not is_character or is_magician">(Character)</span>
+                                <span class="oe_inline" invisible="not is_magician or is_character">(Magician)</span>
+                                <span class="oe_inline" invisible="not is_character or not is_magician">(Magician Character)</span>
+                            </div>
+                            <label for="profile_main_id" string="Min" invisible="size_fixed or max_size"/>
+                            <label for="profile_main_id" string="Size" invisible="not size_fixed and not max_size"/>
+                            <div class="oe_inline">
+                                <field name="min_size" class="oe_inline me-2 o_input_3ch"/>
+                                <span class="oe_inline me-1" invisible="not max_size">/</span>
+                                <field name="max_size" class="oe_inline me-2 o_input_3ch"
+                                    invisible="not max_size"/>
+                                <field name="profile_main_id" class="oe_inline me-2"
+                                    readonly="1"/>
+                                <span class="oe_inline me-2">on socle</span>
+                                <field name="socle" class="oe_inline"/>
+                            </div>
+                            <label for="profile_mixed_id" string="At least"
+                                invisible="not profile_mixed_id"/>
+                            <div class="oe_inline" invisible="not profile_mixed_id">
+                                <span class="oe_inline me-2">1</span>
+                                <field name="profile_mixed_id" class="oe_inline me-2"
+                                    readonly="1"/>
+                                <span class="oe_inline me-2">each</span>
+                                <field name="mixed_min_cmp" class="oe_inline o_input_2ch me-2"/>
+                                <field name="profile_main_id" class="oe_inline"
+                                    readonly="1"/>
+                                <br />
+                            </div>
+                            <field name="magic_level" class="o_input_3ch" invisible="not magic_level"/>
+                            <field name="magic_domain_ids" widget="many2many_tags"
+                                invisible="not magic_level"/>
+                        </group>
+                    </group>
+                    <group string="Options">
+                        <field name="option_html" nolabel="1" colspan="4"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="wtow_unit_view_search" model="ir.ui.view">
+        <field name="name">wtow.unit.view.search</field>
+        <field name="model">wtow.unit</field>
+        <field name="arch" type="xml">
+            <search string="Search Units">
+                <field name="faction_id"/>
+                <field name="name"/>
+                <separator/>
+                <filter string="Character" name="filter_is_character" domain="[('is_character', '=', True)]"/>
+                <separator/>
+                <group>
+                    <filter string="Category" name="group_by_unit_category_id" domain="[]" context="{'group_by': 'unit_category_id'}"/>
+                    <filter string="Faction" name="group_by_faction_id" domain="[]" context="{'group_by': 'faction_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="wtow_unit_view_list" model="ir.ui.view">
+        <field name="name">wtow.unit.view.list</field>
+        <field name="model">wtow.unit</field>
+        <field name="arch" type="xml">
+            <list string="Units">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="faction_id" column_invisible="context.get('default_faction_id')"/>
+                <field name="is_character" optional="show"/>
+                <!-- <field name="magic_level" optional="show"/> -->
+                <field name="unit_category_id" optional="show"/>
+                <field name="rule_ids" widget="many2many_tags" optional="show"/>
+                <field name="equipment_ids" widget="many2many_tags" optional="hide"/>
+                <field name="socle" optional="hide"/>
+                <field name="min_size" optional="hide"/>
+                <field name="max_size" optional="hide"/>
+                <field name="cost_profile_main"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="wtow_unit_view_kanban" model="ir.ui.view" >
+        <field name="name">wtow.unit.view.kanban</field>
+        <field name="model">wtow.unit</field>
+        <field name="arch" type="xml">
+            <kanban class="o_kanban_mobile">
+                <templates>
+                    <t t-name="card" class="flex-row">
+                        <main class="ps-2 ps-md-0">
+                            <div class="fw-bold fs-5">
+                                <field name="name"/>
+                            </div>
+                            <field name="faction_id"/>
+                            <field name="unit_category_id"/>
+                        </main>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="wtow_unit_action" model="ir.actions.act_window">
+        <field name="name">Units</field>
+        <field name="res_model">wtow.unit</field>
+        <field name="view_mode">kanban,list,form</field>
+    </record>
+
+    <record id="wtow_unit_action_from_faction" model="ir.actions.act_window">
+        <field name="name">Units</field>
+        <field name="res_model">wtow.unit</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="context">{
+            'default_faction_id': active_id,
+        }</field>
+        <field name="domain">['|', ('faction_id', '=', False), ('faction_id', '=', active_id)]</field>
+    </record>
+
+    <record id="wtow_unit_action_from_faction_set" model="ir.actions.act_window">
+        <field name="name">Units</field>
+        <field name="res_model">wtow.unit</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="context">{
+            'default_faction_id': active_id,
+        }</field>
+        <field name="domain">['|', ('faction_id', '=', False), ('faction_id', '=', active_id)]</field>
+    </record>
+
+    <record id="wtow_unit_action_from_rule" model="ir.actions.act_window">
+        <field name="name">Units</field>
+        <field name="res_model">wtow.unit</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="context">{
+            'default_rule_ids': [active_id],
+        }</field>
+        <field name="domain">[('rule_ids', 'in', active_id)]</field>
+    </record>
+</odoo>

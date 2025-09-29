@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+
+    <record id="wtow_faction_og_unit_chariot_blackorc" model="wtow.unit">
+        <field name="armor">3+</field>
+        <field name="crew_size_default">2</field>
+        <field name="crew_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+        ]"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="mount_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_tusks')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Black Orc Boar Chariot</field>
+        <field name="profile_main_id" ref="wtow_faction_og_profile_chariot_blackorc"/>
+        <field name="profile_crew_id" ref="wtow_faction_og_profile_chariot_blackorc_crew"/>
+        <field name="profile_mount_id" ref="wtow_faction_og_profile_chariot_blackorc_mount"/>
+        <field name="sequence">55</field>
+    </record>
+        <!-- crew equipment -->
+        <record id="wtow_faction_og_unit_chariot_blackorc_opt_0" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="cost_type">unit</field>
+            <field name="equipment_new_key">wea_add</field>
+            <field name="option_key">crew_equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="option_group_mandatory">weapon_0</field>
+            <field name="profile_id" ref="wtow_faction_og_profile_chariot_blackorc_crew"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_chariot_blackorc"/>
+        </record>
+        <record id="wtow_faction_og_unit_chariot_blackorc_opt_1" model="wtow.unit.option">
+            <field name="cost">2</field>
+            <field name="cost_type">unit</field>
+            <field name="equipment_new_key">wea_great</field>
+            <field name="option_key">crew_equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="option_group_mandatory">weapon_0</field>
+            <field name="profile_id" ref="wtow_faction_og_profile_chariot_blackorc_crew"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_chariot_blackorc"/>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_og_unit_chariot_blackorc_opt_2" model="wtow.unit.option">
+            <field name="cost">10</field>
+            <field name="option_key">com_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_chariot_blackorc"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_chariot_orc" model="wtow.unit">
+        <field name="armor">4+</field>
+        <field name="crew_size_default">2</field>
+        <field name="crew_max_size">3</field>
+        <field name="crew_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_wea_lance')),
+        ]"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="mount_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_tusks')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Orc Boar Chariot</field>
+        <field name="profile_main_id" ref="wtow_faction_og_profile_chariot_orc"/>
+        <field name="profile_crew_id" ref="wtow_faction_og_profile_chariot_orc_crew"/>
+        <field name="profile_mount_id" ref="wtow_faction_og_profile_chariot_blackorc_mount"/>
+        <field name="sequence">56</field>
+    </record>
+        <!-- crew -->
+        <record id="wtow_faction_og_unit_chariot_orc_opt_0" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="command_profile_id" ref="wtow_faction_og_profile_chariot_orc_crew"/>
+            <field name="option_key">cha_add</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_chariot_orc"/>
+        </record>
+        <!-- limited unit pimp -->
+        <record id="wtow_faction_og_unit_chariot_orc_opt_1" model="wtow.unit.option">
+            <field name="cost">2</field>
+            <field name="cost_type">crew</field>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_combat_frenzy"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_chariot_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_chariot_orc_opt_2" model="wtow.unit.option">
+            <field name="cost">10</field>
+            <field name="cost_type">unit</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="option_required_id" ref="wtow_faction_og_unit_chariot_orc_opt_1"/>
+            <field name="rule_new_id" ref="wtow_rule_og_defense_warpaints"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_chariot_orc"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_chariot_gob" model="wtow.unit">
+        <field name="armor">5+</field>
+        <field name="crew_size_default">3</field>
+        <field name="crew_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_wea_lance')),
+            (4, ref('wtow_armies.wtow_equipment_wea_bow_short')),
+        ]"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="mount_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_fangs')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="mount_size_default">2</field>
+        <field name="mount_max_size">3</field>
+        <field name="name">Goblin Wolf Chariot</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_chariot_gob"/>
+        <field name="profile_crew_id" ref="wtow_faction_og_profile_chariot_gob_crew"/>
+        <field name="profile_mount_id" ref="wtow_faction_og_profile_chariot_gob_mount"/>
+        <field name="sequence">57</field>
+    </record>
+        <!-- mount -->
+        <record id="wtow_faction_og_unit_chariot_gob_opt_0" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="cost_type">model</field>
+            <field name="mount_profile_id" ref="wtow_faction_og_profile_chariot_gob_mount"/>
+            <field name="option_key">mount_add</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_chariot_gob"/>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_og_unit_chariot_gob_opt_1" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="option_key">com_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_chariot_gob"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_chariot_snot" model="wtow.unit">
+        <field name="armor">6+</field>
+        <field name="crew_size_default">3</field>
+        <field name="crew_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_wea_lance')),
+        ]"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="max_size">1</field>
+        <field name="max_size">6</field>
+        <field name="name">Snotling Pump Wagon</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_chariot_snot"/>
+        <field name="profile_crew_id" ref="wtow_faction_og_profile_chariot_snot_crew"/>
+        <field name="sequence">58</field>
+    </record>
+</data></odoo>

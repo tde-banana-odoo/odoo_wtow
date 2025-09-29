@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+
+    <!-- Black orcs with relevant magic objects -->
+    <record id="wtow_preset_unit_og_black_orcs" model="wtow.preset.unit">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Black Orcs</field>
+        <field name="unit_count">20</field>
+        <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+    </record>
+
+</data></odoo>

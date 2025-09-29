@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_we_profile_mount_great_eagle" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">16</field>
+        <field name="name">Great Eagle</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_stomp_attacks_1')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_fly_10')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_source')),
+        ]"/>
+        <field name="skill_m">2</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">(+1)</field>
+        <field name="skill_w">(+1)</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">-</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_mons"/>
+    </record>
+
+    <record id="wtow_faction_we_profile_mount_great_stag" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">16</field>
+        <field name="name">Great Stag</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_impact_hits_1')),
+            (4, ref('wtow_armies.wtow_rule_defense_hide_2')),
+            (4, ref('wtow_armies.wtow_rule_combat_stomp_attacks_1')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_first')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_source')),
+            (4, ref('wtow_rule_we_combat_crown_antlers')),
+        ]"/>
+        <field name="skill_m">8</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">(+1)</field>
+        <field name="skill_w">(+1)</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">-</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_mons"/>
+    </record>
+
+    <record id="wtow_faction_we_profile_mount_steed" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">16</field>
+        <field name="name">Elven Steed</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_cav_fast')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+        ]"/>
+        <field name="skill_m">9</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">-</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">c_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+
+    <record id="wtow_faction_we_profile_mount_steed_isha" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">16</field>
+        <field name="name">Steed of Isha</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_cav_fast')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+        ]"/>
+        <field name="skill_m">8</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">-</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">c_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+
+    <record id="wtow_faction_we_profile_mount_steed_kurnous" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">16</field>
+        <field name="name">Steed of Kurnous</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_cav_fast')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+        ]"/>
+        <field name="skill_m">9</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">-</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">c_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+
+    <record id="wtow_faction_we_profile_mount_warhawk" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">16</field>
+        <field name="name">Warhawk</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_fly_10')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+        ]"/>
+        <field name="skill_m">2</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">-</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">-</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_mons"/>
+    </record>
+</data></odoo>

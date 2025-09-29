@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="wtow_magic_spell_view_form" model="ir.ui.view">
+        <field name="name">wtow.magic.spell.view.form</field>
+        <field name="model">wtow.magic.spell</field>
+        <field name="arch" type="xml">
+            <form string="Magic Spell">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="magic_domain_id"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="wtow_magic_spell_view_search" model="ir.ui.view">
+        <field name="name">wtow.magic.spell.view.search</field>
+        <field name="model">wtow.magic.spell</field>
+        <field name="arch" type="xml">
+            <search string="Search Magic Spells">
+                <field name="name"/>
+                <separator/>
+                <group>
+                    <filter string="Domain" name="group_by_magic_domain_id" domain="[]" context="{'group_by': 'magic_domain_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="wtow_magic_spell_view_list" model="ir.ui.view">
+        <field name="name">wtow.magic.spell.view.list</field>
+        <field name="model">wtow.magic.spell</field>
+        <field name="arch" type="xml">
+            <list string="Magic Spells">
+                <field name="name"/>
+                <field name="magic_domain_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="wtow_magic_spell_action" model="ir.actions.act_window">
+        <field name="name">Magic Spells</field>
+        <field name="res_model">wtow.magic.spell</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

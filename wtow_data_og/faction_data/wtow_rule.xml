@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Rule: Army Specific -->
+    <record id="wtow_rule_og_rule_army_cunning_hunters" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Within a Nomadic Waaagh! army, any number of Goblin Wolf Rider Mobs may have the
+Ambushers special rule at the cost of +1 point per model. In addition, Goblin Bosses and Goblin Shamans that are mounted
+on a Giant Wolf may have the Ambushers special rule at the cost of +10 points per model.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_nomadic"/>
+        <field name="name">Cunning Hunters</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_og_rule_army_enhanced_regeneration" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Models with the Regeneration (X+) special rule within a Troll Horde army may re-roll
+any failed Regeneration saves against Wounds caused by non-magical attacks.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_troll"/>
+        <field name="name">Enhanced Regeneration</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_og_rule_army_hit_fast" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Within a Nomadic Waaagh! army, any Orc model that is mounted on a War Boar (Black
+Orc Bosses, Orc Bosses, Orc Shamans and Orc Boar Boyz) gains the Impact Hits (1) special rule. These Impact Hits are
+made using the Strength characteristic of the War Boar and have an Armour Piercing characteristic of -1. In addition,
+0-1 Orc Boar Boyz Mob per 1,000 points may have the Vanguard special rule for +1 point per model.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_nomadic"/>
+        <field name="name">Hit 'em Fast and Hit 'em 'Ard!</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_og_rule_army_hunting_packs" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Any Goblin Wolf Rider Mob within a Nomadic Waaagh! army may exchange the Open Order
+and Skirmishers special rules with the Close Order and Horde special rules.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_nomadic"/>
+        <field name="name">Hunting Packs</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_og_rule_army_on_da_move" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">All characters within a Nomadic Waaagh! army must be mounted.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_nomadic"/>
+        <field name="name">On Da Move Packs</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_og_rule_army_sneaky_like" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">0-1 Goblin Wolf Rider Mobs in the same muster list as Kiknik may have the Ambushers
+special rule for free. In addition, you may apply a +1 or -1 modifier to the result when rolling to determine if a
+Goblin Wolf Rider Mob with the Ambushers special rule that is currently held in reserve arrives this turn as reinforcements
+or is delayed.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_nomadic"/>
+        <field name="name">All Sneaky Like</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_og_rule_army_troll_calla" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Unless he is fleeing, friendly Troll Mobs within Ogdruz's Command range may use his
+Leadership characteristic instead of their own.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_troll"/>
+        <field name="name">Da Troll Calla</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_og_rule_unit_da_boyz" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Your army must include one Black Orc Boss for every Black Orc Mob it includes, and vice versa.
+In other words:
+For each Black Orc Mob your army includes, it must also include one Black Orc War Boss or Big Boss.
+For each Black Orc War Boss or Big Boss your army includes, it must also include one Black Orc Mob.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Da Boyz</field>
+        <field name="source">unit</field>
+    </record>
+
+    <!-- Character specific -->
+     <record id="wtow_rule_og_depl_cha_bully" model="wtow.rule">
+        <field name="category">deployment</field>
+        <field name="description">An Orc Bully is a special type of character that can be taken as an upgrade to accompany
+a war machine. During deployment, position an Orc Bully with its war machine, as you would a character that has joined a
+unit. Once placed, an Orc Bully cannot leave its war machine. Unless this model is fleeing, friendly war machines that
+are within its Command range can use this model's Leadership instead of their own.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Bully</field>
+        <field name="source">character</field>
+    </record>
+    <record id="wtow_rule_og_combat_cha_waaagh" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Once per game, during the Command sub-phase of their turn, this character may attempt
+to invoke the power of the Waaagh! by making a Leadership test (using their own Leadership). If this test is passed,
+until your next Start of Turn sub-phase this character, their mount and any Orc unit they have joined may re-roll any
+rolls To Hit of a natural 1 and, when calculating its combat result, may claim an additional bonus of +1 combat result point.
+
+Note that, for the purposes of this rule, an Orc unit is considered to be any unit that is made up entirely of Orcs or
+Black Orcs, mounted or otherwise. Should an Orc unit be joined by a Goblin character, it is no longer considered to be
+an Orc unit. This special rule is not cumulative.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Waaagh!</field>
+        <field name="source">character</field>
+    </record>
+
+    <!-- Deployment -->
+    <record id="wtow_rule_og_depl_fanatics" model="wtow.rule">
+        <field name="category">deployment</field>
+        <field name="description">Fanatics are not placed on the battlefield at the start of the game. Instead, make a
+note of which Night Goblin units include Fanatics, and of how many they include. These units are referred to as
+'concealing' units. Unless it is fleeing or in Marching Column, a concealing unit may release one or more of its
+Fanatics during any Start of Turn sub-phase.
+
+When a Fanatic is released, it travels through the air to land spinning several feet away from its concealing unit,
+before embarking upon its erratic journey across the battlefield. To represent this, place the model so that its base
+is within 3" of its concealing unit and not touching the bases of any other models.
+
+Fanatic Movement
+During the Compulsory Moves sub-phase of the turn in which it was released, a Fanatic moves 2D6" in a direction chosen
+by its controlling player. During each and every other Compulsory Moves sub-phase, a Fanatic Moves 2D6" in a random
+direction. If a Fanatic's movement brings it into contact with a unit (friend or foe), it moves through that unit.
+Continue to move it in the same direction until it can be placed on the battlefield with its base not touching the
+bases of any other models.
+
+Note that, unlike other models, Fanatics ignore the 1" rule.
+
+Moving Through a Fanatic
+Although dangerous, any unit may move through a Fanatic. Should a unit ever end its move 'on top' of a Fanatic, move
+the Fanatic by the shortest route possible until it can be placed on the battlefield with its base not touching the
+bases of any models.
+
+Death of a Fanatic
+A Fanatic model cannot be charged, targeted or attacked in any way. However, the life of a Fanatic is no less
+dangerous for this. Should a Fanatic find itself lying fully or partially underneath a template (one placed over a
+nearby unit, for example, or that has scattered), it risks being hit as normal. Additionally, if any natural double
+is rolled for its movement, or if a Fanatic moves into any difficult, dangerous or impassable terrain, or any type
+of linear obstacle, it comes to a sudden and terminal stop, and is immediately removed from play as a casualty.
+Finally, if a concealing unit is destroyed or flees the battlefield before its Fanatics have been released, they
+are removed as casualties.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Release the Fanatics!</field>
+    </record>
+    <record id="wtow_rule_og_depl_netters" model="wtow.rule">
+        <field name="category">deployment</field>
+        <field name="description">When this unit's combat is chosen during Step 1.1 of any Choose &amp; Fight Combat
+subphase, it may attempt to 'entangle' one enemy unit it is engaged with. Roll a D6. On a roll of 1, the unit has
+entangled itself. On a roll of 2+, the enemy unit is entangled. Until the end of the Combat phase, an entangled unit
+suffers a -1 modifier to its Strength characteristic (to a minimum of 1).
+
+Note that this modifier is not cumulative.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Netters</field>
+    </record>
+    <record id="wtow_rule_og_depl_skulking_menace" model="wtow.rule">
+        <field name="category">deployment</field>
+        <field name="description">Nasty Skulkers are not placed on the battlefield at the start of the game. Instead,
+make a note of which Goblin Mobs include Nasty Skulkers, and of how many they include. These units are referred to as
+'concealing' units. At the start of its first round of combat, during Step 1.1 of the Choose Combat and Fight sub-phase,
+a concealing unit must reveal its Nasty Skulkers. They cannot be revealed at any other time. Position each revealed
+Nasty Skulker as you would a character that has joined the unit. Once placed, Nasty Skulkers cannot leave their
+concealing unit. If a concealing unit is destroyed or flees the battlefield before its Nasty Skulkers are revealed,
+they are removed as casualties.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Skulking Menace</field>
+        <field name="source">character</field>
+    </record>
+
+    <!-- Combat -->
+    <record id="wtow_rule_og_combat_big_uns" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">When engaged in combat, a model with this special rule has a +1 modifier to its Strength
+characteristic, and gains the Armour Bane (1) special rule.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_skill_s_1_close')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1_close')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Big 'Uns</field>
+    </record>
+    <record id="wtow_rule_og_combat_bonegrinder_attack" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Instead of attacking normally during the Combat phase, a Bonegrinder Giant must make
+a 'Bonegrinder Giant Attack'.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Bonegrinder Giant Attacks</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_doom_diver" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description"></field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Doom Diver</field>
+    </record>
+    <record id="wtow_rule_og_combat_giant_attack" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Instead of attacking normally during the Combat phase or making a Pick Up And...
+attack, a Giant may choose to make a 'Giant Attack'.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Giant Attacks</field>
+    </record>
+    <record id="wtow_rule_og_combat_giant_pick_up" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Instead of attacking normally during the Combat phase or making a Giant Attack, a
+Giant that is engaged in combat with one or more units whose troop type is regular infantry or heavy infantry may
+choose to make a 'Pick Up And...' attack. To make a Pick Up And... attack, nominate an enemy unit of regular or heavy
+infantry that the Giant is engaged in combat with. The unit must immediately make an Initiative test:
+
+If this test is failed, a victim is picked up by the Giant. What happens next does not bear thinking about but,
+whatever it is, a single model belonging to the target unit is immediately removed from play as a casualty.
+
+If this test is passed, the warriors manage to duck and dodge away from the Giant's grasping hands. No one is picked
+up and the attack has no effect.
+
+Next, roll a D6:
+On a roll of 1-3, the Giant forgets what it is doing and makes no further attacks.
+On a roll of 4+, the Giant attempts to pick up another enemy. The target unit must make another Initiative test.
+
+This continues until the Giant forgets what it is doing and stops making attacks, or until the target unit is destroyed.
+
+Enemy models removed from play are considered to have been removed from the fighting rank of the enemy unit.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Pick Up And...</field>
+    </record>
+
+    <!-- Magic -->
+    <record id="wtow_rule_og_magic_gork" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Domain of Gork</field>
+    </record>
+    <record id="wtow_rule_og_magic_mork" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Domain of Mork</field>
+    </record>
+    <record id="wtow_rule_og_magic_mob_rule" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">If this character has joined a unit of Orcs with a Unit Strength of 10 or more, they
+may apply a +1 modifier to any Casting roll they make. Should they leave the unit for any reason, or should the unit's
+Unit Strength fall below 10, this modifier is lost.
+
+Note that, for the purposes of this rule, a unit of Orcs is considered to be any unit that is made up entirely of Orcs
+or Black Orcs, mounted or otherwise.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Mob Rule</field>
+    </record>
+
+    <!-- Move -->
+    <record id="wtow_rule_og_move_ker_splat" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">Mangler Squigs treat all difficult terrain as dangerous terrain.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Ker Splat</field>
+    </record>
+    <record id="wtow_rule_og_move_squigs_go_wild" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">Should a Squig Herd ever Break and flees from combat, the Cave Squigs will go wild.
+If the Squig Herd contains five or more Cave Squigs, every unit (friend or foe) within 2D6" of it suffers D3 Strength
+5 hits, each with an AP of -1. For every additional five Cave Squigs the Squig Herd contains, apply a +1 modifier to
+the D3. Once these hits have been resolved, treat the unit as having been completely destroyed in combat and remove it
+from play.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Squigs Go Wild</field>
+    </record>
+
+    <!-- Psychology -->
+    <record id="wtow_rule_og_psy_quell_impetuosity" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">Whilst within 6" of a unit with this special rule, friendly units may choose to ignore the Impetuous special rule.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Quell Impetuosity</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+
+    <!-- Armors -->
+    <record id="wtow_rule_og_defense_warpaints" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Warpaint gives its wearer a 6+ Ward save against any wounds suffered. However, a model
+with this special rule can never wear armour of any sort (though they may carry a shield).</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_ward_save_6')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Warpaints</field>
+        <field name="source">armor</field>
+    </record>
+
+    <!-- Weapons Rules -->
+    <record id="wtow_rule_og_combat_wea_big_stabbas" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A unit with Big Stabbas has the Impact Hits (D3) special rule.
+
+Note that this special rule applies to the unit as a whole, not to the individual models within it.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_impact_hits_d3')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Big Stabbas</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_bonegrinder_crush_underfoot" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Bonegrinder Giant stomps heavily upon the enemy. Place a large (5") blast template
+so that its central hole is directly over the centre of the target unit. Any model (friend or foe, but not including
+this model) whose base lies underneath the template risks being hit and suffering a single hit, using the Strength
+characteristic of this model, with an AP of -3.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Crush Underfoot</field>
+        <field name="source">weapon</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_wea_bonegrinder_eadbutt" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Bonegrinder Giant squints angrily at their enemy and 'eadbutts them. The target
+unit suffers a single hit and suffers D3+1 wounds with no armour or Regeneration saves permitted (Ward saves can be
+attempted as normal).</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">'Eadbutt (Bonegrinder)</field>
+        <field name="source">weapon</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_wea_bonegrinder_grind_bones" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Faced with rank upon rank of bite-sized snacks, the Bonegrinder Giant tries to gobble
+up enemies by the handful. Every model within the fighting rank of the target unit must immediately make an Initiative
+test:
+
+Those unable to escape the grasping hands of the Bonegrinder Giant are scooped up and eaten whole. Every model that
+fails this test is removed from play as a casualty.
+Those able to duck or dodge away from the Bonegrinder Giant's grasping hands escape a terrible fate. Every model that
+passes this test remains unharmed.
+
+Note that any characters in the fighting rank of the target unit can make a "Look Out, Sir!" roll, as if their unit
+had been hit by a shooting attack..</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">'Grind its Bones</field>
+        <field name="source">weapon</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_wea_bonegrinder_swing" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Bonegrinder Giant swings its club at its enemies. The target unit suffers D6+1
+hits from the Bonegrinder Giant's club. For this attack, the Bonegrinder Giant's club has a Strength characteristic
+of S+1 and an AP of -2.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Mighty Swing (Bonegrinder)</field>
+        <field name="source">weapon</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_wea_choppas" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">During a turn in which it charged, a model with this special rule may re-roll any
+rolls To Wound of a natural 1, and improves the Armour Piercing characteristic of its weapon(s) by 1.
+
+Note that this special rule only applies to non-magical weapons and does not apply to a model's mount (should it have
+one). If the model is using a magic weapon, this special rule ceases to apply.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Choppas</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_fanatic" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Any unit (friend or foe) that is moved through by a moving Fanatic, or that moves
+through a Fanatic, suffers D6 Strength 5 hits, each with an AP of -3.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_random_attacks_d6')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_piercing_3')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Fanatic Ball &amp; Chain</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_giant_belly_flop" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Giant crashes down bodily upon the enemy. Place a small (3") blast template so that
+its central hole is directly over the centre of the target unit. Any model (friend or foe, but not including this model)
+whose base lies underneath the template risks being hit and suffering a single hit, using the Strength characteristic of
+this model, with an AP of -2.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Belly Flop</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_giant_eadbutt" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Giant singles out a lone enemy and 'eadbutts them. Nominate a single model in the
+fighting rank of an enemy unit the Giant is engaged with to be the target of this attack. That model is hit and suffers
+D3+1 wounds with no armour or Regeneration saves permitted (Ward saves can be attempted as normal).
+
+The Bonegrinder Giant squints angrily at their enemy and ’eadbutts them. The target unit suffers a single hit and
+suffers D3+1 wounds with no armour or Regeneration saves permitted (Ward saves can be attempted as normal).</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">'Eadbutt</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_giant_swing" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Giant swings its club through the enemy ranks. For this attack, the Giant is
+subject to the Random Attacks special rule and has an Attacks characteristic of D6+1, and the Giant's club has a
+Strength characteristic of S+1 and an AP of -2.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Mighty Swing</field>
+        <field name="source">weapon</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_wea_spiked" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Impact Hits caused by this model have an Armour Piercing characteristic of -3.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_piercing_3')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Spiked Ball &amp; Chains</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_troll_vomit" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A Troll that is in base contact with an enemy model may make one additional attack
+each turn with this weapon. This attack must be made last, after all other attacks have been made (including Stomp
+Attacks), but hits automatically.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Troll Vomit</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_tusker_charge" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">During a turn in which it charged, a War Boar's Tusks (hand weapon) have a Strength
+characteristic of S+1 and an Armour Piercing characteristic of -1.
+
+Note that this special rule only applies to attacks made by a War Boar, not to their rider, a chariot or its crew.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Tusker Charge</field>
+        <field name="source">weapon</field>
+    </record>
+
+    <!-- Magical weapons rules -->
+     <record id="wtow_rule_og_combat_wea_mag_axe_akrit" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The wielder of Da Akrit Axe may re-roll any failed rolls To Hit made whilst using it.
+However, this weapon's Strength modifier applies only against enemy models the wielder charged this turn.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Da Akrit Axe</field>
+        <field name="source">weapon</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_wea_mag_axe_waaagh" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">If a natural 6 is rolled for the Extra Attacks (+D6) special rule, the Battleaxe of
+the Last Big Waaagh! loses the Extra Attacks (+D6) special rule at the end of the current Combat phase.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Battleaxe of the Last Big Waaagh!</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_mag_basha" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The wielder of this weapon has a +1 modifier to its Weapon Skill and Initiative characteristics.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_skill_i_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_skill_ws_1')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Martog's Best Basha</field>
+        <field name="source">weapon</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_wea_mag_backstabber" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Goblin Bosses and Night Goblin Bosses only. If the wielder of this weapon is engaged
+with an enemy's flank arc, it may re-roll any failed rolls To Wound. If the wielder of this weapon is engaged with an
+enemy's rear arc, it may re-roll any failed rolls To Hit and To Wound.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Backstabber's Blade</field>
+        <field name="source">weapon</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_wea_mag_porko" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Models whose troop type is cavalry, monster or chariot only. This weapon's Strength
+and Armour Piercing modifiers apply only during a turn in which the wielder charged. In addition, during a turn in
+which the wielder charged, Porko's Pigstikka grants them +1 Attack for each rank the enemy unit has.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Porko's Pigstikka</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_og_combat_wea_mag_wollopa" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Goblin and Night Goblin Bosses only. Single use. Once per game, during the first
+round of combat, the wielder of this weapon can use it with this profile. At all other times, this weapon counts as
+a hand weapon with the Magical Attacks special rule.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Wollopa's One Hit Wunda</field>
+        <field name="source">weapon</field>
+    </record>
+
+    <!-- Magical armors rules -->
+    <record id="wtow_rule_og_combat_arm_mag_dead_ard" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Black Orc Bosses and Orc Bosses whose troop type is infantry, cavalry or chariot only.
+The Dead 'Ard Armour is a suit of full plate armour. In addition, its wearer improves their Toughness characteristic by 1.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Dead 'Ard Armour</field>
+        <field name="source">armor</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_rule_og_combat_arm_spiteful_shield" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Spiteful Shield is a shield. In addition, any enemy model that rolls a natural 1
+when making a roll To Hit or To Wound against the wielder of the Spiteful Shield during the Combat phase immediately
+suffers a Strength 4 hit with an AP of -.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">The Spiteful Shield</field>
+        <field name="source">armor</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+
+    <!-- Magical standards rules -->
+    <record id="wtow_rule_og_move_banner_nomadz" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">When a unit carrying Da Banner of Da Nomadz makes a Charge, Flee or Pursuit roll,
+it may re-roll any dice that roll a natural 1, before discarding any dice that are required to be discarded.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Da Banner of Da Nomadz</field>
+        <field name="source">standard</field>
+    </record>
+
+    <!-- Magical talismans rules -->
+    <record id="wtow_rule_og_combat_talisman_zorga" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Any enemy 'beast of burden' that directs its attacks against the wearer of the
+Collar of Zorga or their unit during the Combat phase suffers a -1 modifier to its rolls To Hit. For the purposes
+of this rule, a beast of burden is the mount of any model whose troop type is cavalry, the beast(s) that draw any
+model whose troop type is chariot, and the mount of any mounted character whose troop type is monster.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">The Collar of Zorga</field>
+        <field name="source">talisman</field>
+    </record>
+    <record id="wtow_rule_og_magic_talisman_glowy" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">If the bearer (and any unit they have joined) is the target of an enemy spell, they
+may use the Glowy Green Amulet instead of making a Wizardly dispel attempt. Roll a D6. On a roll of 2+, the spell is
+dispelled. However, if a 1 is rolled, the Glowy Green Amulet explodes. The amulet is destroyed and cannot be used
+again, and its bearer loses a single Wound.
+
+Note that the Glowy Green Amulet cannot be used against a perfect invocation.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Glowy Green Amulet</field>
+        <field name="source">talisman</field>
+    </record>
+
+</data></odoo>

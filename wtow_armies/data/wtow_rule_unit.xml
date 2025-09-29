@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+
+    <record id="wtow_rule_combat_uc_firing_platform" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">From the cab of a chariot, warriors can shoot in all directions. For the purposes of
+shooting and casting spells, this model has a 360° vision arc.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Firing Platform</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_combat_uc_insignificant" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Swarms consist of small and insignificant creatures. As such, a line of sight can
+be drawn across a swarm as if it wasn't there. In addition, swarms are ignored when attempting to target enemy characters.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Insignificant</field>
+        <field name="source">category</field>
+    </record>
+     <record id="wtow_rule_combat_uc_massed_infantry" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Numbers alone can sometimes overcome the foe. When determining combat results, if
+one side has a higher Unit Strength than the other and includes one or more units with this rule, that side may claim
+a bonus of +1 combat result point.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Massed Infantry</field>
+        <field name="source">category</field>
+    </record>
+     <record id="wtow_rule_combat_uc_parry" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">With sword and shield, warriors attempt to deflect enemy attacks. Whilst engaged in
+close combat, a model with this rule that is equipped with and chooses to use a hand weapon and shield improves its
+armour value by 1, to a maximum of 3+.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Parry</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_combat_uc_press_battle" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">In the heat of battle, orderly ranks become a swirling melee. Except during a turn
+in which it charged, the fighting rank of a unit that has this rule and is arrayed in combat order is not one, but two
+ranks deep. In other words, models that are directly behind and in base contact with models in the units actual
+fighting rank are also considered to be within its fighting rank.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Press of Battle</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_combat_uc_scythed_wheels" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Built to wreak destruction, heavy chariots are adorned with sharpened spikes and scything
+blades, the better to cut down the foe. Any Impact Hits caused by a heavy chariot have an Armour Piercing characteristic of -2.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Scythed Wheels</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_combat_uc_steady" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Due to their solid stature, heavy armour and often elite nature, heavy infantry are
+rarely concerned by inferior numbers. To represent this, a unit of heavy infantry arrayed in either Close Order or
+Open Order formation does not become Disrupted when engaged in its flank or rear unless the enemy unit has a Unit
+Strength of ten or more.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Steady in the Ranks</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_combat_uc_thunderstomp" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Colossal feet and gigantic hooves do damage beyond imagining when they kick and stomp
+upon the enemy. Any Stomp Attacks made by a behemoth have an Armour Piercing characteristic of -2. However, this rule
+cannot be used against another monster (monstrous creatures or behemoth) – they are simply too big to be stomped on effectively..</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Thunderstomp</field>
+        <field name="source">category</field>
+    </record>
+
+    <record id="wtow_rule_depl_uc_churning_wheels" model="wtow.rule">
+        <field name="category">deployment</field>
+        <field name="description">A unit with this rule can only be joined by a character that also has this rule.
+Other characters are unwilling to risk falling beneath the unit's wheels.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Churning Wheels</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_depl_uc_clumsy" model="wtow.rule">
+        <field name="category">deployment</field>
+        <field name="description">A unit with this rule can only be joined by a character that also has this rule.
+Smaller characters are unwilling to risk being trampled.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Clumsy</field>
+        <field name="source">category</field>
+    </record>
+
+    <record id="wtow_rule_move_uc_iron_shod_wheels" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">Chariots are not designed for use in terrain. This model treats all difficult terrain
+as dangerous terrain and treats all linear obstacles as impassable terrain. In addition, if this model rolls a 1 when
+making a Dangerous Terrain test, it loses D3 Wounds.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Iron Shod Wheels</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_move_uc_lumbering" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">Perhaps due to their large size, their weight, or a combination of skittish draft animals
+and slow turning wheels, models with this rule are not especially manoeuvrable. To represent this, a Lumbering model is
+considered to be, and follows all of the rules for, a Close Order formation, even when included in your army as a single model.
+
+However, even the largest single model enjoys slightly more manoeuvrability than a tightly formed regiment of many models.
+Therefore, after moving, unless it charged, marched or fled, a Lumbering model may pivot about its centre to change its
+facing by up to 90°.
+
+Finally, a Lumbering model cannot join a unit or be joined by a character.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Lumbering</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_move_uc_weapon_of_war" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">War machines are built to be strong and durable rather than for speed and, as such, they
+are slow and cumbersome to move once erected. To represent this, war machines cannot march, declare a charge or make a
+pursuit move. Additionally, war machines suffer a -1 modifier to the result of any Flee roll they make (to a minimum of 1).
+
+However, a war machine can freely pivot about its centre immediately before shooting (the better to face the enemy) and
+may make a follow up move as normal. Should a war machine pivot, it does not count as having moved.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Weapon of War</field>
+        <field name="source">category</field>
+    </record>
+
+    <record id="wtow_rule_rule_uc_cavalry_support" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Whilst a rider may be able to reach above a comrade to strike at the foe, their
+mount cannot. Should a cavalry model be able to make a supporting attack, only the rider can attack, not the mount.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Cavalry Support</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_rule_uc_split_profile_cav" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Most cavalry models (but by no means all) consist of not one, but two models, rider
+and mount, together making a single model. To represent this, many cavalry models have a split profile. In game terms,
+this works as follows:
+Unless noted otherwise, any special rules that apply to one element (rider or mount) apply to the other as well.
+The rider and mount each use their own Weapon Skill, Ballistic Skill, Strength, Initiative and Attacks characteristics,
+and their own weapons.
+In combat, all enemy rolls To Hit are made against the rider's Weapon Skill.
+Impact Hits and/or Stomp Attacks use the mount's Strength.
+When this model makes an Armour Save roll, it uses the rider's armour value.
+If the rider is reduced to zero Wounds, the model as a whole is removed from play.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Split Profile (Cavalry)</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_rule_uc_split_profile_chariots" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">A chariot consists of several models – the chariot itself, the crew and (usually) the
+beasts that draw it – together making a single model. To represent this, a chariot model has a split profile. In game terms,
+this works as follows:
+Unless noted otherwise, any special rules that apply to one element (chariot, crew or beasts) apply to the others as well.
+This model uses the Movement characteristic of the beasts that draw it or, if there are no beasts, of the chariot itself.
+The crew and beasts each use their own Weapon Skill, Ballistic Skill, Strength, Initiative and Attacks characteristics, and their own weapons.
+In combat, all enemy rolls To Hit are made against the crew's Weapon Skill.
+Impact Hits and/or Stomp Attacks use the chariot's Strength.
+If the chariot is reduced to zero Wounds, the model as a whole is removed from play.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Split Profile (Chariots)</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_rule_uc_split_profile_war_machine" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">A war machine consists of several models – the war machine itself and the crew that
+operate it, together making a single model. To represent this, a war machine model has a split profile. In game terms,
+this works as follows:
+This model is treated as a single model and, unless noted otherwise, any special rules that apply to one element
+(war machine or crew) apply to the other as well.
+In combat, use the Toughness and Wounds characteristics of the crew.
+When not in combat, use the Toughness and Wounds characteristics of the war machine.
+For each Wound the crew loses, it suffers a -1 modifier to its Attacks characteristic.
+When this model makes an Armour Save roll, it uses the crew's armour value.
+If either the crew or the war machine is reduced to zero Wounds, the model as a whole is removed from play.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Split Profile (War Machine)</field>
+        <field name="source">category</field>
+    </record>
+
+    <record id="wtow_rule_psy_uc_no_one_cares" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">No one really cares about swarms. Swarms never cause Panic in friendly units,
+regardless of what happens to them.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">No One Cares</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_psy_uc_undisciplined" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">A unit with this rule cannot use the Inspiring Presence rule of the army's General
+nor the "Hold your Ground" rule of a Battle Standard.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Undisciplined</field>
+        <field name="source">category</field>
+    </record>
+    <record id="wtow_rule_psy_uc_we_are_not_paid_to_fight" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">Should a war machine ever Break and flee from combat, its crew will abandon it to be
+wrecked by the enemy and beat a hasty retreat. Treat the model as having been completely destroyed and remove it from play.
+
+Note that a war machine that loses a round of combat may Fall Back in Good Order or Give Ground as normal.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">We're Not Paid to Fight</field>
+        <field name="source">category</field>
+    </record>
+
+    <record id="wtow_rule_psy_cha_hold_ground" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">To represent the Battle Standard's steadying presence, unless your Battle Standard
+Bearer is fleeing, friendly units within the Battle Standard Bearer's Command range may re-roll any failed Panic or
+Rally test. In addition, friendly units within the Battle Standard Bearer's Command range may re-roll the 2D6 when
+making a Break test. However, you must accept the result of the second roll, even if it is worse than the first.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Hold Your Ground</field>
+        <field name="source">character</field>
+    </record>
+    <record id="wtow_rule_psy_cha_inspiring_presence" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">Warriors fight all the better under the stern gaze of their General. Unless your
+General is fleeing, all friendly units within their Command range can use their Leadership characteristic instead of
+their own (so rally your General first!).</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Inspiring Presence</field>
+        <field name="source">character</field>
+    </record>
+</data></odoo>

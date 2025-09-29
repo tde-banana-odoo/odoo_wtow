@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Arcane Objects rules -->
+     <record id="wtow_rule_magic_arcane_mag_arcane_familiar" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">The owner of an Arcane Familiar knows spells from two Lores of Magic, rather
+than the usual one. When determining the spells the Wizard knows, you must roll for each Lore separately. Duplicate
+spells are re-rolled as normal. The Wizard may discard one randomly generated spell as normal, replacing it with
+the signature spell of the same Lore of Magic.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Arcane Familiar</field>
+        <field name="source">arcane</field>
+    </record>
+    <record id="wtow_rule_magic_arcane_mag_earthing_rod" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">Single use. Should they miscast a spell, a Wizard can use the Earthing Rod to
+re-roll the result rolled on the Miscast table.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Earthing Rod</field>
+        <field name="source">arcane</field>
+    </record>
+    <record id="wtow_rule_magic_arcane_mag_lore_familiar" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">The owner of a Lore Familiar does not randomly generate their spells. Instead,
+they may choose which spells they know from their chosen lore (including that lore's signature spell).</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Lore Familiar</field>
+        <field name="source">arcane</field>
+    </record>
+    <record id="wtow_rule_magic_arcane_mag_scroll_dispel" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">Single use. A Wizard may use this scroll when attempting a Wizardly dispel.
+If they do so, roll an extra D6 when making the Dispel roll and discard the lowest result. However, if a double
+1 is rolled on any two of the dice rolled, the Wizard is outclassed in the art.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Dispel Scroll</field>
+        <field name="source">arcane</field>
+    </record>
+    <record id="wtow_rule_magic_arcane_mag_scroll_feedback" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">Single use. The bearer may use this scroll instead of making a Wizardly dispel
+attempt. The spell is cast as normal. Once the spell has been resolved, roll two D6. For each roll of a 4+, the
+casting Wizard loses a single Wound.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Feedback Scroll</field>
+        <field name="source">arcane</field>
+    </record>
+    <record id="wtow_rule_magic_arcane_mag_scroll_power" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">Single use. A Wizard may use this scroll when attempting to cast a spell. If
+they do so, roll an extra D6 when making the Casting roll and discard the lowest result. However, if a double 1
+is rolled on any two of the dice rolled, the spell is miscast.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Power Scroll</field>
+        <field name="source">arcane</field>
+    </record>
+    <record id="wtow_rule_magic_arcane_mag_scroll_transmo" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">Single use. The bearer may use this scroll instead of making a Wizardly dispel
+attempt. The spell is cast as normal. Once the spell has been resolved, the casting player must roll equal to or
+lower than the casting Wizard's Level of Wizardry on a single D6. Should they fail, the Wizard turns into a frog.
+
+Whilst transmogrified, the Wizard cannot cast or dispel any spells, cannot use any of their equipment (magical or
+mundane) and reduces all of their characteristics (excluding Wounds) to 1. During each Start of Turn sub-phase,
+a player may roll a D6 for each transmogrified Wizard in their army. On a roll of 4+, the Wizard returns to normal
+(but retains a love of water).</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Scroll of Transmogrification</field>
+        <field name="source">arcane</field>
+    </record>
+    <record id="wtow_rule_magic_arcane_mag_wand_jet" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">The bearer of the Wand of Jet may apply a +1 modifier to any of their Casting
+or Dispel rolls. However, should they roll any natural double when making a Casting or Dispel roll, the Wand of
+Jet is destroyed and it cannot be used again.
+
+Note that this is a modifier to the result of a roll, it does not negate a roll of a natural double 1.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Wand of Jet</field>
+        <field name="source">arcane</field>
+    </record>
+
+    <!-- Armor Objects rules -->
+    <record id="wtow_rule_combat_arm_mag_armor_meteoric_iron" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Armour of Meteoric Iron gives its wearer an armour value of 5+, which cannot be
+improved in any way. However, nor can this armour value be reduced in any way either.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Armor of Meteoric Iron</field>
+        <field name="source">armor</field>
+    </record>
+    <record id="wtow_rule_combat_arm_mag_glittering_scales" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Glittering Scales is a suit of light armour. In addition, once per turn, you may
+make your opponent re-roll a single roll To Hit made against the wearer.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Glittering Scales</field>
+        <field name="source">armor</field>
+    </record>
+    <record id="wtow_rule_combat_arm_mag_shield_charmed" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Charmed Shield is a shield. In addition, once per game the Charmed Shield gives
+its bearer a 5+ Ward save against a single wound. Once this Ward save has been used, the Charmed Shield is considered
+to be an ordinary, non magical shield.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Charmed Shield</field>
+        <field name="source">armor</field>
+    </record>
+    <record id="wtow_rule_combat_arm_mag_spellshield" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The Spellshield is a shield. In addition, its bearer has a 5+ Ward save against any
+wounds suffered that were caused by a Magic Missile, a Magical Vortex, or an Assailment spell.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Spellshield</field>
+        <field name="source">armor</field>
+    </record>
+    <record id="wtow_rule_combat_arm_talisman_mag_dawnstone" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The magic trapped within this semi-precious stone binds together shattered armour plates.
+The bearer of the Dawnstone may re-roll any Armour Save roll of a natural 1.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Dawnstone</field>
+        <field name="source">armor</field>
+    </record>
+    <record id="wtow_rule_combat_arm_talisman_mag_luckstone" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Single use. The bearer of a Luckstone can re-roll a single failed Armour Save.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Luckstone</field>
+        <field name="source">armor</field>
+    </record>
+
+    <!-- Combat Object notes -->
+    <record id="wtow_rule_combat_talisman_mag_paymaster" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Single use. The bearer of a Paymaster's Coin can re-roll any failed rolls To Hit
+made during the Combat phase.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_skill_tohit_reroll_combat')),
+        ]"/>
+        <field name="is_note" eval="True"/>
+        <field name="name">Paymaster's Coin</field>
+        <field name="source">talisman</field>
+    </record>
+
+    <!-- Enchanted Items rules -->
+     <record id="wtow_rule_combat_ench_mag_potion_fool" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Single use. During the Command sub-phase of their turn, the bearer of a Potion of
+Foolhardiness can consume it. Until the end of that turn, the model gains the Immune To Psychology special rule.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Potion of Foolhardiness</field>
+        <field name="source">enchanted</field>
+    </record>
+    <record id="wtow_rule_combat_ench_mag_potion_healing" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Single use. During the Command sub-phase of their turn, the bearer of a Healing
+Potion can consume it. The model immediately recovers D3 lost Wounds.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Healing Potion</field>
+        <field name="source">enchanted</field>
+    </record>
+    <record id="wtow_rule_combat_ench_mag_potion_speed" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Single use. During the Command sub-phase of their turn, the bearer of a Potion
+of Speed can consume it. Until the end of that turn, the model has a +D3 modifier to its Initiative characteristic
+(to a maximum of 10).</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Potion of Speed</field>
+        <field name="source">enchanted</field>
+    </record>
+    <record id="wtow_rule_combat_ench_mag_potion_strength" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Single use. During the Command sub-phase of their turn, the bearer of a Potion
+of Strength can consume it. Until the end of that turn, the model has a +D3 modifier to its Strength characteristic
+(to a maximum of 10).</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Potion of Strength</field>
+        <field name="source">enchanted</field>
+    </record>
+    <record id="wtow_rule_combat_ench_mag_potion_toughness" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Single use. During the Command
+sub-phase of their turn, the bearer of a Potion of Toughness can consume it. Until the end of that turn, the model
+has a +D3 modifier to its Toughness characteristic (to a maximum of 10).</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Potion of Toughness</field>
+        <field name="source">enchanted</field>
+    </record>
+    <record id="wtow_rule_magic_ench_mag_ruby_ruin" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">The wielder of the Ruby Ring of Ruin can cast the Fireball spell from the Lore of
+Battle Magic as a Bound spell, with a Power Level of 1.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Ruby Ring of Ruin</field>
+        <field name="source">enchanted</field>
+    </record>
+    <record id="wtow_rule_magic_ench_mag_wizarding" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">The wearer is a Level 1 Wizard and knows one randomly generated spell from a Lore
+of Magic of your choosing. However, the whispers of the ghostly Wizard haunting the hat are often confusing.
+Therefore, the wearer also becomes subject to the Stupidity special rule.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_fly_8')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+        ]"/>
+        <field name="is_note" eval="True"/>
+        <field name="name">Wizarding Hat</field>
+        <field name="source">enchanted</field>
+    </record>
+    <record id="wtow_rule_move_ench_mag_flying" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">Models whose troop type is regular infantry or heavy infantry only. The bearer of
+the Flying Carpet gains the Fly (8) and Swiftstride special rules. However, the bearer cannot join a unit.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_stupidity')),
+        ]"/>
+        <field name="is_note" eval="True"/>
+        <field name="name">Flying Carpet</field>
+        <field name="source">enchanted</field>
+    </record>
+</data></odoo>

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_we_profile_inf_glade_guard" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Glade Guard</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_rule_we_combat_elven_reflexes')),
+        ]"/>
+        <field name="skill_m">5</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">8</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_we_profile_inf_glade_guard_champ" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Lord's Bowman</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_inf_glade_guard"/>
+        <field name="skill_bs">5</field>
+    </record>
+
+    <record id="wtow_faction_we_profile_inf_eternal_guard" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Eternal Guard</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_psy_stubborn')),
+            (4, ref('wtow_rule_we_combat_elven_reflexes')),
+            (4, ref('wtow_rule_we_combat_martial')),
+        ]"/>
+        <field name="skill_m">5</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">9</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_we_profile_inf_eternal_guard_champ" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Eternal Warden</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_inf_eternal_guard"/>
+        <field name="skill_a">2</field>
+    </record>
+
+    <record id="wtow_faction_we_profile_inf_deepwood_scout" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Deepwood Scout</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_depl_scouts')),
+            (4, ref('wtow_armies.wtow_rule_move_evasive')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_fire_flee')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_rule_we_combat_elven_reflexes')),
+        ]"/>
+        <field name="skill_m">5</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">8</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_we_profile_inf_deepwood_scout_champ" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Lord's Bowman</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_inf_deepwood_scout"/>
+        <field name="skill_bs">5</field>
+    </record>
+
+    <record id="wtow_faction_we_profile_inf_wardancer" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Wardancer</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_motley_crew')),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_first')),
+            (4, ref('wtow_armies.wtow_rule_depl_loner')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_evasive')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_rule_we_defense_tattoos')),
+            (4, ref('wtow_rule_we_combat_dances_loec')),
+        ]"/>
+        <field name="skill_m">5</field>
+        <field name="skill_wq">6</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">6</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">8</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_we_profile_inf_wardancer_champ" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Bladesinger</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_inf_wardancer"/>
+        <field name="skill_a">2</field>
+    </record>
+
+    <record id="wtow_faction_we_profile_inf_wildwood_ranger" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Wildwood Ranger</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_rule_we_combat_elven_reflexes')),
+            (4, ref('wtow_rule_we_combat_guardians')),
+        ]"/>
+        <field name="skill_m">5</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">9</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_we_profile_inf_wildwood_ranger_champ" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Wildwood Warden</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_inf_wildwood_ranger"/>
+        <field name="skill_a">2</field>
+    </record>
+
+    <record id="wtow_faction_we_profile_inf_dryad" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Dryad</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_armies.wtow_rule_defense_flammable')),
+            (4, ref('wtow_armies.wtow_rule_defense_regen_6')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_source')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_armies.wtow_rule_psy_stubborn')),
+            (4, ref('wtow_rule_we_rule_tree_spirit')),
+        ]"/>
+        <field name="skill_m">5</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_we_profile_inf_dryad_champ" model="wtow.profile">
+        <field name="cost">135</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Nymph</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_inf_dryad"/>
+        <field name="skill_a">3</field>
+    </record>
+
+</data></odoo>

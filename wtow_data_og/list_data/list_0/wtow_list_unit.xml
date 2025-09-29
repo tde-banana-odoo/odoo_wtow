@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Characters -->
+    <record id="wtow_list_og_0_lord_0" model="wtow.list.entry">
+        <field name="list_id" ref="wtow_data_og.wtow_list_og_0"/>
+        <field name="sequence">1</field>
+        <field name="unit_id" ref="wtow_data_og.wtow_army_og_unit_cha_gob_lord"/>
+        <field name="option_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_army_og_unit_cha_gob_lord_opt_1')),
+        ]"/>
+    </record>
+
+    <!-- Base Units -->
+     <record id="wtow_list_og_0_base_gob_0" model="wtow.list.entry">
+        <field name="list_id" ref="wtow_data_og.wtow_list_og_0"/>
+        <field name="sequence">10</field>
+        <field name="unit_id" ref="wtow_data_og.wtow_army_og_unit_gob"/>
+        <field name="unit_count">25</field>
+        <field name="option_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_army_og_unit_gob_opt_0')),
+            (4, ref('wtow_data_og.wtow_army_og_unit_gob_opt_2')),
+            (4, ref('wtow_data_og.wtow_army_og_unit_gob_opt_3')),
+            (4, ref('wtow_data_og.wtow_army_og_unit_gob_opt_4')),
+            (4, ref('wtow_data_og.wtow_army_og_unit_gob_opt_5')),
+        ]"/>
+    </record>
+</data></odoo>

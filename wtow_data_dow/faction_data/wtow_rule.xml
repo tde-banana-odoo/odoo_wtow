@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_rule_dow_combat_wea_choppas" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">During a turn in which it charged, a model with this special rule may re-roll any
+rolls To Wound of a natural 1, and improves the Armour Piercing characteristic of its weapon(s) by 1.
+
+Note that this special rule only applies to non-magical weapons and does not apply to a model's mount (should it have
+one). If the model is using a magic weapon, this special rule ceases to apply.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_dow"/>
+        <field name="name">Choppas</field>
+        <field name="source">weapon</field>
+    </record>
+</data></odoo>

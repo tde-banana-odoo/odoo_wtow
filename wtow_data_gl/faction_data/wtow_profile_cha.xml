@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_gl_profile_cha_grunka_lunka_lord" model="wtow.profile">
+        <field name="cost">75</field>
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="is_character" eval="True"/>
+        <field name="name">Elder Grunka Lunka</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_data_gl.wtow_rule_gl_combat_grunka_dance')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">6</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">6</field>
+        <field name="skill_a">4</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+
+    <record id="wtow_faction_gl_profile_cha_grunka_lunka_hero" model="wtow.profile">
+        <field name="cost">45</field>
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="is_character" eval="True"/>
+        <field name="name">Singer Grunka Lunka</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_data_gl.wtow_rule_gl_combat_grunka_dance')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">7</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+
+    <record id="wtow_faction_gl_profile_cha_slurm_worm_lord" model="wtow.profile">
+        <field name="cost">110</field>
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="is_character" eval="True"/>
+        <field name="name">Prince Slurm Worm</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">7</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">4</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">4</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_heavy"/>
+    </record>
+
+    <record id="wtow_faction_gl_profile_cha_slurm_worm_hero" model="wtow.profile">
+        <field name="cost">65</field>
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="is_character" eval="True"/>
+        <field name="name">Noble Slurm Worm</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">7</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">4</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">4</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_heavy"/>
+    </record>
+
+    <record id="wtow_faction_gl_profile_cha_slurm_worm_mini" model="wtow.profile">
+        <field name="cost">10</field>
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="name">Mini Slurm Worm</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">6</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">6</field>
+        <field name="skill_a">4</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+</data></odoo>

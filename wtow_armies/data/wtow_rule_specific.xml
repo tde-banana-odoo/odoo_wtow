@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Armors -->
+    <record id="wtow_rule_combat_arm_imp_1_2" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Improve armor by 1 until a maximum of 2+</field>
+        <field name="equipment_armor">(+1)</field>
+        <field name="name">Improved Armor (1 / max 2+)</field>
+        <field name="source">armor</field>
+    </record>
+    <record id="wtow_rule_combat_arm_force_3" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">3+ armor that cannot be improved</field>
+        <field name="equipment_armor">3+</field>
+        <field name="name">Fixed Armor (3+)</field>
+        <field name="source">armor</field>
+    </record>
+    <record id="wtow_rule_combat_arm_tohit_penalty_1_combat" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Any enemy model that directs its attacks against the wearer during the Combat phase
+suffers a -1 modifier to its rolls To Hit.</field>
+        <field name="name">To Hit Penalty (1) (Combat)</field>
+        <field name="source">armor</field>
+    </record>
+
+    <!-- Combat weapon notes -->
+    <record id="wtow_rule_combat_wea_flail" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A flail's Strength modifier and Armour Bane (1) special rule apply only against enemy
+models the wielder charged this turn.</field>
+        <field name="is_specific" eval="True"/>
+        <field name="name">Flail</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_wea_lance" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Models whose troop type is cavalry or monster only. A lance can only be used during a
+turn in which the wielder charged, and its Strength and Armour Piercing modifiers apply only against enemy models the
+wielder charged that turn.</field>
+        <field name="is_specific" eval="True"/>
+        <field name="name">Lance</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_wea_morning" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A morning star's Strength modifier and Armour Bane (1) special rule apply only against
+enemy models the wielder charged this turn.</field>
+        <field name="is_specific" eval="True"/>
+        <field name="name">Morning Star</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_wea_spear_cav" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Models whose troop type is cavalry, monster or chariot only. A cavalry spear's Strength
+and Armour Piercing modifiers apply only during a turn in which the wielder charged. A model wielding a cavalry spear
+cannot make a supporting attack during a turn in which it charged.</field>
+        <field name="is_specific" eval="True"/>
+        <field name="name">Cavalry Spear</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_wea_spear_inf" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Models whose troop type is infantry only. A model wielding a thrusting spear cannot make
+a supporting attack during a turn in which it charged. During a turn in which it was charged in its front arc, a model
+wielding a thrusting spear gains a +1 modifier to its Initiative against the charging unit(s).</field>
+        <field name="is_specific" eval="True"/>
+        <field name="name">Thrusting Spear</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_wea_spear_throw" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A throwing spear can only be used during a turn in which the wielder charged. In
+subsequent turns (or if the wielder did not charge) the model must use its hand weapon instead.</field>
+        <field name="is_specific" eval="True"/>
+        <field name="name">Throwing Spear</field>
+        <field name="source">weapon</field>
+    </record>
+
+    <!-- Combat Notes -->
+    <record id="wtow_rule_combat_result_1" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">When calculating its combat result, a unit with this rule may claim an additional
+bonus of +1 combat result point.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Improved Combat Result (+1)</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">standard</field>
+    </record>
+    <record id="wtow_rule_combat_skill_tohit_1_combat" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">During the Combat phase, the wielder of this weapon has a +1 modifier to their rolls
+To Hit.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Re-Roll To Hit (Combat)</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_skill_tohit_reroll_combat" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Unit may re-roll any failed rolls To Hit made during the Combat phase.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Improved To Hit (Re-Roll) (Combat)</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_skill_i_1" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Improved Initiative (+1)</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_skill_s_1_charge" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">All models in the unit have a +1 modifier to their Strength characteristic during a turn in which they charge.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Improved Strength (+1) (Charge)</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_skill_s_1_close" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Improved Strength (+1) (Combat)</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_skill_t_1" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Improved Toughness (+1)</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_skill_ws_1" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">The unit with this rule has a +1 modifier to its Weapon Skill characteristic (to a maximum of 10).</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Improved Weapon Skill (+1)</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_combat_wea_poison_stacked" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A unit carrying Da Spider Banner gains the Poisoned Attacks special rule. If the unit
+already has the Poisoned Attacks special rule, then their attacks will wound automatically on a roll of a natural 5 or
+6 To Hit, rather than the usual 6.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison')),
+        ]"/>
+        <field name="is_note" eval="True"/>
+        <field name="name">Extra Poisoned Attacks</field>
+        <field name="specific_equipment_id" eval="False"/>
+        <field name="source">weapon</field>
+    </record>
+
+    <!-- Move -->
+    <record id="wtow_rule_magic_potion" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">A model can only consume a single potion (of any type) per Command phase..</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Magic Potion</field>
+        <field name="specific_equipment_id" eval="False"/>
+    </record>
+
+    <!-- Move -->
+    <record id="wtow_rule_move_charge_imp_d3" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">The unit has an increased maximum possible charge range by 3" and, when it makes a
+Charge roll, may apply a +D3 modifier to the result.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Faster Charge (D3)</field>
+        <field name="specific_equipment_id" eval="False"/>
+    </record>
+    <record id="wtow_rule_move_charge_reroll" model="wtow.rule">
+        <field name="category">move</field>
+        <field name="description">The unit may re-roll its Charge roll.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Re-Roll Charge</field>
+        <field name="specific_equipment_id" eval="False"/>
+    </record>
+
+    <!-- Psychology -->
+    <record id="wtow_rule_psy_reroll_pan" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">The unit may re-roll any failed Panic test.</field>
+        <field name="is_note" eval="True"/>
+        <field name="name">Re-Roll Failed Panic</field>
+        <field name="specific_equipment_id" eval="False"/>
+    </record>
+
+</data></odoo>

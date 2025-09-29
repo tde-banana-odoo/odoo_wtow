@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_rule_gl_ga_cha" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_data_gl.wtow_faction_gl_ga"/>
+        <field name="faction_pct_max">50</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_character"/>
+    </record>
+        <record id="wtow_faction_rule_gl_ga_cha_e0" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_gl.wtow_faction_rule_gl_ga_cha"/>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_gl_unit_cha_grunka_lunka_lord')),
+            ]"/>
+        </record>
+
+    <record id="wtow_faction_rule_gl_ga_mercenary" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_data_gl.wtow_faction_gl_ga"/>
+        <field name="faction_pct_max">20</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_mercenary"/>
+    </record>
+
+    <record id="wtow_faction_rule_gl_ga_ally" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_data_gl.wtow_faction_gl_ga"/>
+        <field name="faction_pct_max">25</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_ally"/>
+    </record>
+</data></odoo>

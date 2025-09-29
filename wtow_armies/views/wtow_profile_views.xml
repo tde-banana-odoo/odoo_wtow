@@ -1,0 +1,125 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="wtow_profile_view_form" model="ir.ui.view">
+        <field name="name">wtow.profile.view.form</field>
+        <field name="model">wtow.profile</field>
+        <field name="arch" type="xml">
+            <form string="Profile">
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <div class="oe_inline">
+                            <field name="name" class="oe_inline me-3"/>
+                            <field name="unit_category_id" class="oe_inline me-3"/>
+                            <span class="oe_inline me-3" invisible="not is_character or is_magician">(Character)</span>
+                            <span class="oe_inline me-3" invisible="not is_magician or is_character">(Magician)</span>
+                            <span class="oe_inline me-3" invisible="not is_character or not is_magician">(Magician Character)</span>
+                            <span class="oe_inline me-3">for</span>
+                            <field name="faction_id" class="oe_inline"/>
+                        </div>
+                    </div>
+                    <group>
+                        <field name="rule_ids" widget="many2many_tags"/>
+                    </group>
+                    <group>
+                        <group string="Info">
+                            <field name="cost"/>
+                            <field name="socle"/>
+                            <label for="unit_usage_key" string="Option"
+                                invisible="not is_option"/>
+                            <div class="oe_inline" invisible="not is_option">
+                                <field name="unit_usage_key" class="oe_inline me-2"/>
+                                <label for="is_opt_champion" class="oe_inline me-2" invisible="not is_opt_champion"/>
+                                <field name="is_opt_champion" class="oe_inline" invisible="not is_opt_champion"/>
+                                <label for="is_opt_character" class="oe_inline me-2" invisible="not is_opt_character"/>
+                                <field name="is_opt_character" class="oe_inline" invisible="not is_opt_character"/>
+                                <label for="is_opt_crew" class="oe_inline me-2" invisible="not is_opt_crew"/>
+                                <field name="is_opt_crew" class="oe_inline" invisible="not is_opt_crew"/>
+                                <label for="is_opt_mount" class="oe_inline me-2" invisible="not is_opt_mount"/>
+                                <field name="is_opt_mount" class="oe_inline"  invisible="not is_opt_mount"/>
+                            </div>
+                            <separator string="Magic" invisible="not magic_level"/>
+                            <field name="magic_level" invisible="not magic_level"/>
+                            <field name="magic_domain_ids" widget="many2many_tags"
+                                invisible="not magic_level"/>
+                        </group>
+                        <group string="Skills">
+                            <field name="skill_m"/>
+                            <field name="skill_wq"/>
+                            <field name="skill_bs"/>
+                            <field name="skill_s"/>
+                            <field name="skill_t"/>
+                            <field name="skill_w"/>
+                            <field name="skill_i"/>
+                            <field name="skill_a"/>
+                            <field name="skill_ld"/>    
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="wtow_profile_view_search" model="ir.ui.view">
+        <field name="name">wtow.profile.view.search</field>
+        <field name="model">wtow.profile</field>
+        <field name="arch" type="xml">
+            <search string="Search Profiles">
+                <field name="name"/>
+                <field name="faction_id"/>
+                <field name="unit_category_id"/>
+                <separator/>
+                <filter string="Character" name="filter_is_character" domain="[('is_character', '=', True)]"/>
+                <separator/>
+                <filter string="Parent Set" name="filter_has_parent_id" domain="[('parent_id', '!=', False)]"/>
+                <separator/>
+                <filter string="Champion Option" name="filter_is_opt_champion" domain="[('is_opt_champion', '=', True)]"/>
+                <filter string="Character Option" name="filter_is_opt_character" domain="[('is_opt_character', '=', True)]"/>
+                <filter string="Crew Option" name="filter_is_opt_crew" domain="[('is_opt_crew', '=', True)]"/>
+                <filter string="Mount Option" name="filter_is_opt_mount" domain="[('is_opt_mount', '=', True)]"/>
+                <separator/>
+                <group>
+                    <filter string="Category" name="group_by_unit_category_id" domain="[]" context="{'group_by': 'unit_category_id'}"/>
+                    <filter string="Faction" name="group_by_faction_id" domain="[]" context="{'group_by': 'faction_id'}"/>
+                    <filter string="Socle" name="group_by_socle" domain="[]" context="{'group_by': 'socle'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="wtow_profile_view_list" model="ir.ui.view">
+        <field name="name">wtow.profile.view.list</field>
+        <field name="model">wtow.profile</field>
+        <field name="arch" type="xml">
+            <list string="Profiles">
+                <field name="display_name"/>
+                <field name="faction_id" column_invisible="context.get('default_faction_id')"/>
+                <field name="is_character" optional="show"/>
+                <field name="magic_level" optional="show"/>
+                <field name="skill_char"/>
+                <field name="unit_category_id"/>
+                <field name="rule_ids" widget="many2many_tags" optional="show"/>
+                <field name="magic_domain_ids" widget="many2many_tags" optional="show"/>
+                <field name="unit_usage_key" optional="hide"/>
+                <field name="parent_id" optional="hide"/>
+                <field name="socle" optional="hide"/>
+                <field name="cost"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="wtow_profile_action" model="ir.actions.act_window">
+        <field name="name">Profiles</field>
+        <field name="res_model">wtow.profile</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="wtow_profile_action_from_faction" model="ir.actions.act_window">
+        <field name="name">Profiles</field>
+        <field name="res_model">wtow.profile</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{
+            'default_faction_id': active_id,
+        }</field>
+        <field name="domain">[('faction_id', '=', active_id)]</field>
+    </record>
+</odoo>

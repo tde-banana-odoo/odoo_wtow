@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="wtow_faction_rule_entry_view_form" model="ir.ui.view">
+        <field name="name">wtow.faction.rule.entry.view.form</field>
+        <field name="model">wtow.faction.rule.entry</field>
+        <field name="arch" type="xml">
+            <form string="Faction Rule Entry">
+                <sheet>
+                    <group>
+                        <field name="faction_rule_id"/>
+                        <field name="unit_ids" widget="many2many_tags"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="wtow_faction_rule_entry_view_search" model="ir.ui.view">
+        <field name="name">wtow.faction.rule.entry.view.search</field>
+        <field name="model">wtow.faction.rule.entry</field>
+        <field name="arch" type="xml">
+            <search string="Search Faction Rule Entries">
+                <field name="faction_rule_id"/>
+                <field name="unit_ids"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="wtow_faction_rule_entry_view_list" model="ir.ui.view">
+        <field name="name">wtow.faction.rule.entry.view.list</field>
+        <field name="model">wtow.faction.rule.entry</field>
+        <field name="arch" type="xml">
+            <list string="Faction Rule Entries">
+                <field name="faction_rule_id"/>
+                <field name="unit_ids"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="wtow_faction_rule_entry_action" model="ir.actions.act_window">
+        <field name="name">Faction Rule Entries</field>
+        <field name="res_model">wtow.faction.rule.entry</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

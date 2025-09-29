@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_gl_unit_inf_grunka_lunka" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+        ]"/>
+        <field name="name">Grunka Lunka Band</field>
+        <field name="sequence">10</field>
+        <field name="profile_main_id" ref="wtow_faction_gl_profile_inf_grunka_lunka"/>
+    </record>
+        <!-- weapons: one of those -->
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_0" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_add</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+        </record>
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_1" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_spear_inf</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+        </record>
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_2" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_bow_short</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+        </record>
+        <!-- armors -->
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_3" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">arm_light</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">equipment_new</field>
+        </record>
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_4" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">arm_shield</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">equipment_new</field>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_5" model="wtow.unit.option">
+            <field name="command_profile_id" ref="wtow_faction_gl_profile_inf_grunka_lunka_champion"/>
+            <field name="cost">7</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">com_champ</field>
+        </record>
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_6" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">com_mus</field>
+        </record>
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_7" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">com_std</field>
+        </record>
+        <!-- optional additional character -->
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_8" model="wtow.unit.option">
+            <field name="command_count">3</field>
+            <field name="command_profile_id" ref="wtow_faction_gl_profile_cha_slurm_worm_mini"/>
+            <field name="cost">5</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">cha_add</field>
+        </record>
+        <!-- limited unit pimp -->
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_9" model="wtow.unit.option">
+            <field name="cost">0</field>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="option_key">unit_rule_switch</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_move_skirmishers"/>
+            <field name="rule_replace_id" ref="wtow_armies.wtow_rule_move_close_order"/>
+        </record>
+        <record id="wtow_faction_gl_unit_inf_grunka_lunka_opt_10" model="wtow.unit.option">
+            <field name="cost">0</field>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_lunka"/>
+            <field name="obj_cost_max">50</field>
+            <field name="option_key">obj_std</field>
+        </record>
+
+    <record id="wtow_faction_gl_unit_inf_grunka_cohort" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_wea_spear_inf')),
+            (4, ref('wtow_armies.wtow_equipment_arm_light')),
+        ]"/>
+        <field name="mixed_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_equipment_gl_wea_worm_teeth')),
+        ]"/>
+        <field name="mixed_min_cmp">5</field>
+        <field name="mixed_max_cmp">0</field>
+        <field name="name">Grunka Cohort</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+        ]"/>
+        <field name="sequence">11</field>
+        <field name="profile_main_id" ref="wtow_faction_gl_profile_inf_grunka_lunka"/>
+        <field name="profile_mixed_id" ref="wtow_faction_gl_profile_inf_slurm_worm"/>
+    </record>
+        <!-- weapons: one of those -->
+        <record id="wtow_faction_gl_unit_inf_grunka_cohort_opt_0" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_bow_short</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_cohort"/>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_gl_unit_inf_grunka_cohort_opt_5" model="wtow.unit.option">
+            <field name="command_profile_id" ref="wtow_faction_gl_profile_inf_grunka_lunka_champion"/>
+            <field name="cost">7</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_cohort"/>
+            <field name="option_key">com_champ</field>
+        </record>
+        <record id="wtow_faction_gl_unit_inf_grunka_cohort_opt_6" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_cohort"/>
+            <field name="option_key">com_mus</field>
+        </record>
+        <record id="wtow_faction_gl_unit_inf_grunka_cohort_opt_7" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_cohort"/>
+            <field name="option_key">com_std</field>
+        </record>
+        <!-- second profile: armor -->
+        <record id="wtow_faction_gl_unit_inf_grunka_cohort_opt_9" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_id" ref="wtow_equipment_gl_arm_worm_tshirt"/>
+            <field name="profile_id" ref="wtow_faction_gl_profile_inf_slurm_worm"/>
+            <field name="unit_id" ref="wtow_faction_gl_unit_inf_grunka_cohort"/>
+            <field name="option_key">equipment_new</field>
+        </record>
+ 
+</data></odoo>

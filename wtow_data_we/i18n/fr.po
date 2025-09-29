@@ -1,0 +1,160 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* wtow_data_we
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-15 07:02+0000\n"
+"PO-Revision-Date: 2025-10-15 07:02+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_rule_ancient_enemies
+msgid ""
+"All units within a Host of Talsyn army gain the Hatred (Beastmen Brayherds) "
+"special rule."
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_rule_ancient_enemies
+msgid "Ancient Enemies"
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_cha_psy_boldest
+msgid ""
+"Araloth ignores all negative modifiers to his Leadership characteristic."
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_combat_arrow_kurnous
+msgid "Arrow of Kurnous"
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_rule_awakened_wood
+msgid "Awakened Wood"
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.profile,name:wtow_data_we.wtow_faction_we_profile_cha_elf_lord
+msgid "Black Orc Warboss"
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_cha_psy_boldest
+msgid "Boldest of the Bold"
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_rule_chieftains
+msgid "Chieftains of the Hunter-King"
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_cha_psy_courage
+msgid "Courage Beyond Compare"
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_combat_crown_antlers
+msgid "Crown of Antlers"
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_combat_danse_loec
+msgid "Danse of Loec"
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_defense_daughters_eternity
+msgid "Daughters of Eternity"
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_cha_psy_courage
+msgid ""
+"If this character joins a unit of Guardians of Talsyn, that unit gains the Immune\n"
+"to Psychology special rule. Should this character leave the unit for any reason, the unit loses this special rule."
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_combat_crown_antlers
+msgid ""
+"Impact Hits caused by a model with this special rule have the Armour Bane (1)\n"
+"special rule and an Armour Piercing characteristic of -1."
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_defense_daughters_eternity
+msgid ""
+"Models with this special rule have a 4+ Ward save against any wounds "
+"suffered."
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_combat_arrow_kurnous
+msgid ""
+"Once deployment is complete, but before the roll-off to determine which player takes\n"
+"the first turn, if the General of your opponent's army is within 36\" of one or more models in your army that has this\n"
+"special rule, one of those models may fire the Arrow of Kurnous. If the Arrow of Kurnous is fired, the General of your\n"
+"opponent's army immediately suffers a single Strength 3 hit, with no armour or Regeneration saves permitted (Ward saves\n"
+"can be attempted as normal).\n"
+"\n"
+"However, if the Arrow of Kurnous is fired, your opponent adds +1 to their roll when rolling off to determine who takes\n"
+"the first turn."
+msgstr ""
+
+#. module: wtow_data_we
+#: model:wtow.rule,name:wtow_data_we.wtow_rule_we_defense_tattoos
+msgid "Talismanic Tattoos"
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_defense_tattoos
+msgid ""
+"Talismanic Tattoos give their wearer a 6+ Ward save against any wounds "
+"suffered."
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_combat_danse_loec
+msgid ""
+"When this unit's combat is chosen during Step 1.1 of any Choose &amp; Fight Combat\n"
+"subphase, choose one of the following Dances of Loec for it to perform. Every model within the unit performs the\n"
+"same Dance:\n"
+"\n"
+"Whirling Death: Until the end of this Combat phase, the Armour Piercing characteristic of this unit's weapons is\n"
+"improved by 2.\n"
+"\n"
+"Storm of Blades: Until the end of this Combat phase, this unit gains the Extra Attacks (+1) special rule.\n"
+"\n"
+"The Shadows Coil: Until the end of this Combat phase, this unit has a 4+ ward save against any wounds suffered.\n"
+"\n"
+"Woven Mist: Any enemy model that directs its attacks against this unit during this Combat phase suffers a -1\n"
+"modifier to its rolls To Hit.\n"
+"\n"
+"Note that a Shadowdancer that joins this unit is considered to have this special rule as well."
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_rule_awakened_wood
+msgid ""
+"Within a Host of Talsyn army, any number of units of Dryads and Tree Kin may have the\n"
+"Ambushers special rule at the cost of +1 point per model. In addition, Treemen and Treeman Ancient may have the\n"
+"Ambushers special rule at the cost of +10 points per model."
+msgstr ""
+
+#. module: wtow_data_we
+#: model_terms:wtow.rule,description:wtow_data_we.wtow_rule_we_rule_chieftains
+msgid ""
+"Wood Elf Nobles in an Orion's Wild Hunt army may have the Talismanic Tattoos special\n"
+"rule at the cost of 10 points per model."
+msgstr ""

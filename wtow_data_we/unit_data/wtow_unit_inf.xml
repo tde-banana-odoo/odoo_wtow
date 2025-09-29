@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_we_unit_inf_glade_guard" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_inf_glade_guard"/>
+        <field name="min_size">5</field>
+        <field name="name">Glade Guard</field>
+        <field name="sequence">20</field>
+    </record>
+
+    <record id="wtow_faction_we_unit_inf_eternal_guard" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_inf_eternal_guard"/>
+        <field name="min_size">5</field>
+        <field name="name">Eternal Guard</field>
+        <field name="sequence">21</field>
+    </record>
+
+    <record id="wtow_faction_we_unit_inf_deepwood_scout" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_inf_deepwood_scout"/>
+        <field name="min_size">5</field>
+        <field name="name">Deepwood Scouts</field>
+        <field name="sequence">21</field>
+    </record>
+
+    <record id="wtow_faction_we_unit_inf_wardancer" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_inf_wardancer"/>
+        <field name="min_size">5</field>
+        <field name="name">Wardancers</field>
+        <field name="sequence">22</field>
+    </record>
+
+    <record id="wtow_faction_we_unit_inf_wildwood_ranger" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_inf_wildwood_ranger"/>
+        <field name="min_size">5</field>
+        <field name="name">Wildwood Rangers</field>
+        <field name="sequence">22</field>
+    </record>
+
+    <record id="wtow_faction_we_unit_inf_dryad" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_inf_dryad"/>
+        <field name="min_size">5</field>
+        <field name="name">Dryads</field>
+        <field name="sequence">22</field>
+    </record>
+
+</data></odoo>

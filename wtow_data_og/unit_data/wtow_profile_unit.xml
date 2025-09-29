@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Orcs -->
+    <record id="wtow_faction_og_profile_blackorc" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">12</field>
+        <field name="name">Black Orc Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_motley_crew')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan')),
+            (4, ref('wtow_data_og.wtow_rule_og_psy_quell_impetuosity')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+            (4, ref('wtow_data_og.wtow_rule_og_rule_unit_da_boyz')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_blackorc_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">6</field>
+        <field name="name">Black Orc Boss</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_blackorc"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">8</field>
+    </record>
+    <record id="wtow_faction_og_profile_orc" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">5</field>
+        <field name="name">Orc Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_gob')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_orc_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">7</field>
+        <field name="name">Orc Boss</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_orc"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">7</field>
+    </record>
+
+    <!-- Goblins -->
+    <record id="wtow_faction_og_profile_gob" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">3</field>
+        <field name="name">Goblin Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_horde')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">2</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">5</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_gob_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">7</field>
+        <field name="name">Goblin Boss</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_gob"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">6</field>
+    </record>
+    <record id="wtow_faction_og_profile_nasty" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">10</field>
+        <field name="name">Nasty Skulker</field>
+        <field name="unit_usage_key">cha_add</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_horde')),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_first')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_2')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_data_og.wtow_rule_og_depl_skulking_menace')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_nightgob" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">3</field>
+        <field name="name">Night Goblin Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_horde')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">4</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_nightgob_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">7</field>
+        <field name="name">Night Goblin Boss</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_nightgob"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">5</field>
+    </record>
+    <record id="wtow_faction_og_profile_fan" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">25</field>
+        <field name="name">Fanatics</field>
+        <field name="unit_usage_key">cha_add</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_data_og.wtow_rule_og_depl_fanatics')),
+        ]"/>
+        <field name="skill_m">*</field>
+        <field name="skill_wq">*</field>
+        <field name="skill_bs">*</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">*</field>
+        <field name="skill_ld">10</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+
+    <record id="wtow_faction_og_profile_squig_herder" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">3</field>
+        <field name="name">Night Goblin Squig Herder</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_motley_crew')),
+            (4, ref('wtow_armies.wtow_rule_depl_loner')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+            (4, ref('wtow_data_og.wtow_rule_og_move_squigs_go_wild')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_squig_cave" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">10</field>
+        <field name="name">Cave Squig</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_motley_crew')),
+            (4, ref('wtow_armies.wtow_rule_depl_loner')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+            (4, ref('wtow_data_og.wtow_rule_og_move_squigs_go_wild')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">3</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+
+    <!-- Trolls -->
+    <record id="wtow_faction_og_profile_troll_common" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">41</field>
+        <field name="name">Common Troll Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_defense_flammable')),
+            (4, ref('wtow_armies.wtow_rule_defense_regen_5')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_source')),
+            (4, ref('wtow_armies.wtow_rule_psy_stupidity')),
+        ]"/>
+        <field name="skill_m">6</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">1</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">2</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">4</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_mons"/>
+    </record>
+    <record id="wtow_faction_og_profile_troll_river" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">49</field>
+        <field name="name">River Troll Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_defense_flammable')),
+            (4, ref('wtow_armies.wtow_rule_defense_regen_5')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_source')),
+            (4, ref('wtow_armies.wtow_rule_psy_stupidity')),
+        ]"/>
+        <field name="skill_m">6</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">1</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">4</field>
+        <field name="skill_i">1</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">4</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_mons"/>
+    </record>
+    <record id="wtow_faction_og_profile_troll_stone" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">45</field>
+        <field name="name">Stone Troll Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_defense_hide_1')),
+            (4, ref('wtow_armies.wtow_rule_defense_flammable')),
+            (4, ref('wtow_armies.wtow_rule_defense_regen_5')),
+            (4, ref('wtow_armies.wtow_rule_magic_res_1')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_source')),
+            (4, ref('wtow_armies.wtow_rule_psy_stupidity')),
+        ]"/>
+        <field name="skill_m">6</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">1</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">1</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">5</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_mons"/>
+    </record>
+
+    <!-- Snotlings -->
+    <record id="wtow_faction_og_profile_snot" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="name">Snotling Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_depl_loner')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_move_vanguard')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_armies.wtow_rule_psy_unbreakable')),
+        ]"/>
+        <field name="skill_m">5</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">2</field>
+        <field name="skill_s">2</field>
+        <field name="skill_t">2</field>
+        <field name="skill_w">6</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">5</field>
+        <field name="skill_ld">4</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_swarm"/>
+    </record>
+</data></odoo>

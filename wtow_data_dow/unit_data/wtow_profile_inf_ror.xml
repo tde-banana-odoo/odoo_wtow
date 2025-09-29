@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Ruglud's Armoured Orcs
+    Cost v6: Orc: 10 (8 bow / light armor, +1 heavy armor, +1 crossbow) / Bigboss: 65
+    Crew v6: 8 Orcs (Musician (+5)) + Maggot (Orc (10) + Standard (+10), Magical (+20)) + Warboss (65) = 190
+    New Orc: 12
+    Cost TOW: Orc: 7 (5 bow / light armor, +1 heavy armor, +1 crossbow) / Bigboss: 55
+    crew TOW: 8 Orcs (Musician (+6)) + Maggot(Orc (7) + Standard (+6), Magical (+20)) + Warboss (55) = 150
+    New Orc: 9
+    -->
+    <record id="wtow_faction_dow_profile_ruglud_orc" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_dow"/>
+        <field name="cost">9</field>
+        <field name="name">Armoured Orc</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_greenskin')),
+            (4, ref('wtow_data_dow.wtow_rule_dow_combat_wea_choppas')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_dow_profile_ruglud_ruglud" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_dow"/>
+        <field name="cost">55</field>
+        <field name="name">Ruglud</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_greenskin')),
+            (4, ref('wtow_data_dow.wtow_rule_dow_combat_wea_choppas')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">7</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_dow_profile_ruglud_maggot" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_dow"/>
+        <field name="cost">37</field>
+        <field name="name">Maggot</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_greenskin')),
+            (4, ref('wtow_data_dow.wtow_rule_dow_combat_cha_maggot')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">2</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">5</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+</data></odoo>

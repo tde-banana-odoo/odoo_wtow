@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_list_og_0" model="wtow.list">
+        <field name="cost_max">1750</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_ga"/>
+        <field name="name">My First List</field>
+        <field name="owner_id" ref="base.user_admin"/>
+    </record>
+</data></odoo>

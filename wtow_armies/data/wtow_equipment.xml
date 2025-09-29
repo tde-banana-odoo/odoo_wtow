@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Armors -->
+    <record id="wtow_equipment_arm_light" model="wtow.equipment">
+        <field name="armor">6+</field>
+        <field name="equipment_type">armor</field>
+        <field name="name">Light Armor</field>
+    </record>
+    <record id="wtow_equipment_arm_heavy" model="wtow.equipment">
+        <field name="armor">5+</field>
+        <field name="equipment_type">armor</field>
+        <field name="name">Heavy Armor</field>
+    </record>
+    <record id="wtow_equipment_arm_full" model="wtow.equipment">
+        <field name="armor">4+</field>
+        <field name="equipment_type">armor</field>
+        <field name="name">Full Armor</field>
+    </record>
+    <record id="wtow_equipment_arm_shield" model="wtow.equipment">
+        <field name="armor">(+1)</field>
+        <field name="equipment_type">armor</field>
+        <field name="name">Shield</field>
+    </record>
+
+    <!-- Weapons -->
+    <record id="wtow_equipment_wea_base" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Hand Weapon</field>
+    </record>
+    <record id="wtow_equipment_wea_add" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Additional Hand Weapon</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_extra_attacks_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_wea_flail" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="equipment_type">weapon</field>
+        <field name="name">Flail</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_flail')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+        ]"/>
+        <field name="strength">+2</field>
+    </record>
+    <record id="wtow_equipment_wea_halberd" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="name">Halberd</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_piercing_1_charge')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_wea_great" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="equipment_type">weapon</field>
+        <field name="name">Great Weapon</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_last')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+        ]"/>
+        <field name="strength">+2</field>
+    </record>
+    <record id="wtow_equipment_wea_lance" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="equipment_type">weapon</field>
+        <field name="limited_unit_category_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_unit_category_cav_light')),
+            (4, ref('wtow_unit_category_cav_heavy')),
+            (4, ref('wtow_unit_category_cav_mons')),
+            (4, ref('wtow_unit_category_cav_beast')),
+            (4, ref('wtow_unit_category_mons')),
+            (4, ref('wtow_unit_category_mons_heavy')),
+        ]"/>
+        <field name="name">Lance</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_lance')),
+        ]"/>
+        <field name="strength">+2</field>
+    </record>
+    <record id="wtow_equipment_wea_morning" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="name">Morning Star</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_morning')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_wea_spear_cav" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="limited_unit_category_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_unit_category_cav_light')),
+            (4, ref('wtow_unit_category_cav_heavy')),
+            (4, ref('wtow_unit_category_cav_mons')),
+            (4, ref('wtow_unit_category_cav_beast')),
+            (4, ref('wtow_unit_category_cha_light')),
+            (4, ref('wtow_unit_category_cha_heavy')),
+            (4, ref('wtow_unit_category_mons')),
+            (4, ref('wtow_unit_category_mons_heavy')),
+        ]"/>
+        <field name="name">Cavalry Spear</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_extra_rank')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_spear_cav')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_wea_spear_inf" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="limited_unit_category_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_unit_category_inf')),
+            (4, ref('wtow_unit_category_inf_heavy')),
+            (4, ref('wtow_unit_category_inf_mons')),
+            (4, ref('wtow_unit_category_inf_swarm')),
+        ]"/>
+        <field name="name">Thrusting Spear</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_extra_rank')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_spear_inf')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_wea_spear_throw" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Throwing Spear</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_extra_rank')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_spear_throw')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_wea_whip" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Whip</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_extra_rank')),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_first')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_wea_wicked_claws" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="equipment_type">weapon</field>
+        <field name="name">Wicked Claws</field>
+    </record>
+
+    <!-- Missile -->
+    <record id="wtow_equipment_wea_bow_short" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Shortbow</field>
+        <field name="range_max">18</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_volley')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_quick')),
+        ]"/>
+        <field name="strength">3</field>
+    </record>
+    <record id="wtow_equipment_wea_bow_long" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Longbow</field>
+        <field name="range_max">30</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_volley')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+        ]"/>
+        <field name="strength">3</field>
+    </record>
+    <record id="wtow_equipment_wea_bow_repeater" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Repeater Handbow</field>
+        <field name="range_max">12</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_multiple_2')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_quick')),
+        ]"/>
+        <field name="strength">3</field>
+    </record>
+    <record id="wtow_equipment_wea_bow_war" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Warbow</field>
+        <field name="range_max">24</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_volley')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_wea_crossbow" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Crossbow</field>
+        <field name="range_max">30</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_2')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_ponderous')),
+        ]"/>
+        <field name="strength">4</field>
+    </record>
+    <record id="wtow_equipment_wea_crossbow_repeat" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Repeater Crossbow</field>
+        <field name="range_max">24</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_multiple_2')),
+        ]"/>
+        <field name="strength">3</field>
+    </record>
+    <record id="wtow_equipment_wea_handgun" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="name">Handgun</field>
+        <field name="range_max">24</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_ponderous')),
+        ]"/>
+        <field name="strength">4</field>
+    </record>
+    <record id="wtow_equipment_wea_jav" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Javelin</field>
+        <field name="range_max">12</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_move_and_shoot')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_quick')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_wea_pistol" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="name">Pistol</field>
+        <field name="range_max">12</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_quick')),
+        ]"/>
+        <field name="strength">4</field>
+    </record>
+    <record id="wtow_equipment_wea_pistol_brace" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="name">Brace of Pistols</field>
+        <field name="range_max">12</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_multiple_2')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_quick')),
+        ]"/>
+        <field name="strength">4</field>
+    </record>
+    <record id="wtow_equipment_wea_sling" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Sling</field>
+        <field name="range_max">18</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_multiple_2')),
+        ]"/>
+        <field name="strength">3</field>
+    </record>
+    <record id="wtow_equipment_wea_throwing" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="name">Throwing Weapons</field>
+        <field name="range_max">9</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_move_and_shoot')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_multiple_2')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_quick')),
+        ]"/>
+        <field name="strength">3</field>
+    </record>
+</data></odoo>

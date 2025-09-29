@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_gl_profile_cav_grunka_lunka" model="wtow.profile">
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="cost">10</field>
+        <field name="name">Grunka Lunka on Worm Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">c_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+    <record id="wtow_faction_gl_profile_cav_grunka_lunka_champion" model="wtow.profile">
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="cost">8</field>
+        <field name="name">Old Grunka on Worm</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_gl_profile_cav_grunka_lunka"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">7</field>
+    </record>
+</data></odoo>

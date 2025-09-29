@@ -1,0 +1,3466 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* wtow_armies
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-29 14:22+0000\n"
+"PO-Revision-Date: 2025-09-29 14:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "%(cat_name)s "
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_set.py:0
+msgid "%(set_name)s (%(faction_short)s)"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid "0-%(limit)s"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "0-%(limit_count)s %(cat_name)s "
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid ": Max %(max)s%%"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid ": Min %(min)s%%"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid ""
+"<br/>\n"
+"                            <span class=\"oe_inline me-3\">Command option</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_rule_view_form
+msgid "<span class=\"o_stat_text\">Equipments</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_form
+msgid "<span class=\"o_stat_text\">List Rules</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_form
+msgid "<span class=\"o_stat_text\">Lists</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_form
+msgid "<span class=\"o_stat_text\">Rules</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_form
+msgid "<span class=\"o_stat_text\">Sets</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_rule_view_form
+msgid "<span class=\"o_stat_text\">Units</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "<span class=\"oe_inline me-3\">%</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid ""
+"<span class=\"oe_inline me-3\">%</span>\n"
+"                                <span class=\"oe_inline me-3\">and/or maximum</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "<span class=\"oe_inline me-3\">, optionally each</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_form
+msgid "<span class=\"oe_inline me-3\">/</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "<span class=\"oe_inline me-3\">Allow maximum</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "<span class=\"oe_inline me-3\">Min</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "<span class=\"oe_inline me-3\">Mount option</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "<span class=\"oe_inline me-3\">Take at least</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "<span class=\"oe_inline me-3\">Weapon option</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "<span class=\"oe_inline me-3\">army points</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_profile_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "<span class=\"oe_inline me-3\">for</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_form
+msgid "<span class=\"oe_inline me-3\">from</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "<span class=\"oe_inline me-3\">on socle</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_kanban
+msgid ""
+"<span class=\"text-muted text-truncate mw-100\" "
+"title=\"Equipments\">Equipments</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_kanban
+msgid ""
+"<span class=\"text-muted text-truncate mw-100\" "
+"title=\"Lists\">Equipments</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_kanban
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_kanban
+msgid "<span class=\"text-muted text-truncate mw-100\" title=\"Lists\">Lists</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_kanban
+msgid ""
+"<span class=\"text-muted text-truncate mw-100\" title=\"Units\">List "
+"Rules</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_kanban
+msgid "<span class=\"text-muted text-truncate mw-100\" title=\"Units\">Sets</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_kanban
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_kanban
+msgid "<span class=\"text-muted text-truncate mw-100\" title=\"Units\">Units</span>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_loner
+msgid ""
+"A character with this special rule cannot be your General and cannot join a unit without\n"
+"this special rule. A unit with this special rule cannot be joined by a character without this special rule."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_flail
+msgid ""
+"A flail's Strength modifier and Armour Bane (1) special rule apply only against enemy\n"
+"models the wielder charged this turn."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_two_handed
+msgid ""
+"A model cannot use a shield alongside a weapon with this special rule during the Combat\n"
+"phase (a shield can still be used against wounds caused by shooting or magic during other phases of the game)."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_breath
+msgid ""
+"A model with a Breath Weapon can use it once per round, during the Shooting phase of\n"
+"its turn. Place the flame template with its broad end over the intended target and its narrow end touching the model's\n"
+"base edge anywhere along its front arc. The template must lie entirely within the model's vision arc. Any model whose\n"
+"base lies underneath the template risks being hit. The Strength and any special rules of the breath weapon will be\n"
+"detailed in the creature's rules.\n"
+"\n"
+"Breath weapons cannot be used when making a Stand &amp; Shoot charge reaction, or when the model is engaged in combat."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_warp
+msgid ""
+"A model with this special rule cannot make a Regeneration save against a wound caused\n"
+"by a Magical attack. In addition, characters that are not Warp-spawned cannot join units that are, and vice versa."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_flammable
+msgid ""
+"A model with this special rule cannot make a Regeneration save against a "
+"wound caused by a Flaming attack."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_add_1
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_add_d3
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_add_d6
+msgid ""
+"A model with this special rule has a modifier to its Attacks characteristic, as shown\n"
+"in brackets after the name of this special rule. If this modifier is determined by the roll of a dice, roll when the\n"
+"model's combat is chosen during any Choose &amp; Fight Combat sub-phase."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_extra_rank
+msgid "A model with this special rule may make a supporting attacks."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_hate_beastmen
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_hate_dwarf
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_hate_elf
+msgid ""
+"A model with this special rule may re-roll any failed rolls To Hit made against a\n"
+"hated enemy during the first round of combat. Which enemies are hated varies from model to model and will be shown in\n"
+"brackets after the name of this special rule (shown here as 'X'). Some models hate 'all enemies', meaning they hate all\n"
+"enemy models equally."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_dragged
+msgid ""
+"A model with this special rule that begins its movement within 1\" of a friendly unit\n"
+"whose troop type is infantry, that is not fleeing and that contains ten or more models, may replace its Movement\n"
+"characteristic with that of the unit."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_monster_handler
+msgid ""
+"A monster with this special rule is accompanied by one or more models representing\n"
+"its handlers. During deployment, position these models anywhere that is adjacent to, and in base contact with, the\n"
+"monster. If the handlers are found to be blocking movement or line of sight, simply move them aside.\n"
+"\n"
+"In combat, each handler adds its attacks to those of the monster. If the monster suffers an unsaved wound, roll a D6.\n"
+"On a roll of 1-4 the monster loses a Wound, but on a roll of 5+ one of the handlers is removed instead. If the monster\n"
+"is removed from play, so are its handlers."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_morning
+msgid ""
+"A morning star’s Strength modifier and Armour Bane (1) special rule apply only against\n"
+"enemy models the wielder charged this turn."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_spear_throw
+msgid ""
+"A throwing spear can only be used during a turn in which the wielder charged. In\n"
+"subsequent turns (or if the wielder did not charge) the model must use its hand weapon instead."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_close_order
+msgid ""
+"A unit consisting of models with this special rule may adopt a Close Order "
+"formation."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_skirmishers
+msgid ""
+"A unit consisting of models with this special rule may adopt a Skirmish "
+"formation."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_open_order
+msgid ""
+"A unit consisting of models with this special rule may adopt an Open Order "
+"formation."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_swiftstride
+msgid ""
+"A unit which consists entirely of models with this special rule increases its maximum\n"
+"possible charge range by 3\" and, before making a Charge, Flee or Pursuit roll, may choose to apply a +D6 modifier to the result."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_regimental
+msgid "A unit with this special rule can be accompanied by detachment."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_detachment
+msgid "A unit with this special rule can be fielded as a detachment."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_depl_ambushers
+msgid ""
+"A unit with this special rule may be held in reserve rather than be deployed at the\n"
+"start of the game. From the beginning of round two onwards, roll a D6 during each of your Start of Turn sub-phases for\n"
+"each unit of Ambushers in your army that is held in reserve. On a roll of 1-3, the unit is delayed until your next turn\n"
+"at least. On a roll of 4+, the unit arrives, entering the battle as reinforcements during the Compulsory Moves sub-phase.\n"
+"The unit may be placed on any edge of the battlefield, chosen by its controlling player, but cannot be placed within 8\"\n"
+"of an enemy model. If any Ambushers are still held in reserve by the start of round five, they arrive automatically."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_horde
+msgid ""
+"A unit with this special rule may increase the maximum Rank Bonus it can claim (as\n"
+"determined by its troop type) by one."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_move_and
+msgid ""
+"A weapon with this special rule can be used in the Shooting phase even if the model\n"
+"equipped with it marched this turn."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_multiple_2
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_multiple_3
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_multiple_D3
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_multiple_D6
+msgid ""
+"A weapon with this special rule can either fire a single shot as normal, or it can\n"
+"be fired a number of times, as shown in brackets after the name of this special rule. If multiple shots are fired,\n"
+"each roll To Hit suffers an additional -1 To Hit modifier. All models in a unit equipped with weapons with this\n"
+"special rule must fire either a single or Multiple Shots. Where the number of Multiple Shots is generated by a dice\n"
+"roll, roll separately for each model."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_move_or
+msgid ""
+"A weapon with this special rule cannot be used in the Shooting phase if the model\n"
+"equipped with it moved for any reason during this turn (including rallying and reforming)."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_quick
+msgid ""
+"A weapon with this special rule does not suffer the usual -1 To Hit modifier for Moving\n"
+"and Shooting. In addition, a unit equipped with weapons with this special rule can use them to make a Stand and Shoot charge\n"
+"reaction regardless of how close the charging unit is."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_ponderous
+msgid ""
+"A weapon with this special rule suffers a To Hit modifier of -2 for Moving "
+"and Shooting, rather than the usual -1."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_piercing_1
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_piercing_1_charge
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_piercing_2
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_piercing_3
+msgid ""
+"A weapon's Armour Piercing (AP) characteristic represents its ability to cut through\n"
+"armour. This is always presented as a negative modifier, which is applied to the Armour Save roll. For example, if the\n"
+"target of an attack made by a weapon with an AP characteristic of -1 has an armour value of 5+, it would need to roll a\n"
+"6 when making its Armour Save roll. A roll of 5 would give a result of 4 once the modifier is applied."
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.xml:0
+msgid "ADD"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_equipment.py:0
+msgid "AP%(pa)s"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_equipment.py:0
+msgid "AP/"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__access_token
+msgid "Access Token"
+msgstr "Token d'accès"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_base_add
+msgid "Additional Hand Weapon"
+msgstr "Arme de Base Additionnelle"
+
+#. module: wtow_armies
+#: model:ir.ui.menu,name:wtow_armies.wtow_tech_menu_head
+msgid "Advanced"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_vanguard
+msgid ""
+"After deployment, units with this special rule may make a Vanguard move. A unit making\n"
+"a Vanguard move moves as described in the Basic Movement rules. It may manoeuvre normally but cannot march. If both armies\n"
+"contain Vanguard units, a roll-off determines who moves first. The players then alternate moving their Vanguard units one\n"
+"at a time, starting with the player who won the roll-off. Units that make a Vanguard move cannot declare a charge during\n"
+"their first turn."
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__alignment
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__alignment
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_search
+msgid "Alignment"
+msgstr "Alignement"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_depl_ambushers
+msgid "Ambushers"
+msgstr "Embuscade"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_magical
+msgid ""
+"Any attack made or hit caused by a model with this special rule, or made using a weapon\n"
+"with this special rule, is a 'Magical' attack.\n"
+"\n"
+"Note that all spells are considered to have this special rule, as are any hits caused by magic items."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_flaming
+msgid ""
+"Any attack made or hits caused by a model with this special rule, or made using a\n"
+"weapon or spell with this special rule, is a 'Flaming' attack. In addition, a model with this special rule causes Fear\n"
+"in models whose troop type is war beasts or swarms.\n"
+"\n"
+"Unless otherwise stated, a model with this special rule makes Flaming attacks both when shooting and in combat\n"
+"(though any spells cast by the model are unaffected, as are any attacks made with magic weapons they might be wielding)."
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__ap
+msgid "Ap"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.ui.menu,name:wtow_armies.wtow_tech_army_menu_head
+msgid "Armies"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__armor
+msgid "Armor"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_bane_1
+msgid "Armour Bane (1)"
+msgstr "Arme Perforante (1)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_bane_1_close
+msgid "Armour Bane (1) (close)"
+msgstr "Arme Perforante (1) (càc)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_bane_2
+msgid "Armour Bane (2)"
+msgstr "Arme Perforante (2)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_bane_3
+msgid "Armour Bane (3)"
+msgstr "Arme Perforante (3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_piercing_1
+msgid "Armour Piercing (1)"
+msgstr "Perce Armure (1)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_piercing_1_charge
+msgid "Armour Piercing (1) (Charge)"
+msgstr "Perce Armure (1) (Charge)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_piercing_2
+msgid "Armour Piercing (2)"
+msgstr "Perce Armure (2)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_piercing_3
+msgid "Armour Piercing (3)"
+msgstr "Perce Armure (3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_hide_1
+msgid "Armoured Hide (1)"
+msgstr "Peau Blindée (1)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_hide_2
+msgid "Armoured Hide (2)"
+msgstr "Peau Blindée (2)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_hide_3
+msgid "Armoured Hide (3)"
+msgstr "Peau Blindée (3)"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__army
+msgid "Army"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_list
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_form
+msgid "Army List"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_list_entry
+msgid "Army List Entry"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_list_action
+#: model:ir.actions.act_window,name:wtow_armies.wtow_list_action_from_faction
+#: model:ir.actions.act_window,name:wtow_armies.wtow_list_action_from_faction_set
+#: model:ir.ui.menu,name:wtow_armies.wtow_faction_menu_head
+#: model:ir.ui.menu,name:wtow_armies.wtow_list_menu
+#: model:ir.ui.menu,name:wtow_armies.wtow_tech_army_list_menu_head
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_list
+msgid "Army Lists"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_a
+msgid "Attacks"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_bb
+msgid "BB"
+msgstr "HB"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_bs
+msgid "Ballistic Skill"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__base_cost
+msgid "Base Cost"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__option_parent_id
+msgid "Based On"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_bb
+msgid "Beastmen Brayherds"
+msgstr "Braillehardes Hommes-Bêtes"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_beguiling_aura
+msgid "Beguiling Aura"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.source,name:wtow_armies.wtow_source_brb
+msgid "Big Rule Book"
+msgstr "Gros Bouquin de Règles"
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_view_form
+msgid "Black Orcs"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_equipment_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_rule_view_search
+msgid "Book Source"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_pistol_brace
+msgid "Brace of Pistols"
+msgstr "Paire de Pistolets"
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_bre
+msgid "Bre"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_breath
+msgid "Breath Weapon"
+msgstr "Attaque de Souffle"
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_cd
+msgid "CD"
+msgstr "NdC"
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_category_action
+#: model:ir.ui.menu,name:wtow_armies.wtow_unit_category_menu
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_category_view_list
+msgid "Categories"
+msgstr "Catégories"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__unit_category_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__category
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_category_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_profile_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_rule_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_search
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__unit_category
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__unit_category
+msgid "Category Name"
+msgstr "Nom"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_spear_cav
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_spear_cav
+msgid "Cavalry Spear"
+msgstr "Lance Montée"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_cd
+msgid "Chaos Dwarfs"
+msgstr "Nains du Chaos"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__character
+msgid "Character"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__character_cost
+msgid "Character Cost"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_chariot_runners
+msgid "Chariot Runners"
+msgstr "Escorteurs de Chars"
+
+#. module: wtow_armies
+#: model:ir.ui.menu,name:wtow_armies.wtow_tech_classification_menu_head
+msgid "Classification"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_cleaving_blow
+msgid "Cleaving Blow"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_close_order
+msgid "Close Order"
+msgstr "Ordre Serré"
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_equipment.py:0
+msgid "Close: %(strength)s, %(ap)s"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__combat
+msgid "Combat"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__is_combinable
+msgid "Combinable"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__command_count
+msgid "Command Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__has_command
+msgid "Command Options"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__command_replace
+msgid "Command Replace"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__is_common
+msgid "Common"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_search
+msgid "Composition"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "Composition Rule"
+msgstr "Règle de Composition"
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_faction_rule_action
+#: model:ir.actions.act_window,name:wtow_armies.wtow_faction_rule_action_from_faction
+#: model:ir.actions.act_window,name:wtow_armies.wtow_faction_rule_action_from_faction_set
+#: model:ir.ui.menu,name:wtow_armies.wtow_faction_rule_menu
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_list
+msgid "Composition Rules"
+msgstr "Règles de Composition"
+
+#. module: wtow_armies
+#: model:ir.ui.menu,name:wtow_armies.wtow_faction_set_menu
+msgid "Composition Sets"
+msgstr "Sets de Composition"
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_form
+msgid "Content"
+msgstr "Contenu"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__cost
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__cost
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__cost
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__cost
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__cost
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__cost
+msgid "Cost"
+msgstr "Coût"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__count
+msgid "Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_charge_counter
+msgid "Counter Charge"
+msgstr "Contre-Charge"
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.xml:0
+msgid "Create Skills"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_source__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__create_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_slot__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_source__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__create_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_slot__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_search
+msgid "Creator"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_crossbow
+msgid "Crossbow"
+msgstr "Arbalète"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_cumbersome
+msgid "Cumbersome"
+msgstr "Encombrant"
+
+#. module: wtow_armies
+#: model:wtow.source,name:wtow_armies.wtow_source_custom
+msgid "Custom"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_dc
+msgid "DC"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_de
+msgid "DE"
+msgstr "EN"
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_dw
+msgid "DW"
+msgstr "FN"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_dc
+msgid "Daemons of Chaos"
+msgstr "Démons du Chaos"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_de
+msgid "Dark Elves"
+msgstr "Elfes Noirs"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__default_socle
+msgid "Default Socle"
+msgstr "Socle par Défaut"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__deployment
+msgid "Deployment"
+msgstr "Déploiement"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__description
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__description
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__description
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__description
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "Description"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_faction__alignment__destruction
+msgid "Destruction"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_detachment
+msgid "Detachment"
+msgstr "Détachement"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_source__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__display_name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_slot__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_dragged
+msgid "Dragged Along"
+msgstr "Tracté"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_drilled
+msgid "Drilled"
+msgstr "Bien Entrainés"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_charge_furious
+msgid ""
+"During a turn in which it made a charge move of 3\" or more, a model with this special\n"
+"rule gains a +1 modifier to its Attacks characteristic."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_frenzy
+msgid ""
+"During a turn in which it made a charge move, or during the turn after it made a follow\n"
+"up move, a Frenzied model has a +1 modifier to its Attacks characteristic. However, a Frenzied rider does not confer this\n"
+"modifier to their mount, and vice versa.\n"
+"In addition:\n"
+"If the majority of the models in a unit are Frenzied, the unit automatically passes any Fear, Panic or Terror tests it is\n"
+"required to make.\n"
+"If a unit that includes one or more Frenzied models is able to declare a charge during the Declare Charges &amp; Charge\n"
+"Reactions sub-phase of its turn, it must do so.\n"
+"If the majority of the models in a unit are Frenzied, it cannot choose to Flee as a charge reaction, nor can it ever choose\n"
+"to make a Restraint test.\n"
+"\n"
+"Losing Frenzy\n"
+"Unlike other special rules, Frenzy can be lost during a game. Any model that loses a round of combat will immediately\n"
+"lose this special rule."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_strike_first
+msgid ""
+"During the Combat phase, a model with this special rule that is engaged in combat\n"
+"improves its Initiative characteristic to 10 (before any other modifiers are applied). If a model has both this rule\n"
+"and Strike Last, the two rules cancel one another out."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_strike_last
+msgid ""
+"During the Combat phase, a model with this special rule that is engaged in combat\n"
+"reduces its Initiative characteristic to 1 (before any other modifiers are applied). If a model has both this rule\n"
+"and Strike First, the two rules cancel one another out."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_rallying_cry
+msgid ""
+"During the Command sub-phase of their turn, if they are not engaged in combat, this\n"
+"character may nominate a single fleeing friendly unit that is within their Command range. The nominated unit immediately\n"
+"makes a Rally test. If this test is failed, the unit may attempt to rally again as normal during the Rally sub-phase."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_dw
+msgid "Dwarven Mountain Holds"
+msgstr "Forteresses Naines"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_multiple_wounds_2
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_multiple_wounds_3
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_multiple_wounds_D3
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_multiple_wounds_D6
+msgid ""
+"Each unsaved wound inflicted by an attack with this special rule is multiplied by the\n"
+"number shown in brackets after the name of this special rule. Where the number of Multiple Wounds is generated by a dice\n"
+"roll, roll separately for each unsaved wound.\n"
+"\n"
+"Note that excess wounds caused to a model will have no additional effect unless that model is a character, in which case\n"
+"this special rule counts for Overkill. Excess wounds do not 'spill over' onto other models in the unit."
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "Echanger %(old)s par %(new)s "
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_emp
+msgid "Emp"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_emp
+msgid "Empire of Man"
+msgstr "Empire de l'Homme"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_beguiling_aura
+msgid ""
+"Enemy models must make a Leadership test before making any rolls To Hit against this\n"
+"model during the Combat phase. If this test is failed, only rolls of a natural 6 will hit."
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.ui.menu,name:wtow_armies.wtow_list_entry_menu
+msgid "Entries"
+msgstr "Entrées"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__entry_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__wtow_list_entry_id
+msgid "Entry"
+msgstr "Entrée"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__entry_base_ids
+msgid "Entry Base"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__entry_character_ids
+msgid "Entry Character"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__entry_option_ids
+msgid "Entry Option"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.ui.menu,name:wtow_armies.wtow_list_entry_option_menu
+msgid "Entry Options"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__entry_rare_ids
+msgid "Entry Rare"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__entry_special_ids
+msgid "Entry Special"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_list_entry_option
+msgid "Entry Specific Option"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__equipment_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__equipment_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__equipment_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__equipment_ids
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_equipment_view_form
+msgid "Equipment"
+msgstr "Equipement"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__equipment_count
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__equipment_count
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__equipment_count
+msgid "Equipment Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__rule_ids
+msgid "Equipment Rules"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__equipment_type
+msgid "Equipment Type"
+msgstr "Type d'Equipement"
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_equipment_action
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_equipment_action_from_faction
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_equipment_action_from_faction_set
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_equipment_action_from_rule
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__equipment_ids
+#: model:ir.ui.menu,name:wtow_armies.wtow_unit_equipment_menu
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_equipment_view_list
+msgid "Equipments"
+msgstr "Equipements"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_ethereal
+msgid "Ethereal"
+msgstr "Ethéré"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_ethereal
+msgid ""
+"Ethereal creatures treat all terrain as open ground for the purposes of movement.\n"
+"They cannot end their movement inside impassable terrain, though they can pass through it. In addition, Ethereal\n"
+"creatures can only be wounded by Magical attacks. Characters that are not Ethereal cannot join units that are, and vice versa."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_evasive
+msgid "Evasive"
+msgstr "Esquiveurs"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_fly_10
+msgid ""
+"Except when following up or pursuing, a model with this special rule can choose to\n"
+"move by flying through the air, rather than moving across the ground as normal. When a model flies it uses a special\n"
+"'Fly Movement' characteristic, shown in brackets after the name of this special rule. Models that choose to move by flying:\n"
+"\n"
+"May move as normal (i.e., they may charge, march and manoeuvre as if moving on the ground), except that they are able\n"
+"to pass freely above other models, units and terrain features without any penalty, and they can march whilst within 8\"\n"
+"of an enemy unit without first having to make a Leadership test.\n"
+"\n"
+"May end their movement in terrain, but will suffer its effects if they do. They cannot end their movement 'on top' of\n"
+"impassable terrain or another unit, or within 1\" of an enemy unit.\n"
+"\n"
+"Models that can Fly must begin and end all of their movement on the ground. A character with this special rule cannot\n"
+"join a unit without this special rule, and vice versa."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_add_1
+msgid "Extra Attacks (+1)"
+msgstr "Attaques Supplémentaires (+1)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_add_d3
+msgid "Extra Attacks (+D3)"
+msgstr "Attaques Supplémentaires (+D3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_add_d6
+msgid "Extra Attacks (+D6)"
+msgstr "Attaques Supplémentaires (+D6)"
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_faction
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__faction_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__faction_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__faction_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__faction_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__faction_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__faction_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__faction_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__faction_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__faction_id
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_equipment_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_option_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_profile_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_rule_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_search
+msgid "Faction"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_faction_set
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__faction_set_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__faction_set_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__faction_set_id
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_search
+msgid "Faction Composition"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_faction_rule
+msgid "Faction Composition Rule"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_faction_set_action
+#: model:ir.actions.act_window,name:wtow_armies.wtow_faction_set_action_from_faction
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_list
+msgid "Faction Compositions"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__faction_set_id
+msgid "Faction Set"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_faction_action
+#: model:ir.ui.menu,name:wtow_armies.wtow_faction_menu
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_list
+msgid "Factions"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_cav_fast
+msgid "Fast Cavalry"
+msgstr "Cavalerie Rapide"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__favorite_ids
+msgid "Favorite"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_fear_source
+msgid "Fear"
+msgstr "Peur"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_fear_elf
+msgid "Fear (Elves)"
+msgstr "Peur (Elfes)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_feigned_flight
+msgid "Feigned Flight"
+msgstr "Fuite Feinte"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_extra_rank
+msgid "Fight in Extra Rank"
+msgstr "Combat avec Rang Supplémentaire"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_fire_flee
+msgid "Fire & Flee"
+msgstr "Tir & Fuite"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_charge_first
+msgid "First Charge"
+msgstr "Première Charge"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_flail
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_flail
+msgid "Flail"
+msgstr "Fléau"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_flaming
+msgid "Flaming Attacks"
+msgstr "Attaques Enflammées"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_flammable
+msgid "Flammable"
+msgstr "Inflammable"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_fly_10
+msgid "Fly (10)"
+msgstr "Vol (10)"
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "For"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_poison
+msgid ""
+"For each roll To Hit of a natural 6 a model with Poisoned Attacks makes, they may\n"
+"apply a +2 modifier to one of their rolls To Wound. Unless otherwise stated, a model with this special rule may use\n"
+"it when making both shooting and combat attacks. Any spells cast by the model are unaffected, as are any attacks made\n"
+"with magic weapons.\n"
+"\n"
+"Note that if an attack needs a To Hit roll of 7+, or hits automatically, this special rule cannot be used."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.source,name:wtow_armies.wtow_source_forces_of_fantasy
+msgid "Forces of Fantasy"
+msgstr "Forces Fantastiques"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_frenzy
+msgid "Frenzy"
+msgstr "Frénésie"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_chariot_runners
+msgid ""
+"Friendly models whose troop type is chariot can draw a line of sight over or through\n"
+"models with this special rule and can move through friendly units if they are in Skirmish formation and if the majority\n"
+"of models have this special rule. If the chariot's move would result in it ending up 'on top' of a Chariot Runner, simply\n"
+"nudge the Chariot Runner aside, by the smallest amount possible, to make space for the chariot. Whilst in Skirmish\n"
+"formation units of Chariot Runners can treat friendly chariots that are within 1\" of one or more of the unit's models\n"
+"as a part of the unit for the purposes of unit coherency."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_arm_full
+msgid "Full Armor"
+msgstr "Armure de Plates"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_charge_furious
+msgid "Furious Charge"
+msgstr "Charge Devastatrice"
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_cathay
+msgid "GC"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction.set,name:wtow_armies.wtow_faction_og_ga
+#: model:wtow.faction.set,name:wtow_armies.wtow_faction_we_ga
+msgid "Grand Army"
+msgstr "Grande Armée"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_cathay
+msgid "Grand Cathay"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,help:wtow_armies.field_wtow_unit_option__rule_new_id
+msgid "Grants a new rule to the unit"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_great
+msgid "Great Weapon"
+msgstr "Arme Lourde"
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_he
+msgid "HE"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_halberd
+msgid "Halberd"
+msgstr "Hallebarde"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_base
+msgid "Hand Weapon"
+msgstr "Arme de Base"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_handgun
+msgid "Handgun"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_hate_beastmen
+msgid "Hatred (Beastmen Brayherds)"
+msgstr "Haine (Braillehardes HB)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_hate_dwarf
+msgid "Hatred (Dwarfs)"
+msgstr "Haine (Nains)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_hate_elf
+msgid "Hatred (Elves)"
+msgstr "Haine (Elfes)"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_arm_heavy
+msgid "Heavy Armor"
+msgstr "Armure Lourde"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_profile__option_key__com_ass
+msgid "Hidden Character"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_he
+msgid "High Elf Realms"
+msgstr "Royaumes Hauts Elfes"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_horde
+msgid "Horde"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction.set,name:wtow_armies.wtow_faction_we_talsyn
+msgid "Host of Talsyn"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_howdah
+msgid "Howdah"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_source__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_slot__id
+msgid "ID"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_shoot_ignores_cover
+msgid ""
+"If a model making a shooting attack has this special rule, it ignores any To Hit modifiers\n"
+"caused by partial or full cover."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_monster_slayer
+msgid ""
+"If a model with this special rule rolls a natural 6 when making a roll To Wound for\n"
+"an attack made in combat, it has struck a 'Monster Slaying Blow'. Enemy models whose troop type is monster are not\n"
+"permitted an armour or Regeneration save against a Monster Slaying Blow (Ward saves can be attempted as normal). If an\n"
+"enemy model whose troop type is monster suffers an unsaved wound from a Monster Slaying Blow, it loses all of its\n"
+"remaining Wounds.\n"
+"\n"
+"Note that if an attack wounds automatically, this special rule cannot be used."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_cleaving_blow
+msgid ""
+"If a model with this special rule rolls a natural 6 when making a roll To Wound for an\n"
+"attack made in combat, it has struck a 'Cleaving Blow'. Enemy models whose troop type is regular infantry, heavy infantry,\n"
+"light cavalry, heavy cavalry or war beasts are not permitted an armour or Regeneration save against a Cleaving Blow\n"
+"(Ward saves can be attempted as normal)."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_combat_killing_blow
+msgid ""
+"If a model with this special rule rolls a natural 6 when making a roll To Wound for an\n"
+"attack made in combat, it has struck a 'Killing Blow'. Enemy models whose troop type is infantry or cavalry are not\n"
+"permitted an armour or Regeneration save against a Killing Blow (Ward saves can be attempted as normal). If an enemy\n"
+"model whose troop type is infantry or cavalry suffers an unsaved wound from a Killing Blow, it loses all of its remaining\n"
+"Wounds.\n"
+"\n"
+"Note that if an attack wounds automatically, this special rule cannot be used."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_bane_1
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_bane_1_close
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_bane_2
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_bane_3
+msgid ""
+"If a model with this special rule rolls a natural 6 when making a roll To Wound, the\n"
+"Armour Piercing characteristic of its weapon is improved by the amount shown in brackets after the name of this special\n"
+"rule (shown here as 'X')."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_unbreakable
+msgid ""
+"If a unit with this special rule loses a round of combat, it is not required to make\n"
+"a Break test. Instead, it will automatically Give Ground as it is pushed back by the enemy. Characters that are not\n"
+"Unbreakable cannot join units that are, and vice versa."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_unstable
+msgid ""
+"If a unit with this special rule loses a round of combat, it loses one additional\n"
+"Wound for every combat result point by which it lost. These Wounds are lost after combat results have been calculated\n"
+"but before Break tests are made.\n"
+"\n"
+"If an Unstable unit contains any Unstable characters, allocate wounds to the unit until each model has been allocated\n"
+"one wound. Any remaining wounds are divided as equally as possible between the character(s) and the unit."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_cav_fast
+msgid ""
+"If all of the models (including characters) within a unit arrayed in an Open Order\n"
+"formation have this special rule, the unit may perform its Quick Turn even if it marched."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_impetuous
+msgid ""
+"If during the Declare Charges and Charge Reactions sub-phase of its turn, a unit that\n"
+"includes one or more Impetuous models is able to declare a charge, it must make a Leadership test. If this test is failed,\n"
+"the unit must declare a charge. If this test is passed, the unit may act as normal."
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.xml:0
+msgid "If skills are missing, they can be created by an HR officer."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_immune
+msgid ""
+"If the majority of the models in a unit are Immune to Psychology, the unit automatically\n"
+"passes any Fear, Panic or Terror tests it is required to make. However, if the majority of the models in a unit have this\n"
+"special rule, the unit cannot choose to Flee as a charge reaction.\n"
+"\n"
+"Note that this special rule does not make a unit immune to any test made against Leadership not stated here."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_fire_flee
+msgid ""
+"If the majority of the models in a unit armed with missile weapons have this special\n"
+"rule, the unit may declare that it will 'Fire and Flee' as a charge reaction.\n"
+"\n"
+"The unit launches a volley of weapons fire before turning to flee from the enemy. If a unit with this special rule is\n"
+"armed with missile weapons and can draw a line of sight to the charging unit, it may declare that it will Fire and Flee.\n"
+"The unit will Stand and Shoot before turning tail and fleeing from the charge. However, due to the time spent shooting\n"
+"at the charging foe, when making its Flee roll the unit rolls two D6 and discards the lowest result. If both dice roll\n"
+"the same result, discard either.\n"
+"\n"
+"Note that, if the distance between this unit and the charging unit is less than the Movement characteristic of the\n"
+"charging unit, this unit must either Hold or Flee."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_veteran
+msgid ""
+"If the majority of the models in a unit have this special rule, the unit may re-roll\n"
+"any failed Leadership test.\n"
+"\n"
+"Note that a Break test is not a Leadership test."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_feigned_flight
+msgid ""
+"If this unit chooses to Flee (or Fire &amp; Flee) as a charge reaction, it automatically\n"
+"rallies at the end of its move."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_charge_first
+msgid ""
+"If this unit's first charge of the game is successful (i.e., if the unit makes contact\n"
+"with the charge target), the charge target becomes Disrupted until the end of the Combat phase of that turn."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_ign_pan
+msgid "Ignore Panic"
+msgstr "Ignore la Panique"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_ign_pan_gob
+msgid "Ignore Panic (Goblins)"
+msgstr "Ignore la Panique (Gobelins)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_shoot_ignores_cover
+msgid "Ignores Cover"
+msgstr "Ignore les Couverts"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_regen_4
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_regen_5
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_regen_6
+msgid ""
+"Immediately after a Wound is lost, but before models with zero Wounds remaining are\n"
+"removed from play, a model with this special rule may make a 'Regeneration save' roll by rolling a D6 and comparing the\n"
+"result to its 'Regeneration value', shown in brackets after the name of this special rule (shown here as 'X+'). If the\n"
+"Regeneration save roll equals or exceeds the model's Regeneration value, the lost Wound is recovered, but is still\n"
+"counted for the purposes of calculating the combat result. Rules that affect armour values do not affect Regeneration\n"
+"values unless stated otherwise."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_immune
+msgid "Immune to Psychology"
+msgstr "Immunisé à la Psychologie"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_impact_hits_1
+msgid "Impact Hits (1)"
+msgstr "Touches d'Impact (1)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_impact_hits_2
+msgid "Impact Hits (2)"
+msgstr "Touches d'Impact (2)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_impact_hits_3
+msgid "Impact Hits (3)"
+msgstr "Touches d'Impact (3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_impact_hits_d3
+msgid "Impact Hits (D3)"
+msgstr "Touches d'Impact (D3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_impact_hits_d6
+msgid "Impact Hits (D6)"
+msgstr "Touches d'Impact (D6)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_impetuous
+msgid "Impetuous"
+msgstr "Impétueux"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__implied_equipment_id
+msgid "Implied"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__implied_rule_ids
+msgid "Implied Rules"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_imp_1_2
+msgid "Improve Armor (1 / max 2+)"
+msgstr "Armure Améliorée (1 / max 2+)"
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "Inclure 0-%(count)s %(incl_name)s "
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_profile_view_form
+msgid "Info"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__is_note
+msgid "Informational Note"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_i
+msgid "Initiative"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__is_assassin
+msgid "Is Assassin"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__is_champion
+msgid "Is Champion"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__is_command
+msgid "Is Command"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__is_info
+msgid "Is Info"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__is_mount
+msgid "Is Mount"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__is_option
+msgid "Is Option"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__is_weapon
+msgid "Is Weapon"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_jav
+msgid "Javelin"
+msgstr "Javelot"
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_khemri
+msgid "Khemri"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_killing_blow
+msgid "Killing Blow"
+msgstr "Coup Fatal"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_bre
+msgid "Kingdom of Bretonia"
+msgstr "Royaumes de Bretonie"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_lance
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_lance
+msgid "Lance"
+msgstr "Lance de Cavalerie"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_large_target
+msgid "Large Target"
+msgstr "Grande Cible"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_large_target
+msgid ""
+"Large Targets do not benefit from partial or full cover. In addition, a unit can draw\n"
+"a line of sight to a Large Target over or through another unit, and vice versa, provided that unit is not also a Large\n"
+"Target. Finally, a unit that shoots at a Large Target can shoot with one additional rank. For example, a unit armed with\n"
+"crossbows can shoot with its first two ranks when shooting at a Large Target, or with its first three if also standing\n"
+"on a hill."
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_source__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__write_uid
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_slot__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_source__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__write_date
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_slot__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__command_profile_id
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_profile__option_key__com_champ
+msgid "Leader"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_ld
+msgid "Leadership"
+msgstr "Commandement"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_levies
+msgid "Levies"
+msgstr "Conscrits"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_arm_light
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_view_form
+msgid "Light Armor"
+msgstr "Armure Légère"
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "Limit"
+msgstr "Limite"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__limit_count
+msgid "Limit Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__limit_points
+msgid "Limit Points"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__list_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__list_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__list_id
+msgid "List"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__list_count
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__list_count
+msgid "List Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_form
+msgid "List Creation Rules"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_list_entry_action
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_view_list
+msgid "List Entries"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_view_form
+msgid "List Entry"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_option_view_form
+msgid "List Entry Option"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_list_entry_option_action
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_option_view_list
+msgid "List Entry Options"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_liz
+msgid "Liz"
+msgstr "HL"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_liz
+msgid "Lizardmen"
+msgstr "Hommes Lézards"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_loner
+msgid "Loner"
+msgstr "Solitaire"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_bow_long
+msgid "Longbow"
+msgstr "Arc Long"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__magic
+msgid "Magic"
+msgstr "Magie"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_magic_res_1
+msgid "Magic Resistance (1)"
+msgstr "Résistance  à la Magie (1)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_magic_res_2
+msgid "Magic Resistance (2)"
+msgstr "Résistance  à la Magie (2)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_magic_res_3
+msgid "Magic Resistance (3)"
+msgstr "Résistance  à la Magie (3)"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__is_magic
+msgid "Magical"
+msgstr "Magique"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_magical
+msgid "Magical Attacks"
+msgstr "Attaques Magiques"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__faction_pct_max
+msgid "Max %"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__limit_count
+msgid "Max Units"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_mercenaries
+msgid "Mercenaries"
+msgstr "Mercenaires"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__faction_pct_min
+msgid "Min %"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__min_size
+msgid "Minimal size"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_lance
+msgid ""
+"Models whose troop type is cavalry or monster only. A lance can only be used during a\n"
+"turn in which the wielder charged, and its Strength and Armour Piercing modifiers apply only against enemy models the\n"
+"wielder charged that turn."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_spear_cav
+msgid ""
+"Models whose troop type is cavalry, monster or chariot only. A cavalry spear's Strength\n"
+"and Armour Piercing modifiers apply only during a turn in which the wielder charged. A model wielding a cavalry spear\n"
+"cannot make a supporting attack during a turn in which it charged."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_spear_inf
+msgid ""
+"Models whose troop type is infantry only. A model wielding a thrusting spear cannot make\n"
+"a supporting attack during a turn in which it charged. During a turn in which it was charged in its front arc, a model\n"
+"wielding a thrusting spear gains a +1 modifier to its Initiative against the charging unit(s)."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_levies
+msgid ""
+"Models with this special rule cannot use the Inspiring Presence rule of the army's\n"
+"General nor the \"Hold your Ground\" rule of a Battle Standard. However, little is expected from Levies in battle.\n"
+"Therefore, units that do not have this special rule are not required to make a Panic test when a friendly unit of Levies\n"
+"Breaks and flees from combat.."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_fear_source
+msgid ""
+"Models with this special rule cause Fear.\n"
+"\n"
+"If a unit wishes to declare a charge against an enemy unit that both causes Fear and has a higher Unit Strength, it must\n"
+"first make a Leadership test. If this test is failed, the unit cannot charge. It does not move and is considered to\n"
+"have made a failed charge. If this test is passed, the unit can charge as normal.\n"
+"\n"
+"If a unit is engaged with an enemy unit that both causes Fear and has a higher Unit Strength when its combat is chosen\n"
+"during any Choose &amp; Fight Combat sub-phase, it must make a Leadership test. If this test is failed, any models in\n"
+"the unit that direct their attacks against the Fear-causing enemy suffer a -1 modifier to their rolls To Hit.\n"
+"\n"
+"A unit only needs to make one Fear test per turn. Models that cause Fear are immune to Fear. A unit that does not cause\n"
+"Fear does not become immune to Fear when joined by a character that does."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_terror
+msgid ""
+"Models with this special rule cause Terror. Models that cause Terror also cause Fear:\n"
+"\n"
+"When a unit that causes Terror declares a charge, the charge target must immediately make a Leadership test. If this\n"
+"test is failed, it must Flee. If this test is passed, it can declare its charge reaction normally.\n"
+"\n"
+"If the winning side of a combat includes one or more units that cause Terror, each unit that belongs to the losing\n"
+"side must apply a -1 modifier to its Leadership characteristic when making its Break test.\n"
+"\n"
+"Note that if a charged unit cannot choose to Flee, it does not make this Leadership test.\n"
+"\n"
+"Models with the Fear special rule Fear models that cause Terror. Models that cause Terror are immune to Terror. A unit\n"
+"that does not cause Terror does not become immune to Terror when joined by a character that does."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_random_d3_1
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_random_d6
+msgid ""
+"Models with this special rule do not have a normal Attacks characteristic. Instead,\n"
+"a dice roll is given (D3+1, for example). Each time a model with this special rule attacks in combat, roll the dice to\n"
+"determine the number of attacks it will make, then roll To Hit as normal. If a fighting rank contains more than one\n"
+"model with this special rule, roll separately for each, unless specified otherwise."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_random_2d6
+msgid ""
+"Models with this special rule do not have a normal Movement characteristic. Instead,\n"
+"a dice roll is given (2D6, for example). When a model with this special rule moves, roll the dice to determine its\n"
+"maximum movement.\n"
+"\n"
+"Models with this special rule move during the Compulsory Moves sub-phase. They cannot march or declare a charge. They\n"
+"can wheel to change direction, but cannot perform any other manoeuvres. If the model is able to make contact with an\n"
+"enemy unit during the Compulsory Moves sub-phase or whilst pursuing, it may do so and counts as having charged. The\n"
+"model aligns against the enemy unit and stops moving. A unit charged in this way must Hold.\n"
+"\n"
+"If every model in a unit has this special rule, roll once for the entire unit. If two or more models in a unit have\n"
+"different Random Movement characteristics, roll for each and use the lowest result for the entire unit."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_cover
+msgid ""
+"Models with this special rule do not suffer any modifiers to their Movement\n"
+"characteristic for moving through difficult or dangerous terrain. In addition, a model with this special rule may\n"
+"re-roll any rolls of 1 when making Dangerous Terrain tests."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_monster_handler
+msgid "Monster Handler"
+msgstr "Dresseur de Monstres"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_monster_slayer
+msgid "Monster Slayer"
+msgstr "Tueur de Monstres"
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "Monture: %(name)s"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__moral
+msgid "Moral"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_morning
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_morning
+msgid "Morning Star"
+msgstr "Etoile du Matin"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_motley_crew
+msgid "Motley Crew"
+msgstr "Bande Hétéroclite"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__mount_profile_id
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_profile__option_key__mount
+msgid "Mount"
+msgstr "Monture"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__has_mount
+msgid "Mount Options"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__move
+msgid "Move"
+msgstr "Mouvement"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_move_and
+msgid "Move & Shoot"
+msgstr "Mouvement & Tir"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_move_or
+msgid "Move or Shoot"
+msgstr "Mouvement ou Tir"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_cover
+msgid "Move through Cover"
+msgstr "Mouvement à Couvert"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_m
+msgid "Movement"
+msgstr "Mouvement"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_multiple_2
+msgid "Multiple Shots (2)"
+msgstr "Tirs Multiples (2)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_multiple_3
+msgid "Multiple Shots (3)"
+msgstr "Tirs Multiples (3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_multiple_D3
+msgid "Multiple Shots (D3)"
+msgstr "Tirs Multiples (D3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_multiple_D6
+msgid "Multiple Shots (D6)"
+msgstr "Tirs Multiples (D6)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_multiple_wounds_2
+msgid "Multiple Wounds (2)"
+msgstr "Blessures Multiples (2)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_multiple_wounds_3
+msgid "Multiple Wounds (3)"
+msgstr "Blessures Multiples (3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_multiple_wounds_D3
+msgid "Multiple Wounds (D3)"
+msgstr "Blessures Multiples (D3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_multiple_wounds_D6
+msgid "Multiple Wounds (D6)"
+msgstr "Blessures Multiples (D6)"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_source__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__name
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_slot__name
+msgid "Name"
+msgstr "Nom"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_faction__alignment__neutral
+msgid "Neutral"
+msgstr "Neutre"
+
+#. module: wtow_armies
+#: model:wtow.faction.set,name:wtow_armies.wtow_faction_og_nomadic
+msgid "Nomadic Waaagh!"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_og
+msgid "O&G"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_ok
+msgid "OK"
+msgstr "RO"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__obj_cost_max
+msgid "Obj Cost Max"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_mercenaries
+msgid ""
+"Often, an army can include certain units drawn from another army list as mercenaries.\n"
+"Any such units included in your army gain this special rule. Mercenaries cannot use the Inspiring Presence rule of the\n"
+"army's General nor the \"Hold your Ground\" rule of a Battle Standard. Mercenaries cannot be joined by characters drawn\n"
+"from another army list."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_ok
+msgid "Ogre Kingdoms"
+msgstr "Royaumes Ogres"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_shieldwall
+msgid ""
+"Once per game, during a turn in which it was charged, a unit with this special rule\n"
+"that is arrayed in a Close Order formation, and that is equipped with and chooses to use shields, may Give Ground\n"
+"rather than Fall Back in Good Order."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_evasive
+msgid ""
+"Once per turn, when a unit in which the majority of the models have this special rule\n"
+"is declared the target during the enemy Shooting phase, that unit may choose to Fall Back in Good Order, fleeing directly\n"
+"away from the enemy unit shooting at it. Once this unit has completed its move, the enemy unit may continue with its\n"
+"shooting as declared."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_open_order
+msgid "Open Order"
+msgstr "Ordre Dispersé"
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_list_entry.py:0
+msgid "Opposite options chosen"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry_option__wtow_unit_option_id
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_option_view_form
+msgid "Option"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__option_group
+msgid "Option Group"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__option_key
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__option_key
+msgid "Option Key"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__option_replace_key
+msgid "Option Replace Key"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__option_required_id
+msgid "Option Required"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_option_action
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__option_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__option_ids
+#: model:ir.ui.menu,name:wtow_armies.wtow_unit_option_menu
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_option_view_list
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "Options"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__option_html
+msgid "Options Summary"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.source,name:wtow_armies.wtow_source_og_arcane_1
+msgid "Orc and Goblin Tribes Arcane Journal"
+msgstr "Journal d'Arcane Orques et Gobelins"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_og
+msgid "Orcs & Goblin Tribes"
+msgstr "Tribus des Orques et Gobelins"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_faction__alignment__order
+msgid "Order"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction.set,name:wtow_armies.wtow_faction_we_wild_hunt
+msgid "Orion's Wild Hunt"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/views/entries_list_renderer.js:0
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_faction__alignment__other
+msgid "Other"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__option_group_ids
+msgid "Other Choices"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__owner_id
+msgid "Owner"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__limit_points
+msgid "Per Points"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "Percentage"
+msgstr "Pourcentage"
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.xml:0
+msgid "Pick a skill from the list"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_pistol
+msgid "Pistol"
+msgstr "Pistolet"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__cost_max
+msgid "Points"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_poison
+msgid "Poisoned Attacks"
+msgstr "Attaques Empoisonnées"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_ponderous
+msgid "Ponderous"
+msgstr "Incommode"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__privacy
+msgid "Privacy"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__profile
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_profile_view_form
+msgid "Profile"
+msgstr "Profil"
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_profile_view_list
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "Profiles"
+msgstr "Profils"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__psy
+msgid "Psychology"
+msgstr "Psychologie"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_list__privacy__public
+msgid "Public"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_shoot_quick
+msgid "Quick Shot"
+msgstr "Tir Rapide"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_rallying_cry
+msgid "Rallying Cry"
+msgstr "Cri de Ralliement"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_random_d3_1
+msgid "Random Attacks (D3+1)"
+msgstr "Attaques Aléatoires (D3+1)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_random_d6
+msgid "Random Attacks (D6)"
+msgstr "Attaques Aléatoires (D6)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_random_2d6
+msgid "Random Movement (2D6)"
+msgstr "Mouvement Aléatoire (2D6)"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__range_max
+msgid "Range Max"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__range_min
+msgid "Range Min"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_equipment.py:0
+msgid "Ranged (%(min)s->%(max)s): %(strength)s, %(ap)s"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__rare_cost
+msgid "Rare Cost"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.source,name:wtow_armies.wtow_source_ravening_hordes
+msgid "Ravening Hordes"
+msgstr "Hordes Sauvages"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_regen_4
+msgid "Regeneration (4+)"
+msgstr "Régénération (4+)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_regen_5
+msgid "Regeneration (5+)"
+msgstr "Régénération (5+)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_regen_6
+msgid "Regeneration (6+)"
+msgstr "Régénération (6+)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_regimental
+msgid "Regimental Unit"
+msgstr "Unité Régimentaire"
+
+#. module: wtow_armies
+#: model:ir.model.fields,help:wtow_armies.field_wtow_unit_option__rule_replace_id
+msgid "Removes the rule from the unit"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_crossbow_repeat
+msgid "Repeater Crossbow"
+msgstr "Arbalète à Répétition"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_bow_repeater
+msgid "Repeater Handbow"
+msgstr "Arc à Répétition"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_ward_save_6
+msgid ""
+"Representing magical protection of some sort, Ward saves are made in the same manner\n"
+"as armour saves; by rolling a D6 and comparing the result to the 'Warding value'. A Ward save's Warding value is always\n"
+"given in either the description of the item or spell that grants it, or shown after the name of a special rule. Rules\n"
+"that affect armour values do not affect Warding values unless stated otherwise."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_two_handed
+msgid "Requires Two Hand"
+msgstr "Arme à deux Mains"
+
+#. module: wtow_armies
+#: model:ir.model.fields,help:wtow_armies.field_wtow_unit_option__option_required_id
+msgid "Requires this option to be taken before"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_shoot_reserve_move
+msgid "Reserve move"
+msgstr "Mouvement de Réserve"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__rule_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__rule_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__rule_ids
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_rule_view_form
+msgid "Rule"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__rule_count
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__rule_count
+msgid "Rule Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__rule_new_id
+msgid "Rule New"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__rule_replace_id
+msgid "Rule Replace"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid "Rule cannot have a minimum percentage higher than maximum."
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid "Rule should have at least percentage or limit based rules."
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_rule_action
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_rule_action_from_faction
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_rule_action_from_faction_set
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__rule_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__category_rule_ids
+#: model:ir.ui.menu,name:wtow_armies.wtow_unit_rule_menu
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_rule_view_list
+msgid "Rules"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,help:wtow_armies.field_wtow_unit_category__category_rule_ids
+msgid "Rules that apply to all units belonging to this category"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_equipment.py:0
+msgid "S%(fo)s"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_depl_scouts
+msgid "Scouts"
+msgstr "Eclaireurs"
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_category_view_search
+msgid "Search Categories"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_search
+msgid "Search Composition Rules"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_equipment_view_search
+msgid "Search Equipments"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_search
+msgid "Search Faction Compositions"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_search
+msgid "Search Factions"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_view_search
+msgid "Search List Entries"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_option_view_search
+msgid "Search List Entry Options"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_view_search
+msgid "Search Lists"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_option_view_search
+msgid "Search Options"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_profile_view_search
+msgid "Search Profiles"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_rule_view_search
+msgid "Search Rules"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_slot_view_search
+msgid "Search Slots"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_source_view_search
+msgid "Search Sources"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_search
+msgid "Search Units"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_list_entry__line_type__section
+msgid "Section"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__section_title
+msgid "Section Title"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__sequence
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__sequence
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_category__sequence
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_slot__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__set_ids
+msgid "Set"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__set_count
+msgid "Set Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__set_rule_ids
+msgid "Set Rule"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__set_rule_count
+msgid "Set Rule Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__set_rule_description
+msgid "Set Rule Description"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_arm_shield
+msgid "Shield"
+msgstr "Bouclier"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_shieldwall
+msgid "Shieldwall"
+msgstr "Mur de Boucliers"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__shoot
+msgid "Shooting"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__short_name
+msgid "Short Name"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_bow_short
+msgid "Shortbow"
+msgstr "Arc Court"
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_ska
+msgid "Ska"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_ska
+msgid "Skaven"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_char
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_profile_view_form
+msgid "Skills"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.xml:0
+msgid "Skills & Certifications"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.js:0
+msgid "Skills Report"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_skirmishers
+msgid "Skirmishers"
+msgstr "Tirailleurs"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_sling
+msgid "Sling"
+msgstr "Fronde"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__slot_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__unit_slot_id
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_slot_view_form
+msgid "Slot"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__unit_slot
+msgid "Slot Name"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_slot_action
+#: model:ir.ui.menu,name:wtow_armies.wtow_unit_slot_menu
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_slot_view_list
+msgid "Slots"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__socle
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__socle
+msgid "Socle"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_source
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__source_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__source_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__source_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__source_id
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_source_view_form
+msgid "Source"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_source_action
+#: model:ir.ui.menu,name:wtow_armies.wtow_source_menu
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_source_view_list
+msgid "Sources"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__special_cost
+msgid "Special Cost"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,help:wtow_armies.field_wtow_unit_rule__implied_rule_ids
+msgid "Standard rules implied by custom or complex rules, for help purpose"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_stomp_attacks_3
+msgid "Stomp Attacks (3)"
+msgstr "Attaques de Piétinement (3)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_stomp_attacks_6
+msgid "Stomp Attacks (6)"
+msgstr "Attaques de Piétinement (6)"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__strength
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_s
+msgid "Strength"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_skill_s_1_close
+msgid "Strength +1 (combat)"
+msgstr "Force +1 (combat)"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_strike_first
+msgid "Strike First"
+msgstr "Frappe en Premier"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_combat_strike_last
+msgid "Strike Last"
+msgstr "Frappe en Dernier"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_stubborn
+msgid "Stubborn"
+msgstr "Obstiné"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_stupidity
+msgid "Stupidity"
+msgstr "Stupidité"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_swiftstride
+msgid "Swiftstride"
+msgstr "Rapide"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_terror
+msgid "Terror"
+msgstr "Terreur"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_magic_res_1
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_magic_res_2
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_magic_res_3
+msgid ""
+"The Casting roll of any enemy spell (including Bound spells) that targets a unit that\n"
+"includes one or more models with this special rule suffers a modifier, as shown in brackets after the name of this\n"
+"special rule.\n"
+"\n"
+"Note that this special rule is not cumulative. If two or more models in a unit have this special rule, use the highest\n"
+"modifier."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_stubborn
+msgid ""
+"The first time this unit is required to make a Break test it may choose not to and\n"
+"will automatically Falling Back in Good Order instead, even if the Unit Strength of the winning side is more than twice\n"
+"that of the losing side. A unit that is not Stubborn does not become Stubborn when joined by a character that is. A\n"
+"Stubborn character cannot use this special rule whilst part of a unit that is not Stubborn."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_hide_1
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_hide_2
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_arm_hide_3
+msgid ""
+"The hide of some creatures forms natural armour and improves their armour value (and\n"
+"that of their rider). By how much armour value is improved varies from model to model, as shown in brackets after th\n"
+" name of this special rule (shown here as 'X').\n"
+"\n"
+"Note that a model that wears no armour is considered to have an armour value of 7+ for the purposes of rules that improve armour value."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_impact_hits_1
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_impact_hits_2
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_impact_hits_3
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_impact_hits_d3
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_impact_hits_d6
+msgid ""
+"The number of Impact Hits caused varies from model to model, and will be shown in\n"
+"brackets after the name of this special rule.\n"
+"\n"
+"Resolving Impact Hits\n"
+"\n"
+"Impact Hits can only be made by a charging model that moved 3\" or more and that is in base contact with the enemy.\n"
+"Impact Hits are resolved against the charged unit when the combat is chosen during Step 1.1 of the Choose Combat &amp; Fight\n"
+"sub-phase, before issuing challenges. They hit automatically and use the unmodified Strength of the model making them."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_stomp_attacks_3
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_stomp_attacks_6
+msgid ""
+"The number of Stomp Attacks caused varies from model to model, and will be shown in\n"
+"brackets after the name of this special rule (shown here as 'X'). Often, this is determined by the roll of a dice.\n"
+"Resolving Stomp Attacks\n"
+"\n"
+"Stomp Attacks can only be made by a model that is in base contact with the enemy. Stomp Attacks are attacks made in\n"
+"combat that must be made last, after all other attacks have been made, including attacks made at Initiative 1. They\n"
+"hit automatically and use the unmodified Strength of the model making them."
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.xml:0
+msgid "There are no skills defined in the library."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_move_charge_counter
+msgid ""
+"This special rule can only be used by units that consist entirely of models with this\n"
+"special rule. When a unit with this special rule is charged in its front arc by an enemy unit whose troop type is\n"
+"cavalry, chariot or monster, it may declare a 'Counter Charge' charge reaction.\n"
+"\n"
+"The unit surges forward to meet the enemy charge. Measure the distance between the two units. If the distance is less\n"
+"than the Movement characteristic of the charging unit, the charged unit has not enough time to meet the enemy charge\n"
+"and must either Hold or Flee instead. Otherwise, pivot the unit about its centre so that it is facing directly towards\n"
+"the centre of the charging enemy unit. After pivoting, the unit moves D3+1\" directly towards the enemy unit. Both units\n"
+"are considered to have charged during this turn.\n"
+"\n"
+"Fleeing units and units already engaged in combat when charged cannot Counter Charge. A unit can only Counter Charge\n"
+"in response to one charge per turn, even if charged by multiple units. Once all charges have been declared, the\n"
+"inactive player can choose which charging unit to Counter Charge. The unit will then Hold against the other charging units."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_ign_pan_gob
+msgid ""
+"This unit does not have to make a Panic test when a friendly Goblin unit is\n"
+"destroyed or Breaks and flees from combat whilst within 6\" of it. Nor does this unit have to make a Panic test when it\n"
+"is fled through by a friendly Goblin unit.\n"
+"\n"
+"Note that, for the purposes of this rule, a Goblin unit is considered to be any unit that is made up entirely of\n"
+"Goblins of any kind, mounted or otherwise. This includes any war machine or chariot that is crewed entirely by Goblins.\n"
+"Should a Goblin unit be joined by an Orc character, it is no longer considered to be a Goblin unit."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_psy_ign_pan
+msgid ""
+"This unit does not have to make a Panic test when a friendly unit that does not also\n"
+"have this special rule is destroyed or Breaks and flees from combat whilst within 6\" of it. Nor does this unit have to\n"
+"make a Panic test when it is fled through by a friendly unit that does not have this special rule."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_spear_throw
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_spear_throw
+msgid "Throwing Spear"
+msgstr "Lance de Jet"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_spear_inf
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_wea_spear_inf
+msgid "Thrusting Spear"
+msgstr "Lance d'Infanterie"
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.xml:0
+msgid "Timeline"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_timber
+msgid "Timmm-berrr!"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_howdah
+msgid ""
+"To represent its howdah and crew, a behemoth with this special rule has a split profile\n"
+"and follows both the Split Profile (Chariots) and Firing Platform. In all other respects, this model is a behemoth."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_khemri
+msgid "Tomb Kings of Khemri"
+msgstr "Rois des Tombes de Khemri"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_t
+msgid "Toughness"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction.set,name:wtow_armies.wtow_faction_og_troll
+msgid "Troll Horde"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__line_type
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_option_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_equipment_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_option_view_search
+msgid "Type"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_psy_unbreakable
+msgid "Unbreakable"
+msgstr "Indémoralisable"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__is_character
+msgid "Unique Character Rule"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_unit
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__unit_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__unit_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__unit_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_option__unit_id
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_list_entry__line_type__unit
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__unit
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_option_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_list_entry_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_option_view_search
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_form
+msgid "Unit"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_unit_category
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__unit_category_id
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__unit_category_id
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__unit_category
+msgid "Unit Category"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction__unit_count
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_set__unit_count
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__unit_count
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__unit_count
+msgid "Unit Count"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_unit_equipment
+msgid "Unit Equipment"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list_entry__unit_number
+msgid "Unit Number"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_unit_option
+msgid "Unit Option (Command, weapons, ...)"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_unit_profile
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__unit_profile_ids
+msgid "Unit Profile"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__unit_profile_main_id
+msgid "Unit Profile Main"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_profile_action
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_profile_action_from_faction
+#: model:ir.ui.menu,name:wtow_armies.wtow_unit_profile_menu
+msgid "Unit Profiles"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_unit_rule
+msgid "Unit Rule"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__rule_ids
+msgid "Unit Rules"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model,name:wtow_armies.model_wtow_unit_slot
+msgid "Unit Slot"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_action
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_action_from_faction
+#: model:ir.actions.act_window,name:wtow_armies.wtow_unit_action_from_faction_set
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_faction_rule__unit_ids
+#: model:ir.ui.menu,name:wtow_armies.wtow_tech_unit_menu_head
+#: model:ir.ui.menu,name:wtow_armies.wtow_unit_menu
+#: model:ir.ui.menu,name:wtow_armies.wtow_unit_menu_head
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_unit_view_list
+msgid "Units"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_depl_scouts
+msgid ""
+"Units with this special rule may be deployed after all other units from both armies.\n"
+"They can be deployed anywhere on the battlefield that is more than 12\" away from an enemy model. If deployed in this\n"
+"way, Scouts cannot declare a charge during their first turn.\n"
+"\n"
+"If both armies contain Scouts, a roll-off should determine which player deploys Scouts first. The players then\n"
+"alternate deploying their scouting units one at a time, starting with the player who won the roll-off."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_motley_crew
+msgid ""
+"Units with this special rule may include models of the same type that are equipped\n"
+"differently to one another, and/or models of different types that fight together in a single unit. If necessary, the\n"
+"army list entry for such units will be accompanied by a brief explanation of the unit's composition.\n"
+"\n"
+"Different Weapons\n"
+"The fighting rank of a Motley Crew may contain models that are armed with different weapons. In such cases, the\n"
+"controlling player must roll different batches of dice for the different models, making it clear to their opponent\n"
+"which model's attacks they represent and where they are being directed. These attacks are made in the Initiative\n"
+"order of the individual models, as usual.\n"
+"\n"
+"Different Armour\n"
+"Models within a Motley Crew may have different armour values. In combat, use the armour value of the majority of\n"
+"the models in the fighting rank. Against enemy shooting, use the armour value of the majority of the models in the unit.\n"
+"\n"
+"Casualty Removal\n"
+"Against enemy shooting, casualty removal should be divided as equally as possible between the different models within\n"
+"the unit. In combat, casualties should be removed from among the majority of the models that make up the fighting rank.\n"
+"In either case, available models are brought forward from rear ranks to fill any gaps, as chosen by the controlling player."
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_category.py:0
+#: code:addons/wtow_armies/models/wtow_unit_slot.py:0
+#: model:wtow.source,name:wtow_armies.wtow_source_unknown
+msgid "Unknown"
+msgstr "Inconnu"
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_shoot_reserve_move
+msgid ""
+"Unless it charged, marched or fled during the Movement phase, a unit in which the\n"
+"majority of the models have this special rule may make a Reserve move at the end of the Shooting phase of its turn,\n"
+"after all shooting has been resolved. A unit making a Reserve move moves as described in the Basic Movement rules. It\n"
+"may manoeuvre normally, but cannot march."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_stupidity
+msgid ""
+"Unless it is fleeing or engaged in combat, a unit with this special rule must make a\n"
+"Stupidity test by testing against its Leadership during the Start of Turn sub-phase of each of its turns. If this test\n"
+"is failed, the unit succumbs to Stupidity until its next Start of Turn sub-phase. A unit that has succumbed to Stupidity:\n"
+"\n"
+"Cannot move.\n"
+"Cannot shoot or cast spells.\n"
+"Cannot attempt a Wizardly dispel.\n"
+"Must Hold if charged by an enemy.\n"
+"\n"
+"A unit or mount that does not have this special rule becomes subject to it when joined or ridden by a character that\n"
+"does (Stupidity is contagious).."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_drilled
+msgid ""
+"Unless it is fleeing, a Drilled unit may perform a free redress the ranks manoeuvre\n"
+"immediately before moving. Once this manoeuvre is complete, the unit moves as normal. In addition, a Drilled unit can\n"
+"march whilst within 8\" of an enemy unit without first having to make a Leadership test.\n"
+"\n"
+"Note that any character that joins a Drilled unit is considered to be Drilled as well."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_warband
+msgid ""
+"Unless it is fleeing, a Warband gains a positive (+) modifier to its Leadership\n"
+"characteristic equal to its current Rank Bonus, up to a maximum of Leadership 10. However, a Warband cannot use this\n"
+"modifier to its Leadership should it ever choose to make a Restraint test or, if it is Impetuous, when testing to see\n"
+"if it must declare a charge or may act as normal. In addition, if the majority of the models in a unit have this\n"
+"special rule, it may re-roll its Charge roll.\n"
+"\n"
+"Note that unless a character also has this special rule, their Leadership cannot be modified by this special rule.\n"
+"A Warband can use either its own modified Leadership, the modified Leadership of a Warband character, or the unmodified\n"
+"Leadership of a non-Warband character, whichever is the higher."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_unstable
+msgid "Unstable"
+msgstr "Instable"
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.js:0
+msgid "Update Skills"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_equipment__unit_ids
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__unit_ids
+msgid "Used By"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "Using"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_vc
+msgid "VC"
+msgstr "CV"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_vc
+msgid "Vampire Counts"
+msgstr "Comtes Vampires"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_vanguard
+msgid "Vanguard"
+msgstr "Avant-garde"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_move_veteran
+msgid "Veteran"
+msgstr "Vétérans"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_shoot_volley
+msgid "Volley Fire"
+msgstr "Tir de Vollée"
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid "Vous devez dépenser au moins %(per)s %% de la valeur en points en "
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid "Vous pouvez dépenser jusqu'à %(per)s %% de la valeur en points en "
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_wc
+msgid "WC"
+msgstr "GdC"
+
+#. module: wtow_armies
+#: model:wtow.faction,short_name:wtow_armies.wtow_faction_we
+msgid "WE"
+msgstr "ES"
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid "WIP Rule"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.ui.menu,name:wtow_armies.wtow_menu_root
+msgid "WToW"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_unit_warband
+msgid "Warband"
+msgstr "Bande de Guerre"
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_bow_war
+msgid "Warbow"
+msgstr "Arc de Guerre"
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_ward_save_6
+msgid "Ward Save (6+)"
+msgstr "Sauvegarde Invulnérable (6+)"
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_list__warning
+msgid "Warning"
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.rule,name:wtow_armies.wtow_unit_rule_arm_warp
+msgid "Warp-spawned"
+msgstr "Engeance du Warp"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_wc
+msgid "Warrior of Chaos"
+msgstr "Guerriers du Chaos"
+
+#. module: wtow_armies
+#: model:ir.model.fields.selection,name:wtow_armies.selection__wtow_unit_rule__category__weapon
+msgid "Weapon"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit__has_weapon
+msgid "Weapon Options"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_rule__is_weapon
+msgid "Weapon Rule"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_wq
+msgid "Weapon Skill"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_wea_shoot_cumbersome
+msgid ""
+"Weapons with this special rule cannot be used when making a Stand &amp; "
+"Shoot charge reaction.."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_shoot_volley
+msgid ""
+"When a unit with this special rule makes a shooting attack, half of the models in each\n"
+"rank other than the front rank (or front two ranks if the unit is on a hill), rounding up, can shoot (in addition to the\n"
+"usual models that shoot from the front rank, or front two ranks if the unit is on a hill). A unit cannot Volley Fire if\n"
+"it has moved for any reason during this turn (including reforming), or when making a Stand and Shoot charge reaction.\n"
+"\n"
+"Note that models in rear ranks use the line of sight of the model at the front of their file."
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:wtow.unit.rule,description:wtow_armies.wtow_unit_rule_unit_timber
+msgid ""
+"When this model is reduced to zero Wounds, the winner of a roll-off chooses one of\n"
+"its arcs (front, flank or rear) for it to fall into. Any units that are within the chosen arc and in base contact with\n"
+"this model suffer D6 hits, each using the Strength characteristic of this model, with an AP of -1. Once these hits are\n"
+"resolved, this model is removed from play."
+msgstr ""
+
+#. module: wtow_armies
+#: model:wtow.unit.equipment,name:wtow_armies.wtow_unit_equipment_wea_whip
+msgid "Whip"
+msgstr "Fouet"
+
+#. module: wtow_armies
+#: model:wtow.faction,name:wtow_armies.wtow_faction_we
+msgid "Wood Elves Realms"
+msgstr "Royaumes Elfes Sylvains"
+
+#. module: wtow_armies
+#: model:wtow.source,name:wtow_armies.wtow_source_we_arcane_1
+msgid "Wood Elves Realms Arcane Journal"
+msgstr ""
+
+#. module: wtow_armies
+#: model:ir.model.fields,field_description:wtow_armies.field_wtow_unit_profile__skill_w
+msgid "Wounds"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-javascript
+#: code:addons/wtow_armies/static/src/fields/entries_one2many/entries_one2many.xml:0
+msgid "You can add skills from our library to the employee profile."
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "acheter des objets magiques pour un total de %(cost)s points"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "acheter une bannière magique de maximum %(cost)s points"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "avoir la règle spéciale <strong>%(new)s</strong>"
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_set_view_search
+msgid "faction"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_faction_rule.py:0
+msgid "par tranche de %(limit)s points"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "par tranche de %(limit_points)s points "
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "peut "
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "prendre <strong>%(wea_name)s</strong> "
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "promouvoir 1 figurine en <strong>Champion</strong> "
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "promouvoir 1 figurine en <strong>Musicien</strong> "
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "promouvoir 1 figurine en <strong>Porte-Etendard</strong> "
+msgstr ""
+
+#. module: wtow_armies
+#: model_terms:ir.ui.view,arch_db:wtow_armies.wtow_faction_rule_view_form
+msgid "those units"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "à la place de <strong>%(rep_name)s</strong>"
+msgstr ""
+
+#. module: wtow_armies
+#. odoo-python
+#: code:addons/wtow_armies/models/wtow_unit_option.py:0
+msgid "être monté sur <strong>%(mount_name)s</strong>"
+msgstr ""

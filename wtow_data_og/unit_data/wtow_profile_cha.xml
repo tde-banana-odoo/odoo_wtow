@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Orcs -->
+    <record id="wtow_faction_og_profile_cha_blackorc_lord" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">135</field>
+        <field name="is_character" eval="True"/>
+        <field name="name">Black Orc Warboss</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan')),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_cha_waaagh')),
+            (4, ref('wtow_data_og.wtow_rule_og_psy_quell_impetuosity')),
+            (4, ref('wtow_data_og.wtow_rule_og_rule_unit_da_boyz')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">7</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">6</field>
+        <field name="skill_a">4</field>
+        <field name="skill_ld">9</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_blackorc_hero" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">75</field>
+        <field name="is_character" eval="True"/>
+        <field name="name">Black Orc Bigboss</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan')),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_cha_waaagh')),
+            (4, ref('wtow_data_og.wtow_rule_og_psy_quell_impetuosity')),
+            (4, ref('wtow_data_og.wtow_rule_og_rule_unit_da_boyz')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">6</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_orc_lord" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="is_character" eval="True"/>
+        <field name="cost">110</field>
+        <field name="name">Orc Warboss</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_gob')),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_cha_waaagh')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">6</field>
+        <field name="skill_bs">2</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">4</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_orc_hero" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">55</field>
+        <field name="is_character" eval="True"/>
+        <field name="name">Orc Bigboss</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_gob')),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_cha_waaagh')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">2</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">7</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_orc_chaman_lord" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">140</field>
+        <field name="is_character" eval="True"/>
+        <field name="magic_level">3</field>
+        <field name="magic_domain_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_magic_battle')),
+            (4, ref('wtow_armies.wtow_magic_elementalism')),
+            (4, ref('wtow_armies.wtow_magic_waaagh')),
+        ]"/>
+        <field name="name">Orc Weirdnob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_gob')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+            (4, ref('wtow_data_og.wtow_rule_og_magic_gork')),
+            (4, ref('wtow_data_og.wtow_rule_og_magic_mob_rule')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">2</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_orc_chaman_hero" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">65</field>
+        <field name="is_character" eval="True"/>
+        <field name="magic_level">1</field>
+        <field name="magic_domain_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_magic_battle')),
+            (4, ref('wtow_armies.wtow_magic_elementalism')),
+            (4, ref('wtow_armies.wtow_magic_waaagh')),
+        ]"/>
+        <field name="name">Orc Weirdboy</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_gob')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+            (4, ref('wtow_data_og.wtow_rule_og_magic_gork')),
+            (4, ref('wtow_data_og.wtow_rule_og_magic_mob_rule')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">2</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">7</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+
+    <!-- Goblins -->
+    <record id="wtow_faction_og_profile_cha_gob_lord" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">60</field>
+        <field name="is_character" eval="True"/>
+        <field name="name">Goblin Warboss</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">4</field>
+        <field name="skill_ld">7</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_gob_hero" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="is_character" eval="True"/>
+        <field name="name">Goblin Bigboss</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+     <record id="wtow_faction_og_profile_cha_nightgob_lord" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">55</field>
+        <field name="is_character" eval="True"/>
+        <field name="name">Night Goblin Warboss</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">4</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_nightgob_hero" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">30</field>
+        <field name="is_character" eval="True"/>
+        <field name="name">Night Goblin Bigboss</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+            (4, ref('wtow_armies.wtow_rule_psy_rallying_cry')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">5</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+     <record id="wtow_faction_og_profile_cha_gob_chaman_lord" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">135</field>
+        <field name="is_character" eval="True"/>
+        <field name="magic_level">3</field>
+        <field name="magic_domain_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_magic_elementalism')),
+            (4, ref('wtow_armies.wtow_magic_waaagh')),
+        ]"/>
+        <field name="name">Goblin Oddnob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_data_og.wtow_rule_og_magic_mork')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">7</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_gob_chaman_hero" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">60</field>
+        <field name="is_character" eval="True"/>
+        <field name="magic_level">1</field>
+        <field name="magic_domain_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_magic_elementalism')),
+            (4, ref('wtow_armies.wtow_magic_waaagh')),
+        ]"/>
+        <field name="name">Goblin Oddgit</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_data_og.wtow_rule_og_magic_mork')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+     <record id="wtow_faction_og_profile_cha_nightgob_chaman_lord" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">130</field>
+        <field name="is_character" eval="True"/>
+        <field name="magic_level">3</field>
+        <field name="magic_domain_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_magic_illusion')),
+            (4, ref('wtow_armies.wtow_magic_waaagh')),
+        ]"/>
+        <field name="name">Night Goblin Oddnob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_data_og.wtow_rule_og_magic_mork')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_cha_nightgob_chaman_hero" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">55</field>
+        <field name="is_character" eval="True"/>
+        <field name="magic_level">1</field>
+        <field name="magic_domain_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_magic_illusion')),
+            (4, ref('wtow_armies.wtow_magic_waaagh')),
+        ]"/>
+        <field name="name">Night Goblin Oddgit</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_data_og.wtow_rule_og_magic_mork')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">5</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+</data></odoo>

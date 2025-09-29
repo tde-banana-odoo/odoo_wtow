@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <t t-name="wtow_armies.EntriesListRenderer" t-inherit-mode="primary" t-inherit="web.ListRenderer">
+        <xpath expr="//table" position="attributes">
+            <attribute
+                name="t-attf-class"
+                add="mb-1 {{ !isEditable ? 'cursor-default' : '' }} {{ !hasContent ? 'd-none' : ''}} o_skill_table overflow-hidden"
+                separator=" "/>
+        </xpath>
+        <xpath expr="//thead" position="attributes">
+            <attribute name="style">visibility: collapse;</attribute>
+        </xpath>
+        <xpath expr="//table" position="before">
+            <div name="skills_header"
+                class="skills_header text-uppercase fw-bolder py-2"
+                t-attf-style="{{!hasContent ? 'box-shadow: 0 1px 0 #e6e6e6' : ''}}"
+            >
+                Skills &amp; Certifications
+                <a t-if="!isEmpty &amp;&amp; showTimeline" t-on-click="openSkillsReport" class="float-end cursor-pointer">
+                    <span class="fa fa-line-chart me-1"/>
+                    Timeline
+                </a>
+            </div>
+        </xpath>
+        <xpath expr="//table" position="after">
+            <t t-if="!hasContent">
+                <div name="skills_available" class="skills_helper text-muted fst-italic">
+                    <p class="mt-2">You can add skills from our library to the employee profile.<br/>
+                        If skills are missing, they can be created by an HR officer.
+                    </p>
+                    <button t-on-click="props.onAdd"
+                        class="btn btn-secondary align-self-center"
+                        role="button" t-if="isEditable">
+                        Add a Unit
+                    </button>
+                </div>
+            </t>
+        </xpath>
+    </t>
+
+    <t t-name="wtow_armies.EntriesListRenderer.Rows">
+        <t t-foreach="Object.entries(groupedList)" t-as="entry_group" t-key="entry_group[0]">
+            <tr class="o_group_has_content o_group_header">
+                <th tabindex="-1" class="o_group_name" t-att-colspan="colspan">
+                    <div class="d-flex align-items-center">
+                        <div class="me-auto p-2" t-esc="entry_group[1].name"/>
+                        <span t-esc="entry_group[1].id"/>
+                        <div class="p-2">
+                            <span>Points:</span>
+                            <span t-esc="entry_group[1].currentCost"/>
+                            <t t-if="entry_group[1].costMax">
+                                / <span t-esc="entry_group[1].costMax"/>
+                            </t>
+                            <t t-if="entry_group[1].costMin">
+                                (Min: <span t-esc="entry_group[1].costMin"/>)
+                            </t>
+                        </div>
+                        <button name="entry_add_button" class="btn btn-secondary btn-sm p-2"
+                            t-if="isEditable"
+                            t-on-click="() => props.onAdd({ context: { default_unit_slot_id: entry_group[1].id }})"
+                            role="button">ADD A UNIT</button>
+                    </div>
+                </th>
+            </tr>
+            <t t-foreach="entry_group[1].list.records" t-as="record" t-key="record.id">
+                <t t-set="group" t-value="entry_group[1]"/>
+                <t t-call="{{ constructor.recordRowTemplate }}"/>
+            </t>
+        </t>
+    </t>
+</odoo>

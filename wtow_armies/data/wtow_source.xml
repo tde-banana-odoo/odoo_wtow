@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_source_brb" model="wtow.source">
+        <field name="name">Big Rule Book</field>
+    </record>
+    <record id="wtow_source_forces_of_fantasy" model="wtow.source">
+        <field name="name">Forces of Fantasy</field>
+    </record>
+    <record id="wtow_source_ravening_hordes" model="wtow.source">
+        <field name="name">Ravening Hordes</field>
+    </record>
+    <record id="wtow_source_custom" model="wtow.source">
+        <field name="name">Custom</field>
+    </record>
+    <record id="wtow_source_unknown" model="wtow.source">
+        <field name="name">Unknown</field>
+    </record>
+    <record id="wtow_source_og_arcane_1" model="wtow.source">
+        <field name="name">Orc and Goblin Tribes Arcane Journal</field>
+    </record>
+    <record id="wtow_source_we_arcane_1" model="wtow.source">
+        <field name="name">Wood Elves Realms Arcane Journal</field>
+    </record>
+</data></odoo>

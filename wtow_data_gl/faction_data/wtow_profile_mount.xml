@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_gl_profile_mount_boar" model="wtow.profile">
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="cost">16</field>
+        <field name="name">Boar</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_hide_1')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_counter')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+        ]"/>
+        <field name="skill_m">7</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">/</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">/</field>
+        <field name="skill_w">/</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">/</field>
+        <field name="socle">c_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_mount"/>
+    </record>
+    <record id="wtow_faction_gl_profile_mount_pony" model="wtow.profile">
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="cost">10</field>
+        <field name="name">Pony</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_hide_1')),
+        ]"/>
+        <field name="skill_m">7</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">/</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">/</field>
+        <field name="skill_w">/</field>
+        <field name="skill_i">2</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">/</field>
+        <field name="socle">c_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_mount"/>
+    </record>
+    <record id="wtow_faction_gl_profile_mount_worm" model="wtow.profile">
+        <field name="faction_id" ref="wtow_data_gl.wtow_faction_gl"/>
+        <field name="cost">10</field>
+        <field name="name">Slurm Worm</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_hide_1')),
+        ]"/>
+        <field name="skill_m">7</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">/</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">/</field>
+        <field name="skill_w">/</field>
+        <field name="skill_i">2</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">/</field>
+        <field name="socle">c_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_mount"/>
+    </record>
+</data></odoo>

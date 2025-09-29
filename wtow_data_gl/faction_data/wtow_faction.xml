@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_gl" model="wtow.faction">
+        <field name="name">Grunka Lunka</field>
+        <field name="short_name">GL</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_custom"/>
+    </record>
+
+    <record id="wtow_faction_gl_ga" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_gl"/>
+        <field name="name">Grand Army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_custom"/>
+    </record>
+</data></odoo>

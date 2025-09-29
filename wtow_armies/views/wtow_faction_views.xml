@@ -1,0 +1,130 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="wtow_faction_view_form" model="ir.ui.view">
+        <field name="name">wtow.faction.view.form</field>
+        <field name="model">wtow.faction</field>
+        <field name="arch" type="xml">
+            <form string="Faction">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button"
+                                name="%(wtow_armies.wtow_list_action_from_faction)d"
+                                type="action" icon="fa-bars">
+                            <div class="o_stat_info">
+                                <span class="o_stat_value"><field name="list_count"/></span>
+                                <span class="o_stat_text">Lists</span>
+                            </div>
+                        </button>
+                        <button class="oe_stat_button"
+                                name="%(wtow_armies.wtow_faction_set_action_from_faction)d"
+                                type="action" icon="fa-bars">
+                            <div class="o_stat_info">
+                                <span class="o_stat_value"><field name="set_count"/></span>
+                                <span class="o_stat_text">Sets</span>
+                            </div>
+                        </button>
+                        <button class="oe_stat_button"
+                                name="%(wtow_armies.wtow_unit_action_from_faction)d"
+                                type="action" icon="fa-bars">
+                            <div class="o_stat_info">
+                                <span class="o_stat_value"><field name="unit_count"/></span>
+                                <span class="o_stat_text">Units</span>
+                            </div>
+                        </button>
+                        <button class="oe_stat_button"
+                                name="%(wtow_armies.wtow_rule_action_from_faction)d"
+                                type="action" icon="fa-bars">
+                            <div class="o_stat_info">
+                                <span class="o_stat_value"><field name="rule_count"/></span>
+                                <span class="o_stat_text">Rules</span>
+                            </div>
+                        </button>
+                        <button class="oe_stat_button"
+                                name="%(wtow_armies.wtow_equipment_action_from_faction)d"
+                                type="action" icon="fa-bars">
+                            <div class="o_stat_info">
+                                <span class="o_stat_value"><field name="equipment_count"/></span>
+                                <span class="o_stat_text">Equipments</span>
+                            </div>
+                        </button>
+                    </div>
+                    <group>
+                        <field name="name"/>
+                        <field name="short_name"/>
+                        <field name="source_id"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="wtow_faction_view_search" model="ir.ui.view">
+        <field name="name">wtow.faction.view.search</field>
+        <field name="model">wtow.faction</field>
+        <field name="arch" type="xml">
+            <search string="Search Factions">
+                <field name="name"/>
+                <group>
+                    <filter string="Source" name="group_by_source_id" domain="[]" context="{'group_by': 'source_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="wtow_faction_view_list" model="ir.ui.view">
+        <field name="name">wtow.faction.view.list</field>
+        <field name="model">wtow.faction</field>
+        <field name="arch" type="xml">
+            <list string="Factions">
+                <field name="name"/>
+                <field name="source_id" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="wtow_faction_view_kanban" model="ir.ui.view" >
+        <field name="name">wtow.faction.view.kanban</field>
+        <field name="model">wtow.faction</field>
+        <field name="arch" type="xml">
+            <kanban class="o_kanban_mobile">
+                <templates>
+                    <t t-name="card" class="flex-row">
+                        <main class="ps-2">
+                            <div class="mb-1">
+                                <field name="name" class="mb-0 fw-bold fs-5"/>
+                            </div>
+                            <div name="card_content" class="row g-0 mt-auto">
+                                <a name="%(wtow_armies.wtow_list_action_from_faction)d" type="action"
+                                    class="d-flex flex-column align-items-center col-3 border-end">
+                                    <field name="list_count" class="fw-bold"/>
+                                    <span class="text-muted text-truncate mw-100" title="Lists">Lists</span>
+                                </a>
+                                <a name="%(wtow_armies.wtow_faction_set_action_from_faction)d" type="action"
+                                    class="d-flex flex-column align-items-center col-3 border-end">
+                                    <field name="set_count" class="fw-bold"/>
+                                    <span class="text-muted text-truncate mw-100" title="Units">Sets</span>
+                                </a>
+                                <a name="%(wtow_armies.wtow_unit_action_from_faction)d" type="action"
+                                    class="d-flex flex-column align-items-center col-3 border-end">
+                                    <field name="unit_count" class="fw-bold"/>
+                                    <span class="text-muted text-truncate mw-100" title="Units">Units</span>
+                                </a>                                
+                                <a name="%(wtow_armies.wtow_equipment_action_from_faction)d" type="action"
+                                    class="d-flex flex-column align-items-center col-3">
+                                    <field name="equipment_count" class="fw-bold"/>
+                                    <span class="text-muted text-truncate mw-100" title="Equipments">Equipments</span>
+                                </a>
+                            </div>
+                        </main>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="wtow_faction_action" model="ir.actions.act_window">
+        <field name="name">Factions</field>
+        <field name="res_model">wtow.faction</field>
+        <field name="view_mode">kanban,list,form</field>
+    </record>
+</odoo>

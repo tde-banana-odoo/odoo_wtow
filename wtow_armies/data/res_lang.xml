@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <function model="res.lang" name="_activate_lang">
+        <value eval="'fr_FR'"/>
+    </function>
+</data></odoo>

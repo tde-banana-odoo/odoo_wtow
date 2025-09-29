@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="wtow_magic_view_form" model="ir.ui.view">
+        <field name="name">wtow.magic.view.form</field>
+        <field name="model">wtow.magic</field>
+        <field name="arch" type="xml">
+            <form string="Magic Domain">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="faction_id"/>
+                        <field name="faction_set_id"/>
+                        <field name="spell_ids" widget="many2many_tags"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="wtow_magic_view_search" model="ir.ui.view">
+        <field name="name">wtow.magic.view.search</field>
+        <field name="model">wtow.magic</field>
+        <field name="arch" type="xml">
+            <search string="Search Magic Domains">
+                <field name="name"/>
+                <separator/>
+                <group>
+                    <filter string="Faction" name="group_by_faction_id" domain="[]" context="{'group_by': 'faction_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="wtow_magic_view_list" model="ir.ui.view">
+        <field name="name">wtow.magic.view.list</field>
+        <field name="model">wtow.magic</field>
+        <field name="arch" type="xml">
+            <list string="Magic Domains">
+                <field name="name"/>
+                <field name="faction_id"/>
+                <field name="spell_ids" widget="many2many_tags"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="wtow_magic_action" model="ir.actions.act_window">
+        <field name="name">Magic Domains</field>
+        <field name="res_model">wtow.magic</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

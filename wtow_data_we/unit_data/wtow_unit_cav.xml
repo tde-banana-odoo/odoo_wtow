@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_we_unit_cav_glade_rider" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_cav_glade_rider"/>
+        <field name="profile_mount_id" ref="wtow_faction_we_profile_mount_steed"/>
+        <field name="min_size">5</field>
+        <field name="name">Glade Riders</field>
+        <field name="sequence">40</field>
+    </record>
+
+    <record id="wtow_faction_we_unit_cav_sister_thorn" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_cav_sister_thorn"/>
+        <field name="profile_mount_id" ref="wtow_faction_we_profile_mount_steed_isha"/>
+        <field name="min_size">5</field>
+        <field name="name">Sisters of the Thorn</field>
+        <field name="sequence">41</field>
+    </record>
+
+    <record id="wtow_faction_we_unit_cav_warhawk_rider" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_cav_warhawk_rider"/>
+        <field name="profile_mount_id" ref="wtow_faction_we_profile_mount_warhawk"/>
+        <field name="min_size">5</field>
+        <field name="name">Warhawk Riders</field>
+        <field name="sequence">42</field>
+    </record>
+
+    <record id="wtow_faction_we_unit_cav_wild_rider" model="wtow.unit">
+        <field name="profile_main_id" ref="wtow_faction_we_profile_cav_wild_rider"/>
+        <field name="profile_mount_id" ref="wtow_faction_we_profile_mount_steed_kurnous"/>
+        <field name="min_size">5</field>
+        <field name="name">Wild Riders</field>
+        <field name="sequence">43</field>
+    </record>
+</data></odoo>

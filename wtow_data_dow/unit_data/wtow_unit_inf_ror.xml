@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Ruglud's Armoured Orcs -->
+    <record id="wtow_faction_dow_unit_ruglud" model="wtow.unit">
+        <field name="cost_base_fixed">150</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_dow"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_wea_crossbow')),
+            (4, ref('wtow_armies.wtow_equipment_arm_heavy')),
+        ]"/>
+        <field name="min_size">8</field>
+        <field name="name">Ruglud's Armoured Orcs</field>
+        <field name="profile_main_id" ref="wtow_data_dow.wtow_faction_dow_profile_ruglud_orc"/>
+        <field name="profile_cha_ids" eval="[
+            (4, ref('wtow_data_dow.wtow_faction_dow_profile_ruglud_ruglud')),
+            (4, ref('wtow_data_dow.wtow_faction_dow_profile_ruglud_maggot')),
+        ]"/>
+        <field name="sequence">25</field>
+    </record>
+</data></odoo>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_rule_og_ga_cha" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_ga"/>
+        <field name="faction_pct_max">50</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_character"/>
+    </record>
+        <record id="wtow_faction_rule_og_ga_cha_e0" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_cha"/>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_cha_blackorc_lord')),
+                (4, ref('wtow_faction_og_unit_cha_orc_lord')),
+                (4, ref('wtow_faction_og_unit_cha_orc_chaman_lord')),
+            ]"/>
+        </record>
+        <record id="wtow_faction_rule_og_ga_cha_e1" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_cha"/>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_cha_blackorc_hero')),
+                (4, ref('wtow_faction_og_unit_cha_orc_hero')),
+                (4, ref('wtow_faction_og_unit_cha_orc_chaman_hero')),
+                (4, ref('wtow_faction_og_unit_cha_gob_lord')),
+                (4, ref('wtow_faction_og_unit_cha_gob_hero')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_lord')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_hero')),
+                (4, ref('wtow_faction_og_unit_cha_gob_chaman_lord')),
+                (4, ref('wtow_faction_og_unit_cha_gob_chaman_hero')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_chaman_lord')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_chaman_hero')),
+            ]"/>
+        </record>
+
+    <record id="wtow_faction_rule_og_ga_base" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_ga"/>
+        <field name="faction_pct_min">25</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_base"/>
+    </record>
+        <record id="wtow_faction_rule_og_ga_base_e0" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_base"/>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_gob')),
+                (4, ref('wtow_faction_og_unit_orc')),
+                (4, ref('wtow_faction_og_unit_snot')),
+                (4, ref('wtow_faction_og_unit_gob_spider')),
+                (4, ref('wtow_faction_og_unit_gob_wolf')),
+            ]"/>
+        </record>
+        <record id="wtow_faction_rule_og_ga_base_e1" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_base"/>
+            <field name="limit_count">1</field>
+            <field name="required_unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_lord')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_hero')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_chaman_lord')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_chaman_hero')),
+            ]"/>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_nightgob')),
+                (4, ref('wtow_faction_og_unit_squig_herd')),
+            ]"/>
+        </record>
+        <record id="wtow_faction_rule_og_ga_base_e2" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_base"/>
+            <field name="limit_count">1</field>
+            <field name="general_unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_cha_blackorc_lord')),
+                (4, ref('wtow_faction_og_unit_cha_blackorc_hero')),
+            ]"/>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_blackorc')),
+            ]"/>
+        </record>
+
+    <record id="wtow_faction_rule_og_ga_special" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_ga"/>
+        <field name="faction_pct_max">50</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_special"/>
+    </record>
+        <record id="wtow_faction_rule_og_ga_special_e0" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_special"/>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_blackorc')),
+                (4, ref('wtow_faction_og_unit_troll_common')),
+                (4, ref('wtow_faction_og_unit_troll_river')),
+                (4, ref('wtow_faction_og_unit_troll_stone')),
+                (4, ref('wtow_faction_og_unit_orc_boar')),
+                (4, ref('wtow_faction_og_unit_chariot_orc')),
+                (4, ref('wtow_faction_og_unit_chariot_gob')),
+                (4, ref('wtow_faction_og_unit_chariot_snot')),
+            ]"/>
+        </record>
+        <record id="wtow_faction_rule_og_ga_special_e1" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_special"/>
+            <field name="limit_count">1</field>
+            <field name="required_unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_lord')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_hero')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_chaman_lord')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_chaman_hero')),
+            ]"/>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_nightgob_squig')),
+            ]"/>
+        </record>
+        <record id="wtow_faction_rule_og_ga_special_e2" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_special"/>
+            <field name="limit_count">2</field>
+            <field name="limit_points">1000</field>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_data_og.wtow_faction_og_unit_machine_bolt')),
+            ]"/>
+        </record>
+
+    <record id="wtow_faction_rule_og_ga_rare" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_ga"/>
+        <field name="faction_pct_max">25</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_rare"/>
+    </record>
+        <record id="wtow_faction_rule_og_ga_rare_e0" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_rare"/>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_data_og.wtow_faction_og_unit_monster_arachnarok')),
+                (4, ref('wtow_data_og.wtow_faction_og_unit_monster_bonegrinder_giant')),
+                (4, ref('wtow_data_og.wtow_faction_og_unit_monster_giant')),
+            ]"/>
+        </record>
+        <record id="wtow_faction_rule_og_ga_rare_e1" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_rare"/>
+            <field name="limit_count">1</field>
+            <field name="required_unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_lord')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_hero')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_chaman_lord')),
+                (4, ref('wtow_faction_og_unit_cha_nightgob_chaman_hero')),
+            ]"/>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_data_og.wtow_faction_og_unit_monster_mangler_squig')),
+            ]"/>
+        </record>
+        <record id="wtow_faction_rule_og_ga_rare_e2" model="wtow.faction.rule.entry">
+            <field name="faction_rule_id" ref="wtow_data_og.wtow_faction_rule_og_ga_rare"/>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="unit_ids" eval="[
+                (5, 0),
+                (4, ref('wtow_data_og.wtow_faction_og_unit_machine_doom_diver')),
+                (4, ref('wtow_data_og.wtow_faction_og_unit_machine_lobber')),
+            ]"/>
+        </record>
+
+    <record id="wtow_faction_rule_og_ga_mercenary" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_ga"/>
+        <field name="faction_pct_max">20</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_mercenary"/>
+    </record>
+
+    <record id="wtow_faction_rule_og_ga_ally" model="wtow.faction.rule">
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_og_ga"/>
+        <field name="faction_pct_max">25</field>
+        <field name="slot_id" ref="wtow_armies.wtow_unit_slot_ally"/>
+    </record>
+</data></odoo>

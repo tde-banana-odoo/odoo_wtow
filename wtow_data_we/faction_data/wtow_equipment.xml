@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Missile weapons -->
+    <record id="wtow_equipment_we_wea_arrow_arcane" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Arcane Bodkins</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_piercing_2')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_we_wea_arrow_hagbane" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Hagbane Tips</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_we_wea_arrow_moonfire" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Moonfire Shot</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_flaming')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_we_wea_arrow_swiftshiver" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Swiftshiver Shards</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_ignores_cover')),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_quick')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_we_wea_arrow_trueflight" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Trueflight Arrows</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_shoot_wea_multiple_2')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_we_wea_bow_long_asrai" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Asrai Longbow</field>
+        <field name="range_max">32</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_shoot_volley')),
+        ]"/>
+    </record>
+
+    <!-- Weapons -->
+    <record id="wtow_equipment_we_wea_spear_asrai" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Asrai Spear</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_extra_rank')),
+            (4, ref('wtow_rule_combat_wea_spear_asrai')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_we_wea_spear_hunting" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Hunting Spear</field>
+        <field name="strength">+1</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_rule_we_combat_wea_spear_hunting')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_we_wea_spear_loec" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Spear of Loec</field>
+        <field name="strength">+1</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_killing_blow')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_2')),
+        ]"/>
+    </record>
+</data></odoo>

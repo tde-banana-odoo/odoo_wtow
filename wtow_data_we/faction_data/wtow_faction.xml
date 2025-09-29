@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_armies.wtow_faction_we" model="wtow.faction">
+        <field name="active" eval="True"/>
+    </record>
+</data></odoo>

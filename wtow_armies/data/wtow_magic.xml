@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_magic_battle" model="wtow.magic">
+        <field name="name">Battle Magic</field>
+    </record>
+    <record id="wtow_magic_elementalism" model="wtow.magic">
+        <field name="name">Elementalism</field>
+    </record>
+    <record id="wtow_magic_illusion" model="wtow.magic">
+        <field name="name">Illusion</field>
+    </record>
+    <record id="wtow_magic_waaagh" model="wtow.magic">
+        <field name="name">Waaagh! Magic</field>
+    </record>
+</data></odoo>

@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Black Orcs -->
+    <record id="wtow_faction_og_unit_blackorc" model="wtow.unit">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_arm_full')),
+        ]"/>
+        <field name="min_size">5</field>
+        <field name="name">Black Orc Mob</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_blackorc"/>
+        <field name="sequence">30</field>
+    </record>
+        <!-- weapons: one of those -->
+        <record id="wtow_faction_og_unit_blackorc_opt_0" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="cost_type">model_free</field>
+            <field name="equipment_new_key">wea_add</field>
+            <field name="option_group">weapon_0</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <record id="wtow_faction_og_unit_blackorc_opt_1" model="wtow.unit.option">
+            <field name="cost">2</field>
+            <field name="cost_type">model_free</field>
+            <field name="equipment_new_key">wea_great</field>
+            <field name="option_group">weapon_0</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <!-- armor -->
+        <record id="wtow_faction_og_unit_blackorc_opt_2" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="cost_type">model_free</field>
+            <field name="equipment_new_key">arm_shield</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_og_unit_blackorc_opt_3" model="wtow.unit.option">
+            <field name="command_profile_id" ref="wtow_data_og.wtow_faction_og_profile_blackorc_champ"/>
+            <field name="cost">6</field>
+            <field name="option_key">com_champ</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <record id="wtow_faction_og_unit_blackorc_opt_4" model="wtow.unit.option">
+            <field name="cost">6</field>
+            <field name="option_key">com_mus</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <record id="wtow_faction_og_unit_blackorc_opt_5" model="wtow.unit.option">
+            <field name="cost">6</field>
+            <field name="option_key">com_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <!-- objects -->
+         <record id="wtow_faction_og_unit_blackorc_opt_6" model="wtow.unit.option">
+            <field name="obj_cost_max">50</field>
+            <field name="option_key">obj_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <record id="wtow_faction_og_unit_blackorc_opt_7" model="wtow.unit.option">
+            <field name="obj_cost_max">25</field>
+            <field name="profile_id" ref="wtow_faction_og_profile_blackorc_champ"/>
+            <field name="option_key">obj_all</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <!-- limited unit pimp -->
+        <record id="wtow_faction_og_unit_blackorc_opt_8" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="limit_count">1</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_psy_stubborn"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+        <record id="wtow_faction_og_unit_blackorc_opt_9" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="limit_count">1</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_psy_veteran"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_blackorc"/>
+        </record>
+
+    <!-- Orcs -->
+    <record id="wtow_faction_og_unit_orc" model="wtow.unit">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_arm_light')),
+        ]"/>
+        <field name="min_size">5</field>
+        <field name="name">Orc Mob</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_orc"/>
+        <field name="sequence">31</field>
+    </record>
+        <!-- weapons: one of those -->
+        <record id="wtow_faction_og_unit_orc_opt_0" model="wtow.unit.option">
+            <field name="cost">0</field>
+            <field name="equipment_new_key">wea_bow_war</field>
+            <field name="option_group">weapon_0</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_1" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_add</field>
+            <field name="option_group">weapon_0</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_2" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_spear_inf</field>
+            <field name="option_group">weapon_0</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_3" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_jav</field>
+            <field name="option_group">weapon_0</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <!-- armor -->
+        <record id="wtow_faction_og_unit_orc_opt_4" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">arm_shield</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_og_unit_orc_opt_5" model="wtow.unit.option">
+            <field name="command_profile_id" ref="wtow_data_og.wtow_faction_og_profile_orc_champ"/>
+            <field name="cost">7</field>
+            <field name="option_key">com_champ</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_6" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="option_key">com_mus</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_7" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="option_key">com_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <!-- objects -->
+        <record id="wtow_faction_og_unit_orc_opt_8" model="wtow.unit.option">
+            <field name="obj_cost_max">25</field>
+            <field name="profile_id" ref="wtow_faction_og_profile_orc_champ"/>
+            <field name="option_key">obj_all</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <!-- limited unit pimp -->
+        <record id="wtow_faction_og_unit_orc_opt_9" model="wtow.unit.option">
+            <field name="cost">2</field>
+            <field name="limit_count">1</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_rule_og_combat_big_uns"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_10" model="wtow.unit.option">
+            <field name="cost">0</field>
+            <field name="limit_count">1</field>
+            <field name="option_key">unit_rule_switch</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_move_skirmishers"/>
+            <field name="rule_replace_id" ref="wtow_armies.wtow_rule_move_close_order"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_11" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_replace_key">arm_light</field>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_combat_frenzy"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_12" model="wtow.unit.option">
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="obj_cost_max">50</field>
+            <field name="option_key">obj_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <!-- frenzy sub options -->
+        <record id="wtow_faction_og_unit_orc_opt_13" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="cost_type">model</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="option_required_id" ref="wtow_faction_og_unit_orc_opt_11"/>
+            <field name="rule_new_id" ref="wtow_rule_og_defense_warpaints"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_opt_14" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="cost_type">unit</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="option_required_id" ref="wtow_faction_og_unit_orc_opt_11"/>
+            <field name="rule_new_id" ref="wtow_rule_og_combat_wea_big_stabbas"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc"/>
+        </record>
+
+    <!-- Trolls -->
+    <record id="wtow_faction_og_unit_troll_common" model="wtow.unit">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_data_og.wtow_equipment_og_arm_calloused_hide')),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_troll_vomit')),
+        ]"/>
+        <field name="name">Common Troll Mob</field>
+        <field name="min_size">1</field>
+        <field name="max_size">9</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_troll_common"/>
+        <field name="sequence">32</field>
+    </record>
+        <!-- weapons -->
+        <record id="wtow_faction_og_unit_troll_common_opt_0" model="wtow.unit.option">
+            <field name="cost">3</field>
+            <field name="equipment_new_key">wea_add</field>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_troll_common"/>
+        </record>
+        <record id="wtow_faction_og_unit_troll_common_opt_1" model="wtow.unit.option">
+            <field name="cost">4</field>
+            <field name="equipment_new_key">wea_great</field>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_troll_common"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_troll_river" model="wtow.unit">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_data_og.wtow_equipment_og_arm_calloused_hide')),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_troll_vomit')),
+        ]"/>
+        <field name="name">River Troll Mob</field>
+        <field name="min_size">1</field>
+        <field name="max_size">9</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_troll_river"/>
+        <field name="sequence">33</field>
+    </record>
+        <!-- weapons -->
+        <record id="wtow_faction_og_unit_troll_river_opt_0" model="wtow.unit.option">
+            <field name="cost">3</field>
+            <field name="equipment_new_key">wea_add</field>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_troll_river"/>
+        </record>
+        <record id="wtow_faction_og_unit_troll_river_opt_1" model="wtow.unit.option">
+            <field name="cost">4</field>
+            <field name="equipment_new_key">wea_great</field>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_troll_river"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_troll_stone" model="wtow.unit">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_data_og.wtow_equipment_og_arm_calloused_hide')),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_troll_vomit')),
+        ]"/>
+        <field name="name">Stone Troll Mob</field>
+        <field name="min_size">1</field>
+        <field name="max_size">9</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_troll_stone"/>
+        <field name="sequence">34</field>
+    </record>
+        <!-- weapons -->
+        <record id="wtow_faction_og_unit_troll_stone_opt_0" model="wtow.unit.option">
+            <field name="cost">3</field>
+            <field name="equipment_new_key">wea_add</field>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_troll_stone"/>
+        </record>
+        <record id="wtow_faction_og_unit_troll_stone_opt_1" model="wtow.unit.option">
+            <field name="cost">4</field>
+            <field name="equipment_new_key">wea_great</field>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_troll_stone"/>
+        </record>
+
+</data></odoo>

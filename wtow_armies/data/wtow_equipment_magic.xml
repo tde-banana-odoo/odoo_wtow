@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Arcane -->
+    <record id="wtow_equipment_arcane_mag_arcane_familiar" model="wtow.equipment">
+        <field name="cost">15</field>
+        <field name="equipment_type">arcane</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Arcane Familiar</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_arcane_mag_arcane_familiar')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arcane_mag_arcane_earthing_rod" model="wtow.equipment">
+        <field name="cost">5</field>
+        <field name="equipment_type">arcane</field>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Earthing Rod Familiar</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_arcane_mag_earthing_rod')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arcane_mag_lore_familiar" model="wtow.equipment">
+        <field name="cost">30</field>
+        <field name="equipment_type">arcane</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Lore Familiar</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_arcane_mag_lore_familiar')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arcane_mag_scroll_dispel" model="wtow.equipment">
+        <field name="cost">20</field>
+        <field name="equipment_type">arcane</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Dispell Scroll</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_arcane_mag_scroll_dispel')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arcane_mag_scroll_feedback" model="wtow.equipment">
+        <field name="cost">60</field>
+        <field name="equipment_type">arcane</field>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Feedback Scroll</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_arcane_mag_scroll_feedback')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arcane_mag_scroll_power" model="wtow.equipment">
+        <field name="cost">20</field>
+        <field name="equipment_type">arcane</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Power Scroll</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_arcane_mag_scroll_power')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arcane_mag_scroll_transmo" model="wtow.equipment">
+        <field name="cost">50</field>
+        <field name="equipment_type">arcane</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Scroll of Transmogrification</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_arcane_mag_scroll_transmo')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arcane_mag_wand_jet" model="wtow.equipment">
+        <field name="cost">45</field>
+        <field name="equipment_type">arcane</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Wand of Jet</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_arcane_mag_wand_jet')),
+        ]"/>
+    </record>
+
+    <!-- Armors -->
+    <record id="wtow_equipment_arm_mag_armour_destiny" model="wtow.equipment">
+        <field name="cost">70</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_heavy"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Armour of Destiny</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_ward_save_4')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arm_mag_armour_meteoric_iron" model="wtow.equipment">
+        <field name="cost">20</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_heavy"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Armour of Meteoric Iron</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_mag_armor_meteoric_iron')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arm_mag_armour_silvered_steel" model="wtow.equipment">
+        <field name="cost">40</field>
+        <field name="equipment_type">armor</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Armour of Silvered Steel</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_force_3')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arm_mag_bedazzling_helm" model="wtow.equipment">
+        <field name="cost">60</field>
+        <field name="equipment_type">armor</field>
+        <field name="is_combinable" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Bedazzling Helm</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_imp_1_2')),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_tohit_penalty_1_combat')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arm_mag_glittering_scales" model="wtow.equipment">
+        <field name="cost">35</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_light"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Glittering Scales</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_mag_glittering_scales')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arm_mag_shield_charmed" model="wtow.equipment">
+        <field name="cost">5</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_shield"/>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Charmed Shield</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_mag_shield_charmed')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arm_mag_shield_enchanted" model="wtow.equipment">
+        <field name="cost">10</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_shield"/>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Enchanted Shield</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_ward_save_6_nonmagic')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arm_mag_shield_warrior" model="wtow.equipment">
+        <field name="cost">30</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_shield"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Shield of the Warrior True</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_ward_save_5_shooting')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_arm_mag_spellshield" model="wtow.equipment">
+        <field name="cost">25</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_shield"/>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Spellshield</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_mag_spellshield')),
+        ]"/>
+    </record>
+
+    <!-- Enchanted Items -->
+    <record id="wtow_equipment_ench_mag_flying" model="wtow.equipment">
+        <field name="cost">40</field>
+        <field name="equipment_type">enchanted</field>
+        <field name="limited_unit_category_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_unit_category_inf')),
+            (4, ref('wtow_unit_category_inf_heavy')),
+        ]"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Flying Carpet</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_ench_mag_flying')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_ench_mag_ruby_ruin" model="wtow.equipment">
+        <field name="cost">35</field>
+        <field name="equipment_type">enchanted</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Ruby Ring of Ruin</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_ench_mag_ruby_ruin')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_ench_mag_potion_fool" model="wtow.equipment">
+        <field name="cost">35</field>
+        <field name="equipment_type">enchanted</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Potion of Foolhardiness</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_ench_mag_potion_fool')),
+            (4, ref('wtow_armies.wtow_rule_magic_potion')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_ench_mag_potion_healing" model="wtow.equipment">
+        <field name="cost">35</field>
+        <field name="equipment_type">enchanted</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Healing Potion</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_ench_mag_potion_healing')),
+            (4, ref('wtow_armies.wtow_rule_magic_potion')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_ench_mag_potion_speed" model="wtow.equipment">
+        <field name="cost">10</field>
+        <field name="equipment_type">enchanted</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Potion of Speed</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_ench_mag_potion_speed')),
+            (4, ref('wtow_armies.wtow_rule_magic_potion')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_ench_mag_potion_strength" model="wtow.equipment">
+        <field name="cost">25</field>
+        <field name="equipment_type">enchanted</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Potion of Strength</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_ench_mag_potion_strength')),
+            (4, ref('wtow_armies.wtow_rule_magic_potion')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_ench_mag_potion_toughness" model="wtow.equipment">
+        <field name="cost">20</field>
+        <field name="equipment_type">enchanted</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Potion of Toughness</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_ench_mag_potion_toughness')),
+            (4, ref('wtow_armies.wtow_rule_magic_potion')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_ench_mag_wizarding" model="wtow.equipment">
+        <field name="cost">45</field>
+        <field name="equipment_type">enchanted</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Wizarding Hat</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_ench_mag_wizarding')),
+        ]"/>
+    </record>
+
+    <!-- Standards -->
+    <record id="wtow_equipment_std_mag_blazing" model="wtow.equipment">
+        <field name="cost">25</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Blazing Banner</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_flaming')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_std_mag_iron_resolve" model="wtow.equipment">
+        <field name="cost">50</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Banner of Iron Resolve</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_stubborn')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_std_mag_rampaging" model="wtow.equipment">
+        <field name="cost">30</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Rampaging Standard</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_charge_reroll')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_std_mag_razor" model="wtow.equipment">
+        <field name="cost">40</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Razor Standard</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_2')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_std_mag_war_banner" model="wtow.equipment">
+        <field name="cost">25</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">War Banner</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_result_1')),
+        ]"/>
+    </record>
+
+    <!-- Talismans -->
+    <record id="wtow_equipment_talisman_mag_dawnstone" model="wtow.equipment">
+        <field name="cost">35</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Dawnstone</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_talisman_mag_dawnstone')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_talisman_mag_luckstone" model="wtow.equipment">
+        <field name="cost">15</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Luckstone</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_talisman_mag_luckstone')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_talisman_mag_obsidian_lodestone_1" model="wtow.equipment">
+        <field name="cost">20</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Obsidian Lodestone (1)</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_res_1')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_talisman_mag_obsidian_lodestone_2" model="wtow.equipment">
+        <field name="cost">40</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Obsidian Lodestone (2)</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_res_2')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_talisman_mag_obsidian_lodestone_3" model="wtow.equipment">
+        <field name="cost">60</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Obsidian Lodestone (3)</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_res_3')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_talisman_mag_paymaster" model="wtow.equipment">
+        <field name="cost">25</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Paymaster's Coin</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_talisman_mag_paymaster')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_talisman_mag_protection" model="wtow.equipment">
+        <field name="cost">30</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Talisman of Protection</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_ward_save_5')),
+        ]"/>
+    </record>
+
+    <!-- Weapons -->
+    <record id="wtow_equipment_wea_mag_berserker_blade" model="wtow.equipment">
+        <field name="ap"></field>
+        <field name="cost">20</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Berserker Blade</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_extra_attacks_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_wea_mag_biting_blade" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="cost">15</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Biting Blade</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength"></field>
+    </record>
+    <record id="wtow_equipment_wea_mag_burning_blade" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="cost">5</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Burning Blade</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_flaming')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength"></field>
+    </record>
+    <record id="wtow_equipment_wea_mag_dragon_slaying" model="wtow.equipment">
+        <field name="ap"></field>
+        <field name="cost">50</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Dragon Slaying Sword</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_monster_slayer')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength"></field>
+    </record>
+    <record id="wtow_equipment_wea_mag_duellist_blades" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="cost">55</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Duellist's Blades</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_extra_attacks_2')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+        ]"/>
+        <field name="strength"></field>
+    </record>
+    <record id="wtow_equipment_wea_mag_giant_blade" model="wtow.equipment">
+        <field name="ap"></field>
+        <field name="cost">30</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Giant Blade</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_multiple_wounds_2')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_2')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_wea_mag_headsman_axe" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="cost">45</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Headsman's Axe</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_killing_blow')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_wea_mag_ogre_blade" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="cost">75</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Ogre Blade</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_multiple_wounds_D3')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength">+2</field>
+    </record>
+    <record id="wtow_equipment_wea_mag_spelleater_axe" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="cost">35</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Spelleater Axe</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_res_2')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength"></field>
+    </record>
+    <record id="wtow_equipment_wea_mag_sword_battle" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="cost">60</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Sword of Battle</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_extra_attacks_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_wea_mag_sword_of_might" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="cost">20</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Sword of Might</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_wea_mag_sword_striking" model="wtow.equipment">
+        <field name="ap"></field>
+        <field name="cost">15</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Sword of Striking</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_armies.wtow_rule_combat_skill_tohit_1_combat')),
+        ]"/>
+        <field name="strength"></field>
+    </record>
+    <record id="wtow_equipment_wea_mag_sword_swiftness" model="wtow.equipment">
+        <field name="ap"></field>
+        <field name="cost">25</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Sword of Swiftness</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_first')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength"></field>
+    </record>
+</data></odoo>

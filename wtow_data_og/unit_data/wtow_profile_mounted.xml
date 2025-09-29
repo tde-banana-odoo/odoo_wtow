@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Orcs -->
+    <record id="wtow_faction_og_profile_orc_boar" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">15</field>
+        <field name="name">Orc Boar Boyz Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_hide_1')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_counter')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_gob')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_tusker_charge')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">c_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_orc_boar_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">8</field>
+        <field name="name">Orc Boar Boy Boss</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_orc_boar"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">8</field>
+    </record>
+
+    <!-- Goblins -->
+    <record id="wtow_faction_og_profile_gob_spider" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">12</field>
+        <field name="name">Goblin Spider Rider Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison')),
+            (4, ref('wtow_armies.wtow_rule_move_cav_fast')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">5</field>
+        <field name="socle">c_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+    <record id="wtow_faction_og_profile_gob_spider_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">7</field>
+        <field name="name">Goblin Spider Rider Boss</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_gob_spider"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">6</field>
+    </record>
+    <record id="wtow_faction_og_profile_gob_wolf" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">10</field>
+        <field name="name">Goblin Wolf Rider Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_armies.wtow_rule_move_cav_fast')),
+            (4, ref('wtow_armies.wtow_rule_move_chariot_runners')),
+            (4, ref('wtow_armies.wtow_rule_move_fire_flee')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">5</field>
+        <field name="socle">c_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+    <record id="wtow_faction_og_profile_gob_wolf_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">7</field>
+        <field name="name">Goblin Wolf Rider Boss</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_gob_wolf"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">6</field>
+    </record>
+    <record id="wtow_faction_og_profile_nightgob_squig_hopper" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">12</field>
+        <field name="name">Night Goblin Squig Hopper Mob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_impact_hits_1')),
+            (4, ref('wtow_armies.wtow_rule_depl_loner')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_random')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">5</field>
+        <field name="socle">c_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+    <record id="wtow_faction_og_profile_nightgob_squig_hopper_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">6</field>
+        <field name="name">Night Goblin Squig Hopper Boss</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_nightgob_squig_hopper"/>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">6</field>
+    </record>
+
+    <!-- Chariots -->
+    <record id="wtow_faction_og_profile_chariot_blackorc" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">130</field>
+        <field name="name">Black Orc Boar Chariot</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_impact_hits_d6_1')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_first')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_tusker_charge')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">-</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">4</field>
+        <field name="skill_i">-</field>
+        <field name="skill_a">-</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">m_50</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cha_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_blackorc_crew" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">0</field>
+        <field name="name">Black Orc Crew</field>
+        <field name="unit_usage_key">crew</field>
+        <field name="parent_id"></field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_blackorc_mount" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">0</field>
+        <field name="name">Boar</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_mount_boar"/>
+        <field name="rule_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_orc" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">90</field>
+        <field name="name">Orc Boar Chariot</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_impact_hits_d6_1')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_first')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_ign_pan_gob')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_tusker_charge')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">-</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">4</field>
+        <field name="skill_i">-</field>
+        <field name="skill_a">-</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">m_50</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cha_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_orc_crew" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">0</field>
+        <field name="name">Orc Crew</field>
+        <field name="unit_usage_key">crew</field>
+        <field name="parent_id"></field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">-</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">7</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_gob" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">53</field>
+        <field name="name">Goblin Wolf Chariot</field>
+        <field name="rule_ids" eval="[
+            (4, ref('wtow_armies.wtow_rule_combat_wea_impact_hits_d3_1')),
+            (4, ref('wtow_armies.wtow_rule_move_impetuous')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_move_warband')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">-</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">-</field>
+        <field name="skill_a">-</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cha_light"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_gob_crew" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">0</field>
+        <field name="name">Goblin Crew</field>
+        <field name="unit_usage_key">crew</field>
+        <field name="parent_id"></field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">-</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">6</field>
+        <field name="socle">m_50</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_gob_mount" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">5</field>
+        <field name="name">Giant Wolf</field>
+        <field name="unit_usage_key">mount</field>
+        <field name="parent_id" ref="wtow_faction_og_profile_mount_wolf"/>
+        <field name="rule_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_snot" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="name">Snotling Pump Wagon</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_3')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_impact_hits_d3_1')),
+            (4, ref('wtow_armies.wtow_rule_depl_loner')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_random')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+        ]"/>
+        <field name="skill_m">2D6</field>
+        <field name="skill_wq">-</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">-</field>
+        <field name="skill_a">-</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">m_50</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cha_light"/>
+    </record>
+    <record id="wtow_faction_og_profile_chariot_snot_crew" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">0</field>
+        <field name="name">Snotling Crew</field>
+        <field name="unit_usage_key">crew</field>
+        <field name="parent_id"></field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">2</field>
+        <field name="skill_s">2</field>
+        <field name="skill_t">-</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">4</field>
+        <field name="socle">m_40</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf_swarm"/>
+    </record>
+
+</data></odoo>

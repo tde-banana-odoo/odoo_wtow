@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+
+    <record id="wtow_faction_og_unit_orc_boar" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_arm_shield')),
+        ]"/>
+        <field name="mount_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_tusks')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="min_size">4</field>
+        <field name="name">Orc Boar Boyz Mob</field>
+        <field name="profile_main_id" ref="wtow_faction_og_profile_orc_boar"/>
+        <field name="profile_mount_id" ref="wtow_faction_og_profile_mount_boar"/>
+        <field name="sequence">50</field>
+    </record>
+        <!-- weapons -->
+        <record id="wtow_faction_og_unit_orc_boar_opt_0" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_lance</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_boar_opt_1" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">arm_shield</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_boar_opt_2" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">arm_heavy</field>
+            <field name="equipment_replace_key">arm_light</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_og_unit_orc_boar_opt_3" model="wtow.unit.option">
+            <field name="cost">8</field>
+            <field name="command_profile_id" ref="wtow_faction_og_profile_orc_boar_champ"/>
+            <field name="option_key">com_champ</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_boar_opt_4" model="wtow.unit.option">
+            <field name="cost">6</field>
+            <field name="option_key">com_mus</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_boar_opt_5" model="wtow.unit.option">
+            <field name="cost">6</field>
+            <field name="option_key">com_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <!-- magic for champion -->
+        <record id="wtow_faction_og_unit_orc_boar_opt_6" model="wtow.unit.option">
+            <field name="obj_cost_max">25</field>
+            <field name="option_key">obj_all</field>
+            <field name="profile_id" ref="wtow_faction_og_profile_orc_boar_champ"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <!-- limited unit pimp -->
+        <record id="wtow_faction_og_unit_orc_boar_opt_7" model="wtow.unit.option">
+            <field name="cost">2</field>
+            <field name="cost_type">model</field>
+            <field name="limit_count">1</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_rule_og_combat_big_uns"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_boar_opt_8" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="cost_type">model</field>
+            <field name="equipment_replace_key">arm_light</field>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_combat_frenzy"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_boar_opt_9" model="wtow.unit.option">
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="obj_cost_max">50</field>
+            <field name="option_key">obj_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+        <record id="wtow_faction_og_unit_orc_boar_opt_10" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="cost_type">model</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="option_required_id" ref="wtow_faction_og_unit_orc_boar_opt_8"/>
+            <field name="rule_new_id" ref="wtow_rule_og_defense_warpaints"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_orc_boar"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_gob_spider" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_arm_shield')),
+        ]"/>
+        <field name="mount_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_fangs_poisonous')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Goblin Spider Rider Mob</field>
+        <field name="profile_main_id" ref="wtow_faction_og_profile_gob_spider"/>
+        <field name="profile_mount_id" ref="wtow_faction_og_profile_mount_spider"/>
+        <field name="sequence">51</field>
+    </record>
+        <!-- weapons -->
+        <record id="wtow_faction_og_unit_gob_spider_opt_0" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_lance</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_spider"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_spider_opt_1" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_bow_short</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_spider"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_spider_opt_2" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">arm_light</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_spider"/>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_og_unit_gob_spider_opt_3" model="wtow.unit.option">
+            <field name="cost">7</field>
+            <field name="command_profile_id" ref="wtow_faction_og_profile_gob_spider_champ"/>
+            <field name="option_key">com_champ</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_spider"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_spider_opt_4" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="option_key">com_mus</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_spider"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_spider_opt_5" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="option_key">com_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_spider"/>
+        </record>
+        <!-- magical objects -->
+        <record id="wtow_faction_og_unit_gob_spider_opt_6" model="wtow.unit.option">
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="obj_cost_max">50</field>
+            <field name="option_key">obj_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_spider"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_gob_wolf" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_arm_shield')),
+        ]"/>
+        <field name="mount_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_fangs')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Goblin Wolf Rider Mob</field>
+        <field name="profile_main_id" ref="wtow_faction_og_profile_gob_wolf"/>
+        <field name="profile_mount_id" ref="wtow_faction_og_profile_mount_wolf"/>
+        <field name="sequence">52</field>
+    </record>
+        <!-- weapons -->
+        <record id="wtow_faction_og_unit_gob_wolf_opt_0" model="wtow.unit.option">
+            <field name="cost">0</field>
+            <field name="equipment_new_key">wea_lance</field>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_wolf_opt_1" model="wtow.unit.option">
+            <field name="cost">0</field>
+            <field name="equipment_new_key">wea_bow_short</field>
+            <field name="equipment_replace_key">arm_shield</field>
+            <field name="option_key">equipment_new</field>
+            <field name="option_group">weapon_0</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_wolf_opt_2" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">arm_light</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_og_unit_gob_wolf_opt_3" model="wtow.unit.option">
+            <field name="cost">7</field>
+            <field name="command_profile_id" ref="wtow_faction_og_profile_gob_wolf_champ"/>
+            <field name="option_key">com_champ</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_wolf_opt_4" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="option_key">com_mus</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_wolf_opt_5" model="wtow.unit.option">
+            <field name="cost">5</field>
+            <field name="option_key">com_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+        <!-- limited unit pimp -->
+        <record id="wtow_faction_og_unit_gob_wolf_opt_6" model="wtow.unit.option">
+            <field name="cost">2</field>
+            <field name="cost_type">model</field>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_move_feigned_flight"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+        <record id="wtow_faction_og_unit_gob_wolf_opt_7" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="cost_type">model</field>
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="option_key">unit_rule_new</field>
+            <field name="rule_new_id" ref="wtow_armies.wtow_rule_shoot_reserve_move"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+        <!-- magical objects -->
+        <record id="wtow_faction_og_unit_gob_wolf_opt_8" model="wtow.unit.option">
+            <field name="limit_count">1</field>
+            <field name="limit_points">1000</field>
+            <field name="obj_cost_max">50</field>
+            <field name="option_key">obj_std</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_gob_wolf"/>
+        </record>
+
+    <record id="wtow_faction_og_unit_nightgob_squig" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+        ]"/>
+        <field name="mount_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_squig_gob')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Night Goblin Squig Hopper Mob</field>
+        <field name="profile_main_id" ref="wtow_faction_og_profile_nightgob_squig_hopper"/>
+        <field name="profile_mount_id" ref="wtow_faction_og_profile_mount_squig_bounder"/>
+        <field name="sequence">53</field>
+    </record>
+        <!-- weapons -->
+        <record id="wtow_faction_og_unit_nightgob_squig_opt_0" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">wea_lance</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_nightgob_squig"/>
+        </record>
+        <record id="wtow_faction_og_unit_nightgob_squig_opt_1" model="wtow.unit.option">
+            <field name="cost">1</field>
+            <field name="equipment_new_key">arm_light</field>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_nightgob_squig"/>
+        </record>
+        <!-- command -->
+        <record id="wtow_faction_og_unit_nightgob_squig_opt_2" model="wtow.unit.option">
+            <field name="cost">6</field>
+            <field name="command_profile_id" ref="wtow_faction_og_profile_nightgob_squig_hopper_champ"/>
+            <field name="option_key">com_champ</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_nightgob_squig"/>
+        </record>
+        <!-- magical objects -->
+        <record id="wtow_faction_og_unit_nightgob_squig_opt_3" model="wtow.unit.option">
+            <field name="obj_cost_max">25</field>
+            <field name="option_key">obj_std</field>
+            <field name="profile_id" ref="wtow_faction_og_profile_nightgob_squig_hopper_champ"/>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_nightgob_squig"/>
+        </record>
+</data></odoo>

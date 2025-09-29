@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Arachnarok -->
+    <record id="wtow_faction_og_unit_monster_arachnarok" model="wtow.unit">
+        <field name="armor">4+</field>
+        <field name="crew_equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_base')),
+            (4, ref('wtow_armies.wtow_equipment_wea_bow_short')),
+            (4, ref('wtow_armies.wtow_equipment_wea_lance')),
+        ]"/>
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_arachnarok_fangs')),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_arachnarok_venom')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Arachnarok</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_monster_arachnarok"/>
+        <field name="profile_crew_id" ref="wtow_data_og.wtow_faction_og_profile_monster_arachnarok_crew"/>
+        <field name="sequence">70</field>
+    </record>
+        <!-- Spider Lobber -->
+        <record id="wtow_faction_og_unit_monster_arachnarok_opt_0" model="wtow.unit.option">
+            <field name="cost">35</field>
+            <field name="equipment_new_id" ref="wtow_data_og.wtow_equipment_og_wea_arachnarok_lobber"/>
+            <field name="option_key">equipment_new</field>
+            <field name="unit_id" ref="wtow_data_og.wtow_faction_og_unit_monster_arachnarok"/>
+        </record>
+
+        <!--BoneGrinder Giant -->
+    <record id="wtow_faction_og_unit_monster_bonegrinder_giant" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_arm_calloused_hide')),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_bonegrinder_giant')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Bonegrinder Giant</field>
+        <field name="sequence">72</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_bonegrinder_giant"/>
+    </record>
+
+    <!--Giant -->
+    <record id="wtow_faction_og_unit_monster_giant" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_arm_calloused_hide')),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_giant')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Giant</field>
+        <field name="sequence">71</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_giant"/>
+    </record>
+
+    <!-- Mangler Squig -->
+    <record id="wtow_faction_og_unit_monster_mangler_squig" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_equipment_og_arm_scaly_skin')),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_mangler')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Mangler Squig</field>
+        <field name="sequence">73</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_monster_mangler_squig"/>
+    </record>
+
+    <!-- Wyvern -->
+    <record id="wtow_faction_og_unit_monster_wyvern" model="wtow.unit">
+        <field name="equipment_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_equipment_wea_wicked_claws')),
+            (4, ref('wtow_data_og.wtow_equipment_og_arm_scaly_skin')),
+            (4, ref('wtow_data_og.wtow_equipment_og_wea_wyvern_tail')),
+        ]"/>
+        <field name="name">Wyvern</field>
+        <field name="sequence">74</field>
+        <field name="profile_main_id" ref="wtow_data_og.wtow_faction_og_profile_monster_wyvern"/>
+    </record>
+</data></odoo>

@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="wtow_unit_option_view_form" model="ir.ui.view">
+        <field name="name">wtow.unit.option.view.form</field>
+        <field name="model">wtow.unit.option</field>
+        <field name="arch" type="xml">
+            <form string="Option">
+                <sheet>
+                    <group>
+                        <group string="Description">
+                            <field name="unit_id"/>
+                            <label for="option_group"/>
+                            <div class="oe_inline">
+                                <field name="option_group" class="oe_inline me-2"/>
+                                <span class="oe_inline me-2" invisible="not option_group">Other</span>
+                                <field name="option_group_ids" invisible="not option_group"
+                                    widget="many2many_tags"
+                                    class="oe_inline"/>
+                            </div>
+                            <field name="cost"/>
+                            <field name="cost_type"/>
+                        </group>
+                        <group string="Effect">
+                            <field name="option_key"/>
+                            <field name="command_count" invisible="not is_command and not is_character"/>
+                            <field name="command_replace" invisible="not is_command and not is_character"/>
+                            <field name="command_profile_id" invisible="not is_command and not is_character"/>
+                            <field name="obj_cost_max" invisible="not is_magic"/>
+                            <field name="mount_profile_id" invisible="not is_mount"/>
+                            <field name="rule_new_id" invisible="not is_rule"/>
+                            <field name="rule_replace_id" invisible="not is_rule"/>
+                            <field name="equipment_new_id" invisible="not is_equipment"/>
+                            <field name="equipment_replace_id" invisible="not is_equipment"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="wtow_unit_option_view_search" model="ir.ui.view">
+        <field name="name">wtow.unit.option.view.search</field>
+        <field name="model">wtow.unit.option</field>
+        <field name="arch" type="xml">
+            <search string="Search Options">
+                <field name="unit_id"/>
+                <separator/>
+                <group>
+                    <filter string="Faction" name="group_by_faction_id" domain="[]" context="{'group_by': 'faction_id'}"/>
+                    <filter string="Type" name="group_by_option_key" domain="[]" context="{'group_by': 'option_key'}"/>
+                    <filter string="Unit" name="group_by_unit_id" domain="[]" context="{'group_by': 'unit_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="wtow_unit_option_view_list" model="ir.ui.view">
+        <field name="name">wtow.unit.option.view.list</field>
+        <field name="model">wtow.unit.option</field>
+        <field name="arch" type="xml">
+            <list string="Options">
+                <field name="display_name"/>
+                <field name="unit_id" column_invisible="context.get('default_unit_id')"/>
+                <field name="option_key" optional="hide"/>
+                <field name="option_group" optional="hide"/>
+                <field name="option_group_ids" optional="show" widget="many2many_tags"/>
+                <field name="cost"/>
+                <field name="cost_type" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="wtow_unit_option_action" model="ir.actions.act_window">
+        <field name="name">Options</field>
+        <field name="res_model">wtow.unit.option</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

@@ -1,0 +1,123 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="wtow_faction_rule_view_form" model="ir.ui.view">
+        <field name="name">wtow.faction.rule.view.form</field>
+        <field name="model">wtow.faction.rule</field>
+        <field name="arch" type="xml">
+            <form string="Composition Rule">
+                <sheet>
+                    <group string="Faction">
+                        <group>
+                            <field name="faction_set_id"/>
+                        </group>
+                        <group>
+                            <field name="faction_id"/>
+                        </group>
+                    </group>
+                    <group string="Rules">
+                        <group>
+                            <field name="slot_id" string="For"/>
+                        </group>
+                        <group>
+                            <label for="faction_pct_min" string="Percentage"/>
+                            <div class="oe_inline">
+                                <span class="oe_inline me-3">Take at least</span>
+                                <field name="faction_pct_min" class="oe_inline o_input_3ch"/>
+                                <span class="oe_inline me-3">%</span>
+                                <span class="oe_inline me-3">and/or maximum</span>
+                                <field name="faction_pct_max" class="oe_inline o_input_3ch"/>
+                                <span class="oe_inline me-3">%</span>
+                            </div>
+                        </group>
+                        <label for="entry_ids" string="Entries"/>
+                        <field name="entry_ids">
+                            <list>
+                                <field name="unit_ids" widget="many2many_tags"/>
+                                <field name="limit_count"/>
+                                <field name="limit_points"/>
+                                <field name="required_unit_ids" widget="many2many_tags"/>
+                                <field name="general_unit_ids" widget="many2many_tags"/>
+                            </list>
+                            <form>
+                                <group>
+                                    <label for="limit_count" string="Limit"/>
+                                    <div class="oe_inline">
+                                        <span class="oe_inline me-3">Allow maximum</span>
+                                        <field name="limit_count" class="oe_inline me-3 o_input_3ch"/>
+                                        <span class="oe_inline me-3">, optionally each</span>
+                                        <field name="limit_points" class="oe_inline me-3 o_input_6ch"/>
+                                        <span class="oe_inline me-3">army points</span>
+                                    </div>
+                                    <label for="unit_ids" string="Using"/>
+                                    <div class="oe_inline">
+                                        <field name="unit_ids" widget="many2many_tags" placeholder="those units"/>
+                                    </div>
+                                </group>
+                            </form>
+                        </field>
+                    </group>
+                    <group string="Description">
+                        <field name="description" nolabel="1" colspan="4"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="wtow_faction_rule_view_search" model="ir.ui.view">
+        <field name="name">wtow.faction.rule.view.search</field>
+        <field name="model">wtow.faction.rule</field>
+        <field name="arch" type="xml">
+            <search string="Search Composition Rules">
+                <field name="faction_set_id"/>
+                <field name="faction_id"/>
+                <field name="slot_id"/>
+                <separator/>
+                <group>
+                    <filter string="Faction" name="group_by_faction_id" domain="[]" context="{'group_by': 'faction_id'}"/>
+                    <filter string="Composition" name="group_by_faction_set_id" domain="[]" context="{'group_by': 'faction_set_id'}"/>
+                    <filter string="Slot" name="group_by_slot_id" domain="[]" context="{'group_by': 'slot_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="wtow_faction_rule_view_list" model="ir.ui.view">
+        <field name="name">wtow.faction.rule.view.list</field>
+        <field name="model">wtow.faction.rule</field>
+        <field name="arch" type="xml">
+            <list string="Composition Rules">
+                <field name="faction_set_id" column_invisible="context.get('default_faction_set_id')"/>
+                <field name="faction_id" optional="hide"/>
+                <field name="slot_id"/>
+                <field name="faction_pct_min"/>
+                <field name="faction_pct_max"/>
+                <field name="entry_ids" widget="many2many_tags"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="wtow_faction_rule_action" model="ir.actions.act_window">
+        <field name="name">Composition Rules</field>
+        <field name="res_model">wtow.faction.rule</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="wtow_faction_rule_action_from_faction" model="ir.actions.act_window">
+        <field name="name">Composition Rules</field>
+        <field name="res_model">wtow.faction.rule</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{
+            'default_faction__id': active_id,
+        }</field>
+        <field name="domain">[('faction_id', '=', active_id)]</field>
+    </record>
+    <record id="wtow_faction_rule_action_from_faction_set" model="ir.actions.act_window">
+        <field name="name">Composition Rules</field>
+        <field name="res_model">wtow.faction.rule</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{
+            'default_faction_set_id': active_id,
+        }</field>
+        <field name="domain">[('faction_set_id', '=', active_id)]</field>
+    </record>
+</odoo>

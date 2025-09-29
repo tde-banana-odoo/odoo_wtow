@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Armors -->
+    <record id="wtow_equipment_og_arm_calloused_hide" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_light"/>
+        <field name="name">Calloused Hide</field>
+    </record>
+    <record id="wtow_equipment_og_arm_scaly_skin" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_heavy"/>
+        <field name="name">Scaly Skin</field>
+    </record>
+
+    <!-- Weapons -->
+    <record id="wtow_equipment_og_wea_arachnarok_fangs" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_wea_base"/>
+        <field name="name">Poisonous Fangs</field>
+    </record>
+    <record id="wtow_equipment_og_wea_arachnarok_lobber" model="wtow.equipment">
+        <field name="ap">-(-1)</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Spidersilk Lobber</field>
+        <field name="range_min">12</field>
+        <field name="range_min">48</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_multiple_wounds_D6')),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_first')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison')),
+        ]"/>
+        <field name="strength">2(4)</field>
+    </record>
+    <record id="wtow_equipment_og_wea_arachnarok_venom" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Venom Surge</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_multiple_wounds_D6')),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_first')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_wea_bonegrinder_giant" model="wtow.equipment">
+        <field name="ap">*</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Bonegrinder Giant's Club</field>
+        <field name="strength">*</field>
+    </record>
+    <record id="wtow_equipment_og_wea_fanatic" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Fanatic Ball &amp; Chain</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_fanatic')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_wea_fangs" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_wea_base"/>
+        <field name="name">Claws and Fangs</field>
+    </record>
+    <record id="wtow_equipment_og_wea_fangs_poisonous" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_wea_base"/>
+        <field name="name">Poisonous Fangs</field>
+    </record>
+    <record id="wtow_equipment_og_wea_giant" model="wtow.equipment">
+        <field name="ap">*</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Giant's Club</field>
+        <field name="strength">*</field>
+    </record>
+    <record id="wtow_equipment_og_wea_mangler" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Colossal Fang-filled Gob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_killing_blow')),
+        ]"/>
+        <field name="strength">S</field>
+    </record>
+    <record id="wtow_equipment_og_wea_squig_herder" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_wea_base"/>
+        <field name="name">Assorted squig-herding implements</field>
+    </record>
+    <record id="wtow_equipment_og_wea_squig_gob" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Huge Gob</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+        ]"/>
+        <field name="strength">S</field>
+    </record>
+    <record id="wtow_equipment_og_wea_troll_vomit" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Troll Vomit</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_troll_vomit')),
+        ]"/>
+        <field name="strength">3</field>
+    </record>
+    <record id="wtow_equipment_og_wea_tusks" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_wea_base"/>
+        <field name="name">Tusks</field>
+    </record>
+    <record id="wtow_equipment_og_wea_wyvern_tail" model="wtow.equipment">
+        <field name="equipment_type">weapon</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="name">Venomous Tail</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_first')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison')),
+        ]"/>
+    </record>
+
+    <!-- Magical Weapons -->
+     <record id="wtow_equipment_og_wea_mag_axe_akrit" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">30</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Da Akrit Axe</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_mag_axe_akrit')),
+        ]"/>
+        <field name="strength">+1</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_wea_mag_axe_waaagh" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">75</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Battleaxe of the Last Big Waaagh!</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_last')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_extra_attacks_d6')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_mag_axe_waaagh')),
+        ]"/>
+        <field name="strength">+2</field>
+    </record>
+    <record id="wtow_equipment_og_wea_mag_axe_bigger" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">55</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Bigger, Choppier Axe</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_killing_blow')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_extra_attacks_d6')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+        ]"/>
+        <field name="strength">+2</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_wea_mag_basha" model="wtow.equipment">
+        <field name="ap">-2</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">55</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Martog's Best Basha</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_two_handed')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_mag_basha')),
+        ]"/>
+        <field name="strength">+1</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_wea_mag_backstabber" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">25</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Backstabber's Blade</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_mag_backstabber')),
+        ]"/>
+        <field name="strength">+1</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_wea_mag_choppa" model="wtow.equipment">
+        <field name="ap">-3</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Da Choppiest Choppa</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_og_wea_mag_porko" model="wtow.equipment">
+        <field name="ap">-1</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">40</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Porko's Pigstikka</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_mag_porko')),
+        ]"/>
+        <field name="strength">+1</field>
+    </record>
+    <record id="wtow_equipment_og_wea_mag_wollopa" model="wtow.equipment">
+        <field name="ap">-3</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">15</field>
+        <field name="equipment_type">weapon</field>
+        <field name="is_magic" eval="True"/>
+        <field name="limited_single_use" eval="True"/>
+        <field name="name">Wollopa's One Hit Wunda</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_strike_first')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_magical')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_mag_wollopa')),
+        ]"/>
+        <field name="strength">10</field>
+    </record>
+
+    <!-- Magical Armors -->
+    <record id="wtow_equipment_og_arm_mag_dead_ard" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_full"/>
+        <field name="is_combinable" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Dead 'Ard Armour</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_skill_t_1')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_arm_mag_dead_ard')),
+        ]"/>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_arm_mag_mork" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">30</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_heavy"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Armour of Mork</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_res_2')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_arm_mag_spiteful_shield" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">20</field>
+        <field name="equipment_type">armor</field>
+        <field name="implied_equipment_id" ref="wtow_armies.wtow_equipment_arm_shield"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Spiteful Shield</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_arm_spiteful_shield')),
+        ]"/>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_arm_mag_troll" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">40</field>
+        <field name="equipment_type">armor</field>
+        <field name="is_combinable" eval="True"/>
+        <field name="is_common" eval="True"/>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Trollhide Trousers</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_imp_1_2')),
+            (4, ref('wtow_armies.wtow_rule_defense_regen_5')),
+        ]"/>
+    </record>
+
+    <!-- Talismans -->
+    <record id="wtow_equipment_og_tal_effigy_mork" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Effigy of Mork</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_arm_tohit_penalty_1_combat')),
+        ]"/>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_tal_glowy_amulet" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Glowy Green Amulet</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_rule_og_magic_talisman_glowy')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_tal_sparkly" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">45</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Sparkly Wizard Finda</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_magic_res_2')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_wizards')),
+        ]"/>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_tal_zorga" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">20</field>
+        <field name="equipment_type">talisman</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">The Collar of Zorga</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_rule_og_combat_talisman_zorga')),
+        ]"/>
+    </record>
+
+    <!-- Standards -->
+    <record id="wtow_equipment_og_std_angry_ladz" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Da Angry Ladz Flag</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_frenzy')),
+        ]"/>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_equipment_og_std_big_red_flag" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">50</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">The Big Red Raggedy Flag</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_skill_ws_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_result_1')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_std_butchery" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Da Banner of Butchery</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_skill_s_1_charge')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_std_nomadz" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">25</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Da Banner of Da Nomadz</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_rule_og_move_banner_nomadz')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_std_spider" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">35</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Da Spider Banner</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison_stacked')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_std_waaagh" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">40</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Waaagh! Banner</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_charge_imp_d3')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_std_wildz" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">20</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Banner of the Wildz</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+        ]"/>
+    </record>
+    <record id="wtow_equipment_og_std_windy" model="wtow.equipment">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">20</field>
+        <field name="equipment_type">standard</field>
+        <field name="is_magic" eval="True"/>
+        <field name="name">Guff's Windy Banner</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_reroll_pan')),
+        ]"/>
+    </record>
+
+</data></odoo>

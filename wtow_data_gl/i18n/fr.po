@@ -1,0 +1,620 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* wtow_data_og
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-29 14:16+0000\n"
+"PO-Revision-Date: 2025-09-29 14:16+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_depl_sneaky_like
+msgid ""
+"0-1 Goblin Wolf Rider Mobs in the same muster list as Kiknik may have the Ambushers\n"
+"special rule for free. In addition, you may apply a +1 or -1 modifier to the result when rolling to determine if a\n"
+"Goblin Wolf Rider Mob with the Ambushers special rule that is currently held in reserve arrives this turn as reinforcements\n"
+"or is delayed."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_wea_big_stabbas
+msgid ""
+"A unit with Big Stabbas has the Impact Hits (D3) special rule.\n"
+"\n"
+"Note that this special rule applies to the unit as a whole, not to the individual models within it."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_depl_sneaky_like
+msgid "All Sneaky Like"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_army_on_da_move
+msgid "All characters within a Nomadic Waaagh! army must be mounted."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_tal_amulet
+msgid "Amulette Verte Luisante"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_cha_bully
+msgid ""
+"An Orc Bully is a special type of character that can be taken as an upgrade to accompany\n"
+"a war machine. During deployment, position an Orc Bully with its war machine, as you would a character that has joined a\n"
+"unit. Once placed, an Orc Bully cannot leave its war machine. Unless this model is fleeing, friendly war machines that\n"
+"are within its Command range can use this model's Leadership instead of their own."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_army_hunting_packs
+msgid ""
+"Any Goblin Wolf Rider Mob within a Nomadic Waaagh! army may exchange the Open Order\n"
+"and Skirmishers special rules with the Close Order and Horde special rules."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_arm_mag_mork
+msgid "Armure de Mork"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_gob
+msgid "Bande de Gobelins"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_nightgob
+msgid "Bandes de Gobelins de la Nuit"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_belly_flop
+msgid "Belly Flop"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_combat_big_uns
+msgid "Big 'Uns"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_big_stabbas
+msgid "Big Stabbas"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_orc_chaman_hero
+msgid "Bizarboy Orque"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_orc_chaman_lord
+msgid "Bizarnob Orque"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_blackorc
+msgid "Black Orc"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_blackorc_champ
+msgid "Black Orc Chief"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_blackorc
+msgid "Black Orcs"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_mount_boar
+msgid "Boar"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_combat_bonegrinder_giant
+msgid "Bonegrinder Giant Attacks"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_wea_fanatic
+msgid "Boulet de Fanatique"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_cha_bully
+msgid "Bully"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_chariot_gob
+msgid "Char à Loups Gobelins"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_chariot_orc
+msgid "Char à Sangliers Orques"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_gob_lord
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_gob_lord
+msgid "Chef de Guerre Gobelin"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_nightgob_lord
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_nightgob_lord
+msgid "Chef de Guerre Gobelin de la Nuit"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_orc_lord
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_orc_lord
+msgid "Chef de Guerre Orque"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_blackorc_lord
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_blackorc_lord
+msgid "Chef de Guerre Orque Noir"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_orc_boar_champ
+msgid "Chef sur Sanglier"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_choppas
+msgid "Choppas"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_crush_underfoot
+msgid "Crush Underfoot"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_army_cunning_hunters
+msgid "Cunning Hunters"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_unit_da_boyz
+msgid "Da Boyz"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_army_troll_calla
+msgid "Da Troll Calla"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_magic_gork
+msgid "Domain of Gork"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_magic_mork
+msgid "Domain of Mork"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_wea_tusker_charge
+msgid ""
+"During a turn in which it charged, a War Boar's Tusks (hand weapon) have a Strength\n"
+"characteristic of S+1 and an Armour Piercing characteristic of -1.\n"
+"\n"
+"Note that this special rule only applies to attacks made by a War Boar, not to their rider, a chariot or its crew."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_wea_choppas
+msgid ""
+"During a turn in which it charged, a model with this special rule may re-roll any rolls\n"
+"To Wound of a natural 1, and improves the Armour Piercing characteristic of its weapon(s) by 1.\n"
+"\n"
+"Note that this special rule only applies to non-magical weapons and does not apply to a model's mount (should it have one).\n"
+"If the model is using a magic weapon, this special rule ceases to apply."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_fan
+msgid "Fanatique"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_mount_spider
+msgid "Giant Spider"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_mount_squid
+msgid "Giant Squig"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_mount_wolf
+msgid "Giant Wolf"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_gob
+msgid "Goblin"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_gob_champ
+msgid "Goblin Chef"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_gob_spider_champ
+msgid "Goblin Chef sur Araignée"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_gob_wolf_champ
+msgid "Goblin Chef sur Loup"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_gob_spider
+msgid "Goblins sur Araignée"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_gob_wolf
+msgid "Goblins sur Loup"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_gob_hero
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_gob_hero
+msgid "Grand Chef Gobelin"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_nightgob_hero
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_nightgob_hero
+msgid "Grand Chef Gobelin de la Nuit"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_orc_hero
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_orc_hero
+msgid "Grand Chef Orque"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_blackorc_hero
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_blackorc_hero
+msgid "Grand Chef Orque Noir"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_wea_mag_axe
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_mag_axe
+msgid "Hache de la Der des Der"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_army_hit_fast
+msgid "Hit 'em Fast and Hit 'em 'Ard!"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_army_hunting_packs
+msgid "Hunting Packs"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_magic_mob_rule
+msgid ""
+"If this character has joined a unit of Orcs with a Unit Strength of 10 or more, they\n"
+"may apply a +1 modifier to any Casting roll they make. Should they leave the unit for any reason, or should the unit's\n"
+"Unit Strength fall below 10, this modifier is lost.\n"
+"\n"
+"Note that, for the purposes of this rule, a unit of Orcs is considered to be any unit that is made up entirely of Orcs\n"
+"or Black Orcs, mounted or otherwise."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_wea_spiked
+msgid ""
+"Impact Hits caused by this model have an Armour Piercing characteristic of "
+"-3."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_move_ker_splat
+msgid "Ker Splat"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_wea_mag_choppa
+msgid "Kikoup' Ki Koupe"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_tal_zorga
+msgid "Le Grand Drapeau Rouj'"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_move_ker_splat
+msgid "Mangler Squigs treat all difficult terrain as dangerous terrain."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_magic_mob_rule
+msgid "Mob Rule"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_depl_skulking_menace
+msgid ""
+"Nasty Skulkers are not placed on the battlefield at the start of the game. Instead,\n"
+"make a note of which Goblin Mobs include Nasty Skulkers, and of how many they include. These units are referred to as\n"
+"'concealing' units. At the start of its first round of combat, during Step 1.1 of the Choose Combat and Fight sub-phase,\n"
+"a concealing unit must reveal its Nasty Skulkers. They cannot be revealed at any other time. Position each revealed\n"
+"Nasty Skulker as you would a character that has joined the unit. Once placed, Nasty Skulkers cannot leave their\n"
+"concealing unit. If a concealing unit is destroyed or flees the battlefield before its Nasty Skulkers are revealed,\n"
+"they are removed as casualties."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_unit_netters
+msgid "Netters"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_nightgob
+msgid "Night Goblin"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_nightgob_champ
+msgid "Night Goblin Chief"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_army_on_da_move
+msgid "On Da Move Packs"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_cha_waaagh
+msgid ""
+"Once per game, during the Command sub-phase of their turn, this character may attempt\n"
+"to invoke the power of the Waaagh! by making a Leadership test (using their own Leadership). If this test is passed,\n"
+"until your next Start of Turn sub-phase this character, their mount and any Orc unit they have joined may re-roll any\n"
+"rolls To Hit of a natural 1 and, when calculating its combat result, may claim an additional bonus of +1 combat result point.\n"
+"\n"
+"Note that, for the purposes of this rule, an Orc unit is considered to be any unit that is made up entirely of Orcs or\n"
+"Black Orcs, mounted or otherwise. Should an Orc unit be joined by a Goblin character, it is no longer considered to be\n"
+"an Orc unit. This special rule is not cumulative."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_orc
+msgid "Orc"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_orc_champ
+msgid "Orc Chief"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_orc_boar
+msgid "Orc sur Sanglier"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_orc
+msgid "Orcs"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_arm_mag_troll
+msgid "Pantalon en Peau d'Troll"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_wea_mag_porko
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_mag_porko
+msgid "Pik'goret de Porko"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_psy_quell_impetuosity
+msgid "Quell Impetuosity"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_unit_fanatics
+msgid "Release the Fanatics!"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_move_squigs_go_wild
+msgid ""
+"Should a Squig Herd ever Break and flees from combat, the Cave Squigs will go wild.\n"
+"If the Squig Herd contains five or more Cave Squigs, every unit (friend or foe) within 2D6\" of it suffers D3 Strength\n"
+"5 hits, each with an AP of -1. For every additional five Cave Squigs the Squig Herd contains, apply a +1 modifier to\n"
+"the D3. Once these hits have been resolved, treat the unit as having been completely destroyed in combat and remove it\n"
+"from play."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_depl_skulking_menace
+msgid "Skulking Menace"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_snot
+msgid "Snotlings"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_spiked
+msgid "Spiked Ball & Chains"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_move_squigs_go_wild
+msgid "Squigs Go Wild"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_mag_wollopa
+msgid "Tap' K'un Koup de Wollopa"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.equipment,name:wtow_data_og.wtow_unit_equipment_og_wea_mag_wollopa
+msgid "Tap'K'un Koup de Wollopa"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_wea_crush_underfoot
+msgid ""
+"The Bonegrinder Giant stomps heavily upon the enemy. Place a large (5\") blast template\n"
+"so that its central hole is directly over the centre of the target unit. Any model (friend or foe, but not including\n"
+"this model) whose base lies underneath the template risks being hit and suffering a single hit, using the Strength\n"
+"characteristic of this model, with an AP of -3."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_wea_belly_flop
+msgid ""
+"The Giant crashes down bodily upon the enemy. Place a small (3\") blast template so that\n"
+"its central hole is directly over the centre of the target unit. Any model (friend or foe, but not including this model)\n"
+"whose base lies underneath the template risks being hit and suffering a single hit, using the Strength characteristic of\n"
+"this model, with an AP of -2."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_wea_tusker_charge
+msgid "Tusker Charge"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_army_troll_calla
+msgid ""
+"Unless he is fleeing, friendly Troll Mobs within Ogdruz's Command range may use his\n"
+"Leadership characteristic instead of their own."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_monster_vouivre
+msgid "Vouivre"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_cha_waaagh
+msgid "Waaagh!"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_arm_warpaints
+msgid ""
+"Warpaint gives its wearer a 6+ Ward save against any wounds suffered. However, a model\n"
+"with this special rule can never wear armour of any sort (though they may carry a shield)."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.rule,name:wtow_data_og.wtow_unit_rule_og_arm_warpaints
+msgid "Warpaints"
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_combat_big_uns
+msgid ""
+"When engaged in combat, a model with this special rule has a +1 modifier to its Strength\n"
+"characteristic, and gains the Armour Bane (1) special rule."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_unit_netters
+msgid ""
+"When this unit's combat is chosen during Step 1.1 of any Choose &amp; Fight Combat\n"
+"subphase, it may attempt to 'entangle' one enemy unit it is engaged with. Roll a D6. On a roll of 1, the unit has\n"
+"entangled itself. On a roll of 2+, the enemy unit is entangled. Until the end of the Combat phase, an entangled unit\n"
+"suffers a -1 modifier to its Strength characteristic (to a minimum of 1).\n"
+"\n"
+"Note that this modifier is not cumulative."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_psy_quell_impetuosity
+msgid ""
+"Whilst within 6\" of a unit with this special rule, friendly units may "
+"choose to ignore the Impetuous special rule."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_army_hit_fast
+msgid ""
+"Within a Nomadic Waaagh! army, any Orc model that is mounted on a War Boar (Black\n"
+"Orc Bosses, Orc Bosses, Orc Shamans and Orc Boar Boyz) gains the Impact Hits (1) special rule. These Impact Hits are\n"
+"made using the Strength characteristic of the War Boar and have an Armour Piercing characteristic of -1. In addition,\n"
+"0-1 Orc Boar Boyz Mob per 1,000 points may have the Vanguard special rule for +1 point per model."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_army_cunning_hunters
+msgid ""
+"Within a Nomadic Waaagh! army, any number of Goblin Wolf Rider Mobs may have the\n"
+"Ambushers special rule at the cost of +1 point per model. In addition, Goblin Bosses and Goblin Shamans that are mounted\n"
+"on a Giant Wolf may have the Ambushers special rule at the cost of +10 points per model."
+msgstr ""
+
+#. module: wtow_data_og
+#: model_terms:wtow.unit.rule,description:wtow_data_og.wtow_unit_rule_og_unit_da_boyz
+msgid ""
+"Your army must include one Black Orc Boss for every Black Orc Mob it includes, and vice versa.\n"
+"In other words:\n"
+"For each Black Orc Mob your army includes, it must also include one Black Orc War Boss or Big Boss.\n"
+"For each Black Orc War Boss or Big Boss your army includes, it must also include one Black Orc Mob."
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_gob_chaman_lord
+msgid "Zarbnob Gobelin"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_nightgob_chaman_lord
+msgid "Zarbnob Gobelin de la Nuit"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_gob_chaman_hero
+msgid "Zarbzig Gobelin"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_cha_nightgob_chaman_hero
+msgid "Zarbzig Gobelin de la Nuit"
+msgstr ""
+
+#. module: wtow_data_og
+#: model:wtow.unit,name:wtow_data_og.wtow_faction_og_unit_cha_gob_zig
+#: model:wtow.unit.profile,name:wtow_data_og.wtow_faction_og_unit_profile_zig
+msgid "Zigouillard"
+msgstr ""

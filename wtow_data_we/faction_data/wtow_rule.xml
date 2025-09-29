@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- Armors -->
+    <record id="wtow_rule_we_defense_daughters_eternity" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Models with this special rule have a 4+ Ward save against any wounds suffered.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_ward_save_4')),
+        ]"/>
+        <field name="name">Daughters of Eternity</field>
+    </record>
+    <record id="wtow_rule_we_defense_tattoos" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Talismanic Tattoos give their wearer a 6+ Ward save against any wounds suffered.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_ward_save_6')),
+        ]"/>
+        <field name="name">Talismanic Tattoos</field>
+        <field name="source">armor</field>
+    </record>
+
+    <!-- Army Rules -->
+     <record id="wtow_rule_we_rule_ancient_enemies" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">All units within a Host of Talsyn army gain the Hatred (Beastmen Brayherds) special rule.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_beastmen')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_we_talsyn"/>
+        <field name="name">Ancient Enemies</field>
+        <field name="source">army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_rule_awakened_wood" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Within a Host of Talsyn army, any number of units of Dryads and Tree Kin may have the
+Ambushers special rule at the cost of +1 point per model. In addition, Treemen and Treeman Ancient may have the
+Ambushers special rule at the cost of +10 points per model.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_depl_ambushers')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_we_talsyn"/>
+        <field name="name">Awakened Wood</field>
+        <field name="source">army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_rule_chieftains" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Wood Elf Nobles in an Orion's Wild Hunt army may have the Talismanic Tattoos special
+rule at the cost of 10 points per model.</field>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_we.wtow_rule_we_defense_tattoos')),
+        ]"/>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_we_wild_hunt"/>
+        <field name="name">Chieftains of the Hunter-King</field>
+        <field name="source">army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_rule_nature" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">In addition to the Lores of Magic they may normally know spells from, Wood Elf Mages,
+Treeman Ancients and Branchwraiths within a Host of Talsyn army may know spells from the Lore of the Wilds Lore of Magic.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_we_talsyn"/>
+        <field name="name">In Tune With Nature</field>
+        <field name="source">army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_rule_protectors_wood" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Whilst it controls a special feature, a unit within a Host of Talsyn army may re-roll
+any rolls To Hit and To Wound of a natural 1 during the Combat phase.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_we_talsyn"/>
+        <field name="name">Protectors of the Ancient Wood</field>
+        <field name="source">army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_rule_spirit_kurnous" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">0-1 unit of Glade Riders, Warhawk Riders or Wood Elf Beast Packs per 1,000 points
+may have the Furious Charge* and Impetuous special rules at the cost of + 10 points per unit.
+
+*Note this does not apply to the model's mount (should it have one).</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">The Spirit of Kurnous</field>
+        <field name="source">army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_rule_tree_spirit" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">A character with this special rule cannot join a unit without this special rule.
+A unit with this special rule cannot be joined by, or use the Leadership characteristic of, a character without
+this special rule. However, a unit with this special rule can use the Leadership characteristic of a friendly
+character with this special rule that is not fleeing whilst within that character's Command range.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Tree Spirit</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_we_rule_woodland_ambush" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Once players have finished placing terrain, a Wood Elf Realms player may place one
+additional wood measuring no less than 3" at its narrowest and no more than 9" at its widest point. This may be placed
+anywhere on the battlefield that is not within their opponent's deployment zone and not within 12" of the centre of
+the battlefield.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Woodland Ambush</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_we_rule_worthy_kurnous" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">After deployment but before the first turn begins, nominate a single enemy character,
+or a single enemy model whose troop type is monster. This model has been marked by the Wild Hunt as a prized trophy.
+All models within a friendly Orion's Wild Hunt Army may re-roll any rolls To Hit of a natural 1 made in the Shooting
+or Combat phase against the nominated unit.
+
+In addition, you win a bonus of 100 Victory Points if the nominated model is slain, has fled the battlefield or is
+fleeing when the game ends.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="faction_set_id" ref="wtow_armies.wtow_faction_we_wild_hunt"/>
+        <field name="name">Worthy of Kurnous</field>
+        <field name="source">army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+
+    <!-- Unit specific -->
+    <record id="wtow_rule_we_rule_run_pack" model="wtow.rule">
+        <field name="category">rule</field>
+        <field name="description">Whilst one or more Beast Keeper remains within this unit, the unit is not subject
+to the Undisciplined rule and war beasts within this unit do not fear models with the Flaming Attacks special rule.
+In addition, a unit with this special rule may use the Movement characteristic of the majority of the models in the unit.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Run with the Pack</field>
+        <field name="source">unit</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+
+    <!-- Character specific -->
+    <record id="wtow_rule_we_cha_combat_loec" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A Shadowdancer that joins a unit of Wardancers is considered to have the Dances of
+Loec special rule for as long as they remain with the unit.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Troubadour of Loec</field>
+        <field name="source">character</field>
+    </record>
+    <record id="wtow_rule_we_cha_combat_skaryn" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">During the Command sub-phase of his turn, Araloth may attempt to dispatch Skaryn to
+strike from the skies by rolling a D6. On a roll of 1-2, Skaryn lingers out of reach of the enemy and nothing happens.
+On a roll of 3+, Skaryn descends from the skies to strike at his master's mark. Nominate a single enemy model within
+18" of Araloth. That model suffers a single Strength 4 hit with an AP of -1. If the target suffers an unsaved wound,
+its Weapon Skill and Initiative characteristics are reduced by D3 (to a minimum of 1) for the remainder of the game.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Skaryn the Eye Thief</field>
+        <field name="source">character</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_cha_combat_spectral_hounds" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Hounds of Orion can only be wounded by Magical attacks.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Spectral Hounds</field>
+        <field name="source">character</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_cha_defense_favour_goddess" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Araloth has a 5+ Ward save against any wounds suffered.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_defense_ward_save_5')),
+        ]"/>
+        <field name="name">Favour of the Goddess</field>
+        <field name="source">character</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_cha_psy_boldest" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">Araloth ignores all negative modifiers to his Leadership characteristic.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Boldest of the Bold</field>
+        <field name="source">character</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_rule_we_cha_psy_courage" model="wtow.rule">
+        <field name="category">psy</field>
+        <field name="description">If this character joins a unit of Guardians of Talsyn, that unit gains the Immune
+to Psychology special rule. Should this character leave the unit for any reason, the unit loses this special rule.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+        ]"/>
+        <field name="name">Courage Beyond Compare</field>
+        <field name="source">character</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+
+    <!-- Combat -->
+    <record id="wtow_rule_we_combat_arrow_kurnous" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Once deployment is complete, but before the roll-off to determine which player takes
+the first turn, if the General of your opponent's army is within 36" of one or more models in your army that has this
+special rule, one of those models may fire the Arrow of Kurnous. If the Arrow of Kurnous is fired, the General of your
+opponent's army immediately suffers a single Strength 3 hit, with no armour or Regeneration saves permitted (Ward saves
+can be attempted as normal).
+
+However, if the Arrow of Kurnous is fired, your opponent adds +1 to their roll when rolling off to determine who takes
+the first turn.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Arrow of Kurnous</field>
+        <field name="source">army</field>
+    </record>
+    <record id="wtow_rule_we_combat_crown_antlers" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Impact Hits caused by a model with this special rule have the Armour Bane (1)
+special rule and an Armour Piercing characteristic of -1.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="implied_rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_bane_1')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_piercing_1')),
+        ]"/>
+        <field name="name">Crown of Antlers</field>
+    </record>
+    <record id="wtow_rule_we_combat_dances_loec" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">When this unit's combat is chosen during Step 1.1 of any Choose &amp; Fight Combat
+subphase, choose one of the following Dances of Loec for it to perform. Every model within the unit performs the
+same Dance:
+
+Whirling Death: Until the end of this Combat phase, the Armour Piercing characteristic of this unit's weapons is
+improved by 2.
+
+Storm of Blades: Until the end of this Combat phase, this unit gains the Extra Attacks (+1) special rule.
+
+The Shadows Coil: Until the end of this Combat phase, this unit has a 4+ ward save against any wounds suffered.
+
+Woven Mist: Any enemy model that directs its attacks against this unit during this Combat phase suffers a -1
+modifier to its rolls To Hit.
+
+Note that a Shadowdancer that joins this unit is considered to have this special rule as well.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Dances of Loec</field>
+    </record>
+    <record id="wtow_rule_we_combat_elven_reflexes" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A model with this special rule (but not its mount) has a +1 modifier to its
+Initiative characteristic (to a maximum of 10) during the first round of any combat.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Elven Reflexes</field>
+    </record>
+    <record id="wtow_rule_we_combat_guardians" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Whilst it is in base contact with an enemy model that causes Fear or Terror, a
+model with this special rule gains a +1 modifier to its Attacks characteristics (to a maximum of 10) and the
+Multiple Wounds (2) special rule.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Guardians of the Wildwood</field>
+    </record>
+    <record id="wtow_rule_we_combat_hawk_eyed" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A model with this special rule can target any enemy character it can draw a line
+of sight to, regardless of the usual rules for targeting Lone characters. In addition, a model with this special
+rule can target a specific model within its target unit, such as a champion or a character.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Hawk-eyed Archer</field>
+    </record>
+    <record id="wtow_rule_we_combat_martial" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A unit with this special rule can make supporting attacks to its flank or rear, as well as to its front.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Martial Prowess</field>
+    </record>
+    <record id="wtow_rule_we_combat_tree_whack" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Once per turn, during the Combat phase, a model with this special rule may use one
+of its Attacks to make a single 'Tree Whack' attack. To make a Tree Whack attack, nominate a single model within an
+enemy unit that this model is engaged in combat with to be the target of the attack. That model must immediately make
+an Initiative test:
+
+If the test is failed, the target suffers D3 hits, each using the Strength characteristic of this model, with no armour
+save save permitted (Ward and Regeneration saves can be attempted as normal).
+
+If the test is passed, the target manages to avoid the Tree Whack.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Tree Whack</field>
+    </record>
+
+    <!-- Combat (weapons) -->
+    <record id="wtow_rule_we_combat_wea_parry" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">When fighting with a hand weapon and shield, or Asrai spear and shield, this unit improves its armour value by 1.</field>
+        <field name="equipment_armor">+1</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Parry (Wood Elves)</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_we_combat_wea_razor_tusks" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">During a turn in which it charged, the Armour Piercing characteristic of this
+model's tusks (hand weapon) is improved by 1.
+
+Note that this special rule only applies to attacks made by a the model, not to a chariot or its crew (should it have one).</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Razor Tusks</field>
+        <field name="source">weapon</field>
+    </record>
+
+    <!-- Magic -->
+    <record id="wtow_rule_we_magic_deepwood" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="description">A unit of Sisters of the Thorn knows a single, randomly generated spell from
+either the Battle Magic or Elementalism Lore of Magic. If you wish, this spell may be discarded and the unit may
+instead select the signature spell of its chosen Lore of Magic. The unit may cast this spell as a Bound spell:
+
+If the unit includes a Handmaiden of the Thorn, it may cast this Bound spell with a Power Level of 1.
+
+If it includes both a Handmaiden of the Thorn and a standard bearer, it may cast this Bound spell with a Power Level of 2.
+
+Otherwise, the unit may cast this Bound spell with a Power Level of 0.</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Deepwood Coven</field>
+    </record>
+    <record id="wtow_rule_we_magic_lore_athel_loren" model="wtow.rule">
+        <field name="category">magic</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="name">Lord of Athel Loren</field>
+    </record>
+
+    <!-- Equipment / Weapons -->
+    <record id="wtow_rule_we_combat_wea_spear_asrai" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A model wielding an Asrai spear cannot make a supporting attack during a turn in which
+it charged. During a turn in which it was charged in its front arc, a model wielding an Asrai spear gains a +1 modifier
+to its Initiative against the charging unit(s)..</field>
+        <field name="is_specific" eval="True"/>
+        <field name="name">Thrusting Spear</field>
+        <field name="source">weapon</field>
+    </record>
+    <record id="wtow_rule_we_combat_wea_spear_hunting" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">A hunting spear can only be used during a turn in which the wielder charged. In
+subsequent turns (or if the wielder did not charge) the model must use its hand weapon instead.</field>
+        <field name="is_specific" eval="True"/>
+        <field name="name">Hunting Spear</field>
+        <field name="source">weapon</field>
+    </record>
+</data></odoo>

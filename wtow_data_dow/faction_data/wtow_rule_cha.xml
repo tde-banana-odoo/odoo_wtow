@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_rule_dow_combat_cha_maggot" model="wtow.rule">
+        <field name="category">combat</field>
+        <field name="description">Maggot the Goblin accompanies Ruglud wherever he goes, actin as his
+standard bearer. He has survived countless battles and is regarded as a lucky mascot. His presence
+encourages the Orcs to fight all the more fiercely. The banner that Maggot enthusiastically waves
+adds +2 to combat resolution rather than +1.
+In addition to this, Maggot seems to lead a charmed life, and as a result has a 3+ Ward save. He
+may not accept challenges, for he is not in effect a character, just a particularly lucky Goblin.
+If Maggot dies, the banner is lost with him, and no other Orc can pick it up.
+Although Maggo doesn't carry a crossbow, an Orc standard behind him may shoot over his head, as if
+the Orc were standing in the front rank. The range is measured as normal, from Maggot's base (the
+Orc behind leans the crossbow on his head).</field>
+        <field name="faction_id" ref="wtow_armies.wtow_faction_dow"/>
+        <field name="name">Maggot</field>
+        <field name="source">character</field>
+    </record>
+</data></odoo>

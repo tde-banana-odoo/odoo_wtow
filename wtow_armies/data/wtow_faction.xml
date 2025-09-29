@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_bb" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Beastmen Brayherds</field>
+        <field name="short_name">BB</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+    <record id="wtow_faction_bb_ga" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_bb"/>
+        <field name="name">Grand Army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+
+    <record id="wtow_faction_cd" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Chaos Dwarfs</field>
+        <field name="short_name">CD</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_unknown"/>
+    </record>
+
+    <record id="wtow_faction_dc" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Daemons of Chaos</field>
+        <field name="short_name">DC</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+
+    <record id="wtow_faction_dow" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Dogs of War</field>
+        <field name="short_name">DoW</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_custom"/>
+    </record>
+    <record id="wtow_faction_dow_ga" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_dow"/>
+        <field name="name">Grand Army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_custom"/>
+    </record>
+
+    <record id="wtow_faction_de" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Dark Elves</field>
+        <field name="short_name">DE</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_unknown"/>
+    </record>
+
+    <record id="wtow_faction_dw" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Dwarven Mountain Holds</field>
+        <field name="short_name">DW</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_forces_of_fantasy"/>
+    </record>
+
+    <record id="wtow_faction_emp" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="active" eval="False"/>
+        <field name="name">Empire of Man</field>
+        <field name="short_name">Emp</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_forces_of_fantasy"/>
+    </record>
+
+    <record id="wtow_faction_cathay" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Grand Cathay</field>
+        <field name="short_name">GC</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_unknown"/>
+    </record>
+
+    <record id="wtow_faction_he" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">High Elf Realms</field>
+        <field name="short_name">HE</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_forces_of_fantasy"/>
+    </record>
+
+    <record id="wtow_faction_bre" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Kingdom of Bretonia</field>
+        <field name="short_name">Bre</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_forces_of_fantasy"/>
+    </record>
+
+    <record id="wtow_faction_liz" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Lizardmen</field>
+        <field name="short_name">Liz</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_unknown"/>
+    </record>
+
+    <record id="wtow_faction_ok" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="active" eval="False"/>
+        <field name="name">Ogre Kingdoms</field>
+        <field name="short_name">OK</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_unknown"/>
+    </record>
+
+    <record id="wtow_faction_og" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Orcs &amp; Goblin Tribes</field>
+        <field name="short_name">O&amp;G</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+    <record id="wtow_faction_og_ga" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_og"/>
+        <field name="name">Grand Army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+    <record id="wtow_faction_og_troll" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_og"/>
+        <field name="is_infamy" eval="True"/>
+        <field name="name">Troll Horde</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+    <record id="wtow_faction_og_nomadic" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_og"/>
+        <field name="is_infamy" eval="True"/>
+        <field name="name">Nomadic Waaagh!</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_og_arcane_1"/>
+    </record>
+
+    <record id="wtow_faction_ska" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Skaven</field>
+        <field name="short_name">Ska</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_unknown"/>
+    </record>
+
+    <record id="wtow_faction_khemri" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Tomb Kings of Khemri</field>
+        <field name="short_name">Khemri</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+
+    <record id="wtow_faction_vc" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Vampire Counts</field>
+        <field name="short_name">VC</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+
+    <record id="wtow_faction_wc" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Warrior of Chaos</field>
+        <field name="short_name">WC</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_ravening_hordes"/>
+    </record>
+
+    <record id="wtow_faction_we" model="wtow.faction">
+        <field name="active" eval="False"/>
+        <field name="name">Wood Elves Realms</field>
+        <field name="short_name">WE</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_forces_of_fantasy"/>
+    </record>
+    <record id="wtow_faction_we_ga" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_we"/>
+        <field name="name">Grand Army</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_forces_of_fantasy"/>
+    </record>
+    <record id="wtow_faction_we_talsyn" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_we"/>
+        <field name="is_infamy" eval="True"/>
+        <field name="name">Host of Talsyn</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+    <record id="wtow_faction_we_wild_hunt" model="wtow.faction.set">
+        <field name="faction_id" ref="wtow_faction_we"/>
+        <field name="is_infamy" eval="True"/>
+        <field name="name">Orion's Wild Hunt</field>
+        <field name="source_id" ref="wtow_armies.wtow_source_we_arcane_1"/>
+    </record>
+</data></odoo>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <record id="wtow_faction_we_profile_cav_glade_rider" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">15</field>
+        <field name="name">Glade Rider</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_cav_fast')),
+            (4, ref('wtow_armies.wtow_rule_move_fire_flee')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_rule_we_combat_elven_reflexes')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">c_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+    <record id="wtow_faction_we_profile_cav_glade_rider_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">8</field>
+        <field name="name">Glade Knight</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_cav_glade_rider"/>
+        <field name="skill_bs">5</field>
+    </record>
+
+    <record id="wtow_faction_we_profile_cav_sister_thorn" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">15</field>
+        <field name="name">Sister of the Thorn</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_cav_fast')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_fire_flee')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison')),
+            (4, ref('wtow_rule_we_defense_daughters_eternity')),
+            (4, ref('wtow_rule_we_combat_elven_reflexes')),
+            (4, ref('wtow_rule_we_magic_deepwood')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">5</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">8</field>
+        <field name="socle">c_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+    <record id="wtow_faction_we_profile_cav_sister_thorn_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">8</field>
+        <field name="name">Handmaiden of the Thorn</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_cav_sister_thorn"/>
+        <field name="skill_bs">6</field>
+        <field name="skill_a">2</field>
+    </record>
+
+    <record id="wtow_faction_we_profile_cav_warhawk_rider" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">15</field>
+        <field name="name">Warhawk Rider</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_evasive')),
+            (4, ref('wtow_armies.wtow_rule_move_feigned_flight')),
+            (4, ref('wtow_armies.wtow_rule_move_fire_flee')),
+            (4, ref('wtow_armies.wtow_rule_move_fly_10')),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_source')),
+            (4, ref('wtow_rule_we_combat_elven_reflexes')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">2</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">8</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_mons"/>
+    </record>
+    <record id="wtow_faction_we_profile_cav_warhawk_rider_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">8</field>
+        <field name="name">Wind Rider</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_cav_warhawk_rider"/>
+        <field name="skill_a">2</field>
+    </record>
+
+    <record id="wtow_faction_we_profile_cav_wild_rider" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">15</field>
+        <field name="name">Wild Rider</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_frenzy')),
+            (4, ref('wtow_armies.wtow_rule_move_cav_fast')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_counter')),
+            (4, ref('wtow_armies.wtow_rule_move_charge_furious')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_open_order')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_source')),
+            (4, ref('wtow_rule_we_combat_elven_reflexes')),
+            (4, ref('wtow_rule_we_defense_tattoos')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">4</field>
+        <field name="skill_s">4</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">5</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">9</field>
+        <field name="socle">c_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_cav_light"/>
+    </record>
+    <record id="wtow_faction_we_profile_cav_wild_rider_champ" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_we"/>
+        <field name="cost">8</field>
+        <field name="name">Wild Hunter</field>
+        <field name="unit_usage_key">com_champ</field>
+        <field name="parent_id" ref="wtow_faction_we_profile_cav_wild_rider"/>
+        <field name="skill_a">2</field>
+    </record>
+</data></odoo>

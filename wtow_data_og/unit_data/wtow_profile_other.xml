@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><data noupdate="0">
+    <!-- War machines -->
+    <record id="wtow_faction_og_profile_machine_bully" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">10</field>
+        <field name="is_character" eval="True"/>
+        <field name="name">Bully</field>
+        <field name="unit_usage_key">cha_add</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_choppas')),
+            (4, ref('wtow_data_og.wtow_rule_og_depl_cha_bully')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">4</field>
+        <field name="skill_w">1</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">2</field>
+        <field name="skill_ld">7</field>
+        <field name="socle">i_30</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_machine_crew" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">0</field>
+        <field name="name">Goblin Crew</field>
+        <field name="unit_usage_key">crew</field>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">3</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">4</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_machine_bolt" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">45</field>
+        <field name="name">Goblin Bolt Throwa</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">-</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">-</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">-</field>
+        <field name="skill_a">-</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">sq_50</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_warmachine"/>
+    </record>
+    <record id="wtow_faction_og_profile_machine_doom_diver" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">95</field>
+        <field name="name">Doom Diver Catapult</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_doom_diver')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">-</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">-</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">3</field>
+        <field name="skill_i">-</field>
+        <field name="skill_a">-</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">m_50</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_warmachine"/>
+    </record>
+    <record id="wtow_faction_og_profile_machine_lobber" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">75</field>
+        <field name="name">Goblin Rock Lobber</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_move_skirmishers')),
+            (4, ref('wtow_armies.wtow_rule_psy_fear_elf')),
+        ]"/>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">-</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">-</field>
+        <field name="skill_t">6</field>
+        <field name="skill_w">4</field>
+        <field name="skill_i">-</field>
+        <field name="skill_a">-</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">m_60</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_warmachine"/>
+    </record>
+
+    <!-- Monsters -->
+    <record id="wtow_faction_og_profile_monster_arachnarok" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">310</field>
+        <field name="name">Arachnarok</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_stomp_attacks_d6')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_poison')),
+            (4, ref('wtow_armies.wtow_rule_depl_howdah')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_cover')),
+            (4, ref('wtow_armies.wtow_rule_move_large_target')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_armies.wtow_rule_psy_stubborn')),
+            (4, ref('wtow_armies.wtow_rule_psy_terror')),
+        ]"/>
+        <field name="skill_m">7</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">5</field>
+        <field name="skill_t">6</field>
+        <field name="skill_w">7</field>
+        <field name="skill_i">4</field>
+        <field name="skill_a">6</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">m_100</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_mons_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_monster_arachnarok_crew" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">0</field>
+        <field name="name">Crew (x8)</field>
+        <field name="skill_m">-</field>
+        <field name="skill_wq">2</field>
+        <field name="skill_bs">3</field>
+        <field name="skill_s">3</field>
+        <field name="skill_t">-</field>
+        <field name="skill_w">-</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">1</field>
+        <field name="skill_ld">7</field>
+        <field name="unit_usage_key">crew</field>
+        <field name="socle">i_25</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_inf"/>
+    </record>
+    <record id="wtow_faction_og_profile_bonegrinder_giant" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">200</field>
+        <field name="name">Bonegrinder Giant</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_stomp_attacks_d6')),
+            (4, ref('wtow_armies.wtow_rule_combat_timber')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_large_target')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_armies.wtow_rule_psy_terror')),
+            (4, ref('wtow_armies.wtow_rule_psy_unbreakable')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_giant_attack')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_giant_pick_up')),
+        ]"/>
+        <field name="skill_m">6</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">1</field>
+        <field name="skill_s">7</field>
+        <field name="skill_t">6</field>
+        <field name="skill_w">8</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">*</field>
+        <field name="skill_ld">10</field>
+        <field name="socle">m_100</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_mons_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_giant" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">200</field>
+        <field name="name">Giant</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_stomp_attacks_d6')),
+            (4, ref('wtow_armies.wtow_rule_combat_timber')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_large_target')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_armies.wtow_rule_psy_terror')),
+            (4, ref('wtow_armies.wtow_rule_psy_unbreakable')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_giant_attack')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_giant_pick_up')),
+        ]"/>
+        <field name="skill_m">6</field>
+        <field name="skill_wq">3</field>
+        <field name="skill_bs">1</field>
+        <field name="skill_s">6</field>
+        <field name="skill_t">6</field>
+        <field name="skill_w">6</field>
+        <field name="skill_i">2</field>
+        <field name="skill_a">*</field>
+        <field name="skill_ld">10</field>
+        <field name="socle">m_50_75</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_mons_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_monster_mangler_squig" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">95</field>
+        <field name="name">Mangler Squig</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_random_attacks')),
+            (4, ref('wtow_armies.wtow_rule_combat_stomp_attacks_d3')),
+            (4, ref('wtow_armies.wtow_rule_combat_timber')),
+            (4, ref('wtow_armies.wtow_rule_combat_wea_impact_hits_d6')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_large_target')),
+            (4, ref('wtow_armies.wtow_rule_move_random')),
+            (4, ref('wtow_armies.wtow_rule_psy_hate_dwarf')),
+            (4, ref('wtow_armies.wtow_rule_psy_immune')),
+            (4, ref('wtow_data_og.wtow_rule_og_combat_wea_spiked')),
+            (4, ref('wtow_data_og.wtow_rule_og_move_ker_splat')),
+        ]"/>
+        <field name="skill_m">3D6</field>
+        <field name="skill_wq">4</field>
+        <field name="skill_bs">0</field>
+        <field name="skill_s">6</field>
+        <field name="skill_t">5</field>
+        <field name="skill_w">4</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">D6</field>
+        <field name="skill_ld">4</field>
+        <field name="socle">m_75</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_mons_heavy"/>
+    </record>
+    <record id="wtow_faction_og_profile_monster_wyvern" model="wtow.profile">
+        <field name="faction_id" ref="wtow_armies.wtow_faction_og"/>
+        <field name="cost">130</field>
+        <field name="name">Wyvern</field>
+        <field name="rule_ids" eval="[
+            (5, 0),
+            (4, ref('wtow_armies.wtow_rule_combat_stomp_attacks_d3')),
+            (4, ref('wtow_armies.wtow_rule_move_close_order')),
+            (4, ref('wtow_armies.wtow_rule_move_fly_9')),
+            (4, ref('wtow_armies.wtow_rule_move_large_target')),
+            (4, ref('wtow_armies.wtow_rule_move_swiftstride')),
+            (4, ref('wtow_armies.wtow_rule_psy_terror')),
+        ]"/>
+        <field name="skill_m">4</field>
+        <field name="skill_wq">5</field>
+        <field name="skill_bs">-</field>
+        <field name="skill_s">6</field>
+        <field name="skill_t">(+1)</field>
+        <field name="skill_w">(+4)</field>
+        <field name="skill_i">3</field>
+        <field name="skill_a">3</field>
+        <field name="skill_ld">-</field>
+        <field name="socle">m_50</field>
+        <field name="unit_category_id" ref="wtow_armies.wtow_unit_category_mons"/>
+    </record>
+</data></odoo>
